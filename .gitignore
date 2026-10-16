@@ -18,6 +18,7 @@ __pycache__/
 *.db
 *.sqlite3
 */logs/
+*.codex
 run_simulation/runs/
 run_simulation/runs_dummy/
 run_simulation/supervisor_logs/
@@ -27,3 +28,14 @@ run_simulation/supervisor_logs/
 
 #TFG
 Contexto_TFG_Latex.txt
+/tfg-overleaf/
+/analysis/
+
+
+# Local TeX/PDF tooling
+/.texlive/
+/.pdfenv/
+/.texlive.profile
+
+# Nested tooling repos
+/translation-pipeline/
