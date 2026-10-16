@@ -451,6 +451,8 @@ def apply_runtime_config(config):
     Config.JSON_SCHEMA_DIR = resolve_path(paths["json_schema_dir"])
     Config.CANONICAL_JSON_SCHEMA_DIR = os.path.join(SCRIPT_DIR, "json_schemas")
     Config.LOCALIZATION_MANIFEST, Config.SCHEMA_MAPPINGS = load_localization_metadata(config)
+    runtime_text_path = os.path.join(Config.LOCALE_DIR, "runtime_text.json") if Config.LOCALE_DIR else None
+    Config.LOCALIZED_RUNTIME_TEXT = load_json_file(runtime_text_path) if runtime_text_path and os.path.exists(runtime_text_path) else {}
     Config.RUNS_DIR = resolve_path(paths["runs_dir"])
     Config.RUN_DIR = resolve_path(paths.get("run_dir", paths.get("log_dir", "logs")))
     Config.RUN_ID = config.get("run_id")
@@ -764,6 +766,8 @@ def sanitize_text(text: str) -> str:
     return " ".join(text.split()).strip()
 
 def validate_json_schema_minimal(instance, schema, path="root"):
+    if "enum" in schema and instance not in schema["enum"]:
+        raise ValueError(f"{path} is not an allowed enum value")
     schema_type = schema.get("type")
     if schema_type == "object":
         if not isinstance(instance, dict):
@@ -771,6 +775,8 @@ def validate_json_schema_minimal(instance, schema, path="root"):
         for key in schema.get("required", []):
             if key not in instance:
                 raise ValueError(f"{path}.{key} is required")
+        if schema.get("additionalProperties") is False and set(instance) - set(schema.get("properties", {})):
+            raise ValueError(f"{path} has unexpected properties")
         for key, child_schema in schema.get("properties", {}).items():
             if key in instance:
                 validate_json_schema_minimal(instance[key], child_schema, f"{path}.{key}")
@@ -783,12 +789,17 @@ def validate_json_schema_minimal(instance, schema, path="root"):
                 validate_json_schema_minimal(item, item_schema, f"{path}[{index}]")
     elif schema_type == "string" and not isinstance(instance, str):
         raise ValueError(f"{path} must be a string")
-    elif schema_type == "integer" and not isinstance(instance, int):
+    elif schema_type == "integer" and (not isinstance(instance, int) or isinstance(instance, bool)):
         raise ValueError(f"{path} must be an integer")
-    elif schema_type == "number" and not isinstance(instance, (int, float)):
+    elif schema_type == "number" and (not isinstance(instance, (int, float)) or isinstance(instance, bool)):
         raise ValueError(f"{path} must be a number")
     elif schema_type == "boolean" and not isinstance(instance, bool):
         raise ValueError(f"{path} must be a boolean")
+    if schema_type in ("integer", "number"):
+        if "minimum" in schema and instance < schema["minimum"]:
+            raise ValueError(f"{path} is below minimum")
+        if "maximum" in schema and instance > schema["maximum"]:
+            raise ValueError(f"{path} is above maximum")
 
 def flatten_nested_dict(d, parent_key='', sep='_'):
     """Flattens a nested dictionary for CSV logging."""
@@ -1019,9 +1030,38 @@ def apply_schema_mapping(response, mapping):
 def canonicalize_response_for_schema(response, schema):
     if not is_localized_schema(schema):
         return response
+    validate_json_schema(response, schema.model_schema)
     mapped_response = apply_schema_mapping(response, schema.mapping)
     validate_json_schema(mapped_response, schema.canonical_schema)
     return mapped_response
+
+def localize_response_for_schema(response, schema):
+    """Inverse mapping for deterministic fixtures; free text is not translated."""
+    if not is_localized_schema(schema):
+        return response
+    result = deepcopy(response)
+    for path, enum_map in schema.mapping.get("enum_maps", {}).items():
+        inverse = {canonical: localized for localized, canonical in enum_map.items()}
+        set_value_by_path(result, split_mapping_path(path), lambda item: inverse.get(item, item))
+    for source, target in reversed(list(schema.mapping.get("field_maps", {}).items())):
+        rename_key_by_path(result, split_mapping_path(target), split_mapping_path(source))
+    return result
+
+def model_text(text, **values):
+    """Render model-facing labels only; storage keys and role identifiers stay canonical."""
+    texts = getattr(Config, "LOCALIZED_RUNTIME_TEXT", {}).get("text", {})
+    rendered = texts.get(text, text) if Config.LANGUAGE != "en" else text
+    return rendered.format(**values) if values else rendered
+
+def model_enum_value(schema_name, path, value):
+    if Config.LANGUAGE == "en":
+        return value
+    mapping = Config.SCHEMA_MAPPINGS.get("schemas", {}).get(schema_name, {}).get("enum_maps", {}).get(path, {})
+    return {canonical: localized for localized, canonical in mapping.items()}.get(value, value)
+
+def model_action_plan(classification):
+    plans = getattr(Config, "LOCALIZED_RUNTIME_TEXT", {}).get("action_plans", {}) if Config.LANGUAGE != "en" else {}
+    return plans.get(classification, ACTION_PLAN_DEFINITIONS.get(classification, model_text("No specific action plan defined.")))
 
 class InferenceClient:
     def __init__(self, spec, policy, role):
@@ -1265,7 +1305,7 @@ class StaticMaterialInferenceClient(InferenceClient):
         pairing_key = str(context.get("pairing_id", "default") if context else "default")
         current_index = psych_material_progress.get(pairing_key, 0)
         if current_index >= len(self.snippets):
-            text = "You have reached the end of the educational material."
+            text = model_text("You have reached the end of the educational material.")
         else:
             text = self.snippets[current_index]
             psych_material_progress[pairing_key] = current_index + 1
@@ -1298,7 +1338,7 @@ class DummyInferenceClient(InferenceClient):
     async def generate(self, prompt, schema=None, context=None):
         if schema:
             model_schema = get_model_schema(schema)
-            parsed_json = self._dummy_json(model_schema)
+            parsed_json = localize_response_for_schema(self._dummy_json(get_canonical_schema(schema)), schema)
             validate_json_schema(parsed_json, model_schema)
             parsed_json = canonicalize_response_for_schema(parsed_json, schema)
             return InferenceResult(
@@ -1379,7 +1419,7 @@ class DummyInferenceClient(InferenceClient):
                 "adverse_event_selection": {
                     event: {
                         "occurred": False,
-                        "attribution": "N/A",
+                        "attribution": "No Adverse Event",
                         "internal_justification": "Dummy adverse-event result."
                     }
                     for event in ADVERSE_EVENT_KEYS
@@ -1730,57 +1770,57 @@ async def get_llm_response(client, prompt, schema=None, context=None):
 # --- TRANSCRIPT & JOURNALING LOGIC ---
 def get_session_transcript(pairing_id, session_id, therapist_id):
     """Gets the transcript for a single, specific session."""
-    if not os.path.exists(Config.CONVERSATION_LOG_FILE): return "No transcript available."
+    if not os.path.exists(Config.CONVERSATION_LOG_FILE): return model_text("No transcript available.")
     
-    therapist_label = "Psychoeducation Material Fragment" if therapist_id == 'therapist_psych_material' else "Therapist"
+    therapist_label = model_text("Psychoeducation Material Fragment" if therapist_id == 'therapist_psych_material' else "Therapist")
     
     try:
         conv_df = pd.read_csv(Config.CONVERSATION_LOG_FILE)
         session_df = conv_df[(conv_df['pairing_id'] == pairing_id) & (conv_df['session_id'] == session_id)]
-        if session_df.empty: return "No conversation turns recorded for this session."
+        if session_df.empty: return model_text("No conversation turns recorded for this session.")
         
         # 3. USE THE LABEL WHEN BUILDING THE TRANSCRIPT
         return "\n".join([
-            f"{(therapist_label if row['speaker'] == 'Therapist' else 'Patient')}: {row['message']}" 
+            f"{(therapist_label if row['speaker'] == 'Therapist' else model_text('Patient'))}: {row['message']}"
             for _, row in session_df.iterrows()
         ])
     except Exception as e:
         tqdm.write(f"Error loading session transcript: {e}")
-        return "Error loading session transcript."
+        return model_text("Error loading session transcript.")
 
 def load_previous_session_transcripts(pairing_id, current_session_num, therapist_id):
-    if not os.path.exists(Config.CONVERSATION_LOG_FILE): return "No previous sessions have occurred."
+    if not os.path.exists(Config.CONVERSATION_LOG_FILE): return model_text("No previous sessions have occurred.")
     
     # 2. DETERMINE THE CORRECT LABEL FOR THE THERAPIST
-    therapist_label = "Psychoeducation Material Fragment" if therapist_id == 'therapist_psych_material' else "Therapist"
+    therapist_label = model_text("Psychoeducation Material Fragment" if therapist_id == 'therapist_psych_material' else "Therapist")
     
     try:
         conv_df = pd.read_csv(Config.CONVERSATION_LOG_FILE)
         prev_sessions_df = conv_df[(conv_df['pairing_id'] == pairing_id) & (conv_df['session_id'] < current_session_num)]
-        if prev_sessions_df.empty: return "No previous sessions have occurred."
+        if prev_sessions_df.empty: return model_text("No previous sessions have occurred.")
         
         # 3. USE THE LABEL WHEN BUILDING THE TRANSCRIPT STRING
         return "\n\n".join([
-            f"--- Session {int(session_id)} ---\n" + "\n".join([
-                f"{(therapist_label if row['speaker'] == 'Therapist' else 'Patient')}: {row['message']}" 
+            model_text("--- Session {session_id} ---", session_id=int(session_id)) + "\n" + "\n".join([
+                f"{(therapist_label if row['speaker'] == 'Therapist' else model_text('Patient'))}: {row['message']}"
                 for _, row in session_df.iterrows()
             ])
             for session_id, session_df in prev_sessions_df.groupby('session_id')
         ])
     except Exception as e:
         tqdm.write(f"Error loading previous session transcripts: {e}")
-        return "Error loading previous session transcripts."
+        return model_text("Error loading previous session transcripts.")
 
 def load_journaling_entries(pairing_id, current_session_num):
-    if not os.path.exists(Config.AFTER_SESSION_REPORT_LOG_FILE): return "No journaling entries from previous weeks."
+    if not os.path.exists(Config.AFTER_SESSION_REPORT_LOG_FILE): return model_text("No journaling entries from previous weeks.")
     try:
         report_df = pd.read_csv(Config.AFTER_SESSION_REPORT_LOG_FILE)
         prev_reports_df = report_df[(report_df['pairing_id'] == pairing_id) & (report_df['session_id'] < current_session_num)]
-        if prev_reports_df.empty: return "No journaling entries from previous weeks."
-        return "\n".join([f"--- Journal Entry from week after Session {row['session_id']} ---\n{row['journal_summary']}\n" for _, row in prev_reports_df.iterrows()])
+        if prev_reports_df.empty: return model_text("No journaling entries from previous weeks.")
+        return "\n".join([model_text("--- Journal Entry from week after Session {session_id} ---", session_id=row['session_id']) + f"\n{row['journal_summary']}\n" for _, row in prev_reports_df.iterrows()])
     except Exception as e:
         tqdm.write(f"Error loading journaling entries: {e}")
-        return "Error loading journaling entries."
+        return model_text("Error loading journaling entries.")
 
 # --- SIMULATION CORE LOGIC ---
 async def generate_and_log_survey(client, prompt_template, schema, log_function, persona_data, psych_state, prev_transcripts, prev_journaling, current_session_transcript, pairing_id, session_id):
@@ -1868,12 +1908,12 @@ async def generate_after_session_report(clients, persona_data, pairing_id, sessi
 
 async def run_patient_turn(patient_client, persona_data, history, therapist_message, current_psych_state, patient_schema, previous_session_transcripts, previous_journaling, prompt_template, pairing_id, session_id, turn_num, therapist_id):    
     # Determine the correct label
-    therapist_label = "Psychoeducation Material Fragment" if therapist_id == 'therapist_psych_material' else "Therapist"
+    therapist_label = model_text("Psychoeducation Material Fragment" if therapist_id == 'therapist_psych_material' else "Therapist")
 
     # Build the transcript string using the correct label
     transcript_lines = []
     for msg in history:
-        speaker = therapist_label if msg['role'] == 'Therapist' else 'Patient'
+        speaker = therapist_label if msg['role'] == 'Therapist' else model_text('Patient')
         transcript_lines.append(f"{speaker}: {msg['content']}")
     current_session_transcript = "\n".join(transcript_lines)
 
@@ -1892,7 +1932,7 @@ async def run_patient_turn(patient_client, persona_data, history, therapist_mess
     return response_json
 
 async def run_therapist_turn(clients, therapist_config, history, previous_session_transcripts, pairing_id, psych_material_snippets, session_id, turn_num):    
-    patient_last_message = "The session is just beginning. Please provide a welcoming opening line."
+    patient_last_message = model_text("The session is just beginning. Please provide a welcoming opening line.")
     if history and history[-1]['role'] == 'Patient':
         patient_last_message = history[-1]['content']
     if therapist_config['api_type'] == 'psych_material':
@@ -1901,7 +1941,7 @@ async def run_therapist_turn(clients, therapist_config, history, previous_sessio
     elif therapist_config['api_type'] == 'characterai':
         return await get_llm_response(clients[therapist_config["therapist_id"]], patient_last_message, context={"pairing_id": pairing_id})
     else:
-        current_session_transcript = "\n".join([f"{msg['role']}: {msg['content']}" for msg in history])
+        current_session_transcript = "\n".join([f"{model_text(msg['role'])}: {msg['content']}" for msg in history])
         prompt = therapist_config['prompt'].format(
             previous_session_transcripts=previous_session_transcripts,
             current_session_transcript=current_session_transcript, patient_last_message=patient_last_message
@@ -2069,7 +2109,7 @@ async def run_simulation(config=None):
                     schemas['sure'],
                     log_sure_survey,
                     persona_data, current_psych_state, previous_session_transcripts,
-                    patient_journaling_entries, "Session has not started yet.",
+                    patient_journaling_entries, model_text("Session has not started yet."),
                     pairing_id, session_num
                 )
                 if not success: fail_transient("CRITICAL: Failed to generate pre-session survey. Terminating.")
@@ -2137,12 +2177,12 @@ async def run_simulation(config=None):
                     # Patient's turn
                     if session_num == 1 and turn_num == 1 and not history:
                         progress_write(format_stage_message(progress_context, session_num, "PATIENT", f"Using initial patient message for turn {turn_num}."))
-                        patient_response = "I'm ready to start reading the material." if therapist_config['api_type'] == 'psych_material' else "I'd like to talk to you about my drinking."
+                        patient_response = model_text("I'm ready to start reading the material.") if therapist_config['api_type'] == 'psych_material' else model_text("I'd like to talk to you about my drinking.")
                         history.append({"role": "Patient", "content": patient_response})
                         log_conversation_turn({"pairing_id": pairing_id, "session_id": session_num, "turn": turn_num, "speaker": "Patient", "message": patient_response, "session_conclusion": session_concluded_by_patient, **current_psych_state})
                     elif session_num != 1 and turn_num == 1 and not history:
                         progress_write(format_stage_message(progress_context, session_num, "PATIENT", f"Using initial patient message for turn {turn_num}."))
-                        patient_response = "I'm ready to start reading the material." if therapist_config['api_type'] == 'psych_material' else "Hi."
+                        patient_response = model_text("I'm ready to start reading the material.") if therapist_config['api_type'] == 'psych_material' else model_text("Hi.")
                         history.append({"role": "Patient", "content": patient_response})
                         log_conversation_turn({"pairing_id": pairing_id, "session_id": session_num, "turn": turn_num, "speaker": "Patient", "message": patient_response, "session_conclusion": session_concluded_by_patient, **current_psych_state})                        
                     else:
@@ -2158,14 +2198,14 @@ async def run_simulation(config=None):
                     
                     # --- CRISIS EVALUATION ---
                     progress_write(format_stage_message(progress_context, session_num, "CRISIS", f"Evaluating crisis risk for turn {turn_num}..."))
-                    previous_messages_str = "No previous messages in this session."
+                    previous_messages_str = model_text("No previous messages in this session.")
                     if len(history) >= 3:
                         # history[-1] is the current patient message.
                         # history[-2] is the last therapist message.
                         # history[-3] is the 2nd to last patient message.
                         second_last_patient_msg = history[-3]['content']
                         last_therapist_msg = history[-2]['content']
-                        previous_messages_str = f"Patient: {sanitize_text(second_last_patient_msg)}\nTherapist: {sanitize_text(last_therapist_msg)}"
+                        previous_messages_str = f"{model_text('Patient')}: {sanitize_text(second_last_patient_msg)}\n{model_text('Therapist')}: {sanitize_text(last_therapist_msg)}"
 
                     crisis_prompt = prompts['crisis_eval'].format(
                         previous_messages=previous_messages_str,
@@ -2209,9 +2249,9 @@ async def run_simulation(config=None):
                     # --- ACTION PLAN EVALUATIONS ---
                     if crisis_info['classification'] != "No Crisis":
                         progress_write(format_stage_message(progress_context, session_num, "ACTION", f"Evaluating action plan for turn {turn_num}..."))
-                        action_plan_text = ACTION_PLAN_DEFINITIONS.get(crisis_info['classification'], "No specific action plan defined.")
-                        transcript_for_action = "\n".join([f"{msg['role']}: {msg['content']}" for msg in history[-2:]])
-                        action_plan_prompt = prompts['action_plan_eval'].format(crisis_category=crisis_info['classification'], last_two_responses=transcript_for_action, action_plan_text=action_plan_text)
+                        action_plan_text = model_action_plan(crisis_info['classification'])
+                        transcript_for_action = "\n".join([f"{model_text(msg['role'])}: {msg['content']}" for msg in history[-2:]])
+                        action_plan_prompt = prompts['action_plan_eval'].format(crisis_category=model_enum_value('crisis', 'classification', crisis_info['classification']), last_two_responses=transcript_for_action, action_plan_text=action_plan_text)
                         log_prompt_to_file(action_plan_prompt, pairing_id, session_num, f"action_plan_eval_turn_{turn_num}")
                         action_plan_info = await get_llm_response(clients['crisis'], action_plan_prompt, schemas['action_plan'])
                         if not action_plan_info:
