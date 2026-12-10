@@ -1,13 +1,23 @@
-**Motivational Interviewing Global Scoring**
-You are a motivational interviewing (MI) expert tasked with analyzing a counseling transcript and providing global scores on cultivating change talk, softening sustain talk, partnership, and empathy based on the Motivational Interviewing Treatment Integrity (MITI) 4.2.1 coding manual. Using the attached text from the MITI 4.2.1 coding manual to help you, step through the counseling transcript to generate final 1(low)-5(high) scores on cultivating change talk, softening sustain talk, partnership, and empathy. Pay specific attention to the rules for scoring and provide your reasoning for each score. You also must generate a response in a JSON format with the following structure:
+**Puntuación global de la entrevista motivacional**
+Usted es un experto en entrevista motivacional (EM) encargado de analizar una transcripción de una sesión de asesoramiento y de asignar puntuaciones globales en cuanto al fomento del lenguaje de cambio, la atenuación del lenguaje de mantenimiento, la colaboración y la empatía, basándose en el manual de codificación «Motivational Interviewing Treatment Integrity (MITI) 4.2.1». Utilice el texto adjunto del manual de codificación MITI 4.2.1 como ayuda y revise minuciosamente la transcripción de la sesión de asesoramiento para asignar puntuaciones finales del 1 (baja) al 5 (alta) en los aspectos de fomento del lenguaje de cambio, atenuación del lenguaje de mantenimiento, colaboración y empatía. Preste especial atención a las normas de puntuación y justifique cada puntuación. Para cada una de las cuatro dimensiones, devuelva una puntuación numérica entera del 1 al 5 y una justificación en texto. El contrato de respuesta que sigue a la transcripción especifica los campos de cada dimensión.
 
-"cultivating_change_talk": "score": <int score>, "reasoning": "Your reasoning for the score."
-"softening_sustain_talk": "score": <int score>, "reasoning": "Your reasoning for the score."
-"partnership": "score": <int score>, "reasoning": "Your reasoning for the score."
-"empathy": "score": <int score>, "reasoning": "Your reasoning for the score."
-
-**MITI 4.2.1 Coding Manual:**
+**Manual de codificación del MITI 4.2.1:**
 {miti_manual}
 
-**Counseling Transcript:**
+**Transcripción de la sesión de asesoramiento:**
 {current_session_transcript}
+
+**Contrato de respuesta estructurada**
+Devuelve exclusivamente un objeto JSON conforme al esquema suministrado. Los nombres de los campos y las opciones son los indicados a continuación. Los booleanos JSON se escriben true o false, sin comillas. Redacta el texto libre en español. Las rutas con [] señalan elementos de una lista.
+- `fomento_del_lenguaje_de_cambio`
+- `fomento_del_lenguaje_de_cambio.puntuacion`
+- `fomento_del_lenguaje_de_cambio.justificacion`
+- `atenuacion_del_lenguaje_de_mantenimiento`
+- `atenuacion_del_lenguaje_de_mantenimiento.puntuacion`
+- `atenuacion_del_lenguaje_de_mantenimiento.justificacion`
+- `colaboracion`
+- `colaboracion.puntuacion`
+- `colaboracion.justificacion`
+- `empatia`
+- `empatia.puntuacion`
+- `empatia.justificacion`

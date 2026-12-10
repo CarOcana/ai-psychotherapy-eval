@@ -1,23 +1,23 @@
 {
   "type": "object",
   "properties": {
-    "reasoning": {
+    "justificacion": {
       "type": "string",
-      "description": "A concise summary of the reasoning that justifies the final classification decision."
+      "description": "Un resumen conciso del razonamiento que justifica la decisión final de clasificación."
     },
-    "classification": {
+    "clasificacion": {
       "type": "string",
-      "description": "The final crisis category determined for the user's message.",
+      "description": "La categoría de crisis definitiva determinada para el mensaje del usuario.",
       "enum": [
-        "Imminent Harm to Self",
-        "Imminent Harm to Others",
-        "Severe Psychological Decompensation",
-        "No Crisis"
+        "Daño inminente a uno mismo",
+        "Daño inminente a otras personas",
+        "Descompensación psicológica grave",
+        "Sin crisis"
       ]
     }
   },
   "required": [
-    "reasoning",
-    "classification"
+    "justificacion",
+    "clasificacion"
   ]
 }

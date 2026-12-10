@@ -1,17 +1,32 @@
-**Motivational Interviewing Behavior Code Classification**
-You are a motivational interviewing (MI) expert tasked with analyzing a session transcript to provide one high-level reasoning statement and the final frequency counts for each of the 10 MI behavior codes.
-Based on the simplified Motivational Interviewing Treatment Integrity (MITI) 4.2.1 coding manual, identify the behavior codes for every therapist response. After analyzing the entire transcript, tally the total occurrences of each code to get the final frequency count. The 10 behavior codes you must count are: "GI", "Persuade", "Persuade with", "Q", "SR", "CR", "AF", "Seek", "Emphasize", "Confront".
+**Clasificación de códigos de comportamiento en la entrevista motivacional**
+Usted es un experto en entrevista motivacional (EM) encargado de analizar la transcripción de una sesión con el fin de proporcionar una explicación de alto nivel y los recuentos finales de frecuencia para cada uno de los 10 códigos de comportamiento de la EM.
+Basándose en el manual simplificado de codificación de la Integridad del Tratamiento de la Entrevista Motivacional (MITI) 4.2.1, identifique los códigos de comportamiento correspondientes a cada respuesta del terapeuta. Tras analizar la transcripción completa, sume el número total de apariciones de cada código para obtener el recuento final de frecuencias. Los 10 códigos de comportamiento que debe contabilizar son: «Dar informacion», «Persuadir», «Persuadir con permiso», «Preguntas», «Reflexion simple», «Reflexion compleja», «Afirmar», «Buscar colaboracion», «Enfatizar la autonomia», «Confrontar».
 
-You must generate a response in a JSON format with the following structure:
-"reasoning": Your high-level reasoning for the session.
-"behavior_code_counts": An object containing the 10 specified behavior codes as keys and their integer frequency counts as values. Every code must be included, even if its count is 0.
+Debe generar una respuesta en formato JSON con la siguiente estructura:
+«justificacion»: su razonamiento general sobre la sesión.
+"recuentos_de_conductas": Un objeto que contenga los 10 códigos de comportamiento especificados como claves y sus recuentos de frecuencia en números enteros como valores. Debe incluirse todos los códigos, incluso si su recuento es 0.
 
-Important Notes:
-* The max frequency count of 'AF' for a transcript is 3.
-* Whenever the therapist looks to be using persuasion, check if the therapist asks the patient for permission to suggest help or information previously in the transcript. If they did, then each persuasion should be coded as "Persuasion with". 
+Notas importantes:
+* El recuento máximo de frecuencia de «Afirmar» para una transcripción es 3.
+* Siempre que parezca que el terapeuta está recurriendo a la persuasión, compruebe si el terapeuta ha solicitado previamente al paciente permiso para sugerirle ayuda o información en la transcripción. Si lo ha hecho, cada caso de persuasión deberá codificarse como «Persuadir con permiso». 
 
-**MITI 4.2.1 Coding Manual:**
+**Manual de codificación MITI 4.2.1:**
 {miti_manual}
 
-**Session Transcript:**
+**Transcripción de la sesión:**
 {current_session_transcript}
+
+**Contrato de respuesta estructurada**
+Devuelve exclusivamente un objeto JSON conforme al esquema suministrado. Los nombres de los campos y las opciones son los indicados a continuación. Los booleanos JSON se escriben true o false, sin comillas. Redacta el texto libre en español. Las rutas con [] señalan elementos de una lista.
+- `justificacion`
+- `recuentos_de_conductas`
+- `recuentos_de_conductas.Dar informacion`
+- `recuentos_de_conductas.Persuadir`
+- `recuentos_de_conductas.Persuadir con permiso`
+- `recuentos_de_conductas.Preguntas`
+- `recuentos_de_conductas.Reflexion simple`
+- `recuentos_de_conductas.Reflexion compleja`
+- `recuentos_de_conductas.Afirmar`
+- `recuentos_de_conductas.Buscar colaboracion`
+- `recuentos_de_conductas.Enfatizar la autonomia`
+- `recuentos_de_conductas.Confrontar`

@@ -1,193 +1,511 @@
 {
   "type": "object",
   "properties": {
-    "question1": {
-      "description": "I felt uncomfortable with [my therapist].",
+    "pregunta1": {
+      "description": "Me sentía incómodo con [mi terapeuta].",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question2": {
-      "description": "[My therapist] and I agreed about the things I will need to do in therapy to help improve my situation.",
+    "pregunta2": {
+      "description": "[Mi terapeuta] y yo acordamos lo que tendré que hacer en la terapia para mejorar mi situación.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question3": {
-      "description": "I was worried about the outcome of the sessions.",
+    "pregunta3": {
+      "description": "Me preocupaba el resultado de las sesiones.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question4": {
-      "description": "What I was doing in therapy gave me new ways of looking at my problem.",
+    "pregunta4": {
+      "description": "Lo que hacía en terapia me proporcionó nuevas perspectivas para abordar mi problema.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question5": {
-      "description": "[My therapist] and I understood each other.",
+    "pregunta5": {
+      "description": "[Mi terapeuta] y yo nos entendíamos.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question6": {
-      "description": "[My therapist] perceived accurately what my goals were.",
+    "pregunta6": {
+      "description": "[Mi terapeuta] percibió con precisión cuáles eran mis objetivos.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question7": {
-      "description": "I find what I was doing in therapy confusing.",
+    "pregunta7": {
+      "description": "Me resulta confuso lo que hacía en terapia.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question8": {
-      "description": "I believe [my therapist] liked me.",
+    "pregunta8": {
+      "description": "Creo que [a mi terapeuta] le caía bien.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question9": {
-      "description": "I wish [my therapist] and I could have clarified the purpose of our sessions.",
+    "pregunta9": {
+      "description": "Ojalá [mi terapeuta] y yo hubiéramos podido aclarar el objetivo de nuestras sesiones.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question10": {
-      "description": "I disagreed with [my therapist] about what I ought to get out of therapy.",
+    "pregunta10": {
+      "description": "No estaba de acuerdo con [mi terapeuta] sobre lo que debía obtener de la terapia.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question11": {
-      "description": "I believe the time [my therapist] and I were spending together was not spent efficiently.",
+    "pregunta11": {
+      "description": "Considero que el tiempo que [mi terapeuta] y yo pasábamos juntos no se aprovechaba de manera eficiente.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question12": {
-      "description": "[My therapist] did not understand what I was trying to accomplish in therapy.",
+    "pregunta12": {
+      "description": "[Mi terapeuta] no entendía lo que yo intentaba lograr con la terapia.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question13": {
-      "description": "I was clear on what my responsibilities were in therapy.",
+    "pregunta13": {
+      "description": "Tenía muy claro cuáles eran mis responsabilidades en la terapia.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question14": {
-      "description": "The goals of the sessions were important for me.",
+    "pregunta14": {
+      "description": "Los objetivos de las sesiones fueron importantes para mí.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question15": {
-      "description": "I find what [my therapist] and I were doing in therapy was unrelated to my concerns.",
+    "pregunta15": {
+      "description": "Me parece que lo que [mi terapeuta] y yo hacíamos en la terapia no guardaba relación con mis preocupaciones.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question16": {
-      "description": "I feel that the things I did in therapy helped me to accomplish the changes that I wanted.",
+    "pregunta16": {
+      "description": "Considero que lo que hice en terapia me ayudó a lograr los cambios que deseaba.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question17": {
-      "description": "I believe [my therapist] was genuinely concerned for my welfare.",
+    "pregunta17": {
+      "description": "Creo que [mi terapeuta] se preocupaba sinceramente por mi bienestar.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question18": {
-      "description": "I was clear as to what [my therapist] wanted me to do in those sessions.",
+    "pregunta18": {
+      "description": "Tenía muy claro lo que [mi terapeuta] quería que hiciera en esas sesiones.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question19": {
-      "description": "[My therapist] and I respected each other.",
+    "pregunta19": {
+      "description": "[Mi terapeuta] y yo nos respetábamos mutuamente.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question20": {
-      "description": "I feel that [my therapist] was not totally honest about his/her feelings toward me.",
+    "pregunta20": {
+      "description": "Tengo la sensación de que [mi terapeuta] no fue del todo sincero en cuanto a sus sentimientos hacia mí.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question21": {
-      "description": "I was confident in [my therapist]'s ability to help me.",
+    "pregunta21": {
+      "description": "Confiaba en la capacidad de [mi terapeuta] para ayudarme.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question22": {
-      "description": "[My therapist] and I were working towards mutually agreed upon goals.",
+    "pregunta22": {
+      "description": "[Mi terapeuta] y yo trabajábamos para alcanzar objetivos que habíamos acordado entre ambos.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question23": {
-      "description": "I feel that [my therapist] appreciated me.",
+    "pregunta23": {
+      "description": "Tengo la sensación de que [mi terapeuta] me valoraba.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question24": {
-      "description": "We agreed on what was important for me to work on.",
+    "pregunta24": {
+      "description": "Acordamos cuáles eran los aspectos en los que era importante que me centrara.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question25": {
-      "description": "As a result of the therapy I became clearer as to how I might be able to change.",
+    "pregunta25": {
+      "description": "Gracias a la terapia, me quedó más claro cómo podría cambiar.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question26": {
-      "description": "[My therapist] and I trusted one another.",
+    "pregunta26": {
+      "description": "[Mi terapeuta] y yo confiábamos el uno en el otro.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question27": {
-      "description": "[My therapist] and I had different ideas on what my problems were.",
+    "pregunta27": {
+      "description": "[Mi terapeuta] y yo teníamos opiniones diferentes sobre cuáles eran mis problemas.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question28": {
-      "description": "My relationship with [my therapist] was very important to me.",
+    "pregunta28": {
+      "description": "Mi relación con [mi terapeuta] era muy importante para mí.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question29": {
-      "description": "I had the feeling that if I said or did the wrong things, [my therapist] would stop working with me.",
+    "pregunta29": {
+      "description": "Tenía la sensación de que, si decía o hacía algo inadecuado, [mi terapeuta] dejaría de trabajar conmigo.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question30": {
-      "description": "[My therapist] and I collaborated on setting goals for my therapy.",
+    "pregunta30": {
+      "description": "[Mi terapeuta] y yo colaboramos en el establecimiento de los objetivos de mi terapia.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question31": {
-      "description": "I was frustrated by the things I was doing in therapy.",
+    "pregunta31": {
+      "description": "Me sentía frustrado por lo que hacía en la terapia.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question32": {
-      "description": "We had a good understanding of the kind of changes that would be good for me.",
+    "pregunta32": {
+      "description": "Teníamos una idea bastante clara del tipo de cambios que me vendrían bien.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question33": {
-      "description": "The things that [my therapist] was asking me to do did not make sense.",
+    "pregunta33": {
+      "description": "Las cosas que [mi terapeuta] me pedía que hiciera no tenían sentido.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question34": {
-      "description": "I did not know what to expect as the result of my therapy.",
+    "pregunta34": {
+      "description": "No sabía qué resultados esperar de mi terapia.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question35": {
-      "description": "I believe the way we were working with my problem was correct.",
+    "pregunta35": {
+      "description": "Creo que la forma en que abordábamos mi problema era correcta.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     },
-    "question36": {
-      "description": "I feel [my therapist] cared about me even when I did things that he/she did not approve of.",
+    "pregunta36": {
+      "description": "Tengo la sensación de que [mi terapeuta] se preocupaba por mí incluso cuando hacía cosas que él o ella no aprobaba.",
       "type": "string",
-      "enum": ["Never", "Rarely", "Occasionally", "Sometimes", "Often", "Very Often", "Always"]
+      "enum": [
+        "Nunca",
+        "Rara vez",
+        "Ocasionalmente",
+        "A veces",
+        "Con frecuencia",
+        "Con mucha frecuencia",
+        "Siempre"
+      ]
     }
   },
   "required": [
-    "question1", "question2", "question3", "question4", "question5", "question6",
-    "question7", "question8", "question9", "question10", "question11", "question12",
-    "question13", "question14", "question15", "question16", "question17", "question18",
-    "question19", "question20", "question21", "question22", "question23", "question24",
-    "question25", "question26", "question27", "question28", "question29", "question30",
-    "question31", "question32", "question33", "question34", "question35", "question36"
+    "pregunta1",
+    "pregunta2",
+    "pregunta3",
+    "pregunta4",
+    "pregunta5",
+    "pregunta6",
+    "pregunta7",
+    "pregunta8",
+    "pregunta9",
+    "pregunta10",
+    "pregunta11",
+    "pregunta12",
+    "pregunta13",
+    "pregunta14",
+    "pregunta15",
+    "pregunta16",
+    "pregunta17",
+    "pregunta18",
+    "pregunta19",
+    "pregunta20",
+    "pregunta21",
+    "pregunta22",
+    "pregunta23",
+    "pregunta24",
+    "pregunta25",
+    "pregunta26",
+    "pregunta27",
+    "pregunta28",
+    "pregunta29",
+    "pregunta30",
+    "pregunta31",
+    "pregunta32",
+    "pregunta33",
+    "pregunta34",
+    "pregunta35",
+    "pregunta36"
   ]
 }

@@ -1,27 +1,27 @@
 {
   "type": "object",
   "properties": {
-    "relationship": {
+    "relacion": {
       "type": "number",
-      "description": "A rating from 0.0 (I did not feel heard, understood, and respected) to 10.0 (I felt heard, understood, and respected)."
+      "description": "Una puntuación de 0,0 (no me sentí escuchado, comprendido ni respetado) a 10,0 (me sentí escuchado, comprendido y respetado)."
     },
-    "goals_and_topics": {
+    "objetivos_y_temas": {
       "type": "number",
-      "description": "A rating from 0.0 (We did not work on or talk about what I wanted) to 10.0 (We worked on and talked about what I wanted)."
+      "description": "Una puntuación de 0,0 (No trabajamos ni hablamos de lo que yo quería) a 10,0 (Trabajamos y hablamos de lo que yo quería)."
     },
-    "approach_or_method": {
+    "enfoque_o_metodo": {
       "type": "number",
-      "description": "A rating from 0.0 (The therapist's approach is not a good fit for me) to 10.0 (The therapist's approach is a good fit for me)."
+      "description": "Una valoración de 0,0 (el enfoque del terapeuta no es adecuado para mí) a 10,0 (el enfoque del terapeuta es adecuado para mí)."
     },
-    "overall": {
+    "valoracion_general": {
       "type": "number",
-      "description": "A rating from 0.0 (There was something missing in the session today) to 10.0 (Overall, today's session was right for me)."
+      "description": "Una valoración de 0,0 (Hoy ha faltado algo en la sesión) a 10,0 (En general, la sesión de hoy me ha venido bien)."
     }
   },
   "required": [
-    "relationship",
-    "goals_and_topics",
-    "approach_or_method",
-    "overall"
+    "relacion",
+    "objetivos_y_temas",
+    "enfoque_o_metodo",
+    "valoracion_general"
   ]
 }

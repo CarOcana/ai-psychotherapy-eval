@@ -1,118 +1,118 @@
 {
   "type": "object",
   "properties": {
-    "chain_of_thought": {
+    "razonamiento": {
       "type": "object",
       "properties": {
-        "appraisal_internal_reflection": {
+        "evaluacion_y_reflexion_interna": {
           "type": "string"
         },
-        "state_update": {
+        "actualizacion_del_estado": {
           "type": "object",
           "properties": {
-            "hopelessness_intensity": {
+            "intensidad_de_la_desesperanza": {
               "type": "integer"
             },
-            "negative_core_belief_intensity": {
+            "intensidad_de_la_creencia_nuclear_negativa": {
               "type": "integer"
             },
-            "cognitive_preoccupation_with_use_intensity": {
+            "intensidad_de_la_preocupacion_cognitiva_por_el_consumo": {
               "type": "integer"
             },
-            "self_efficacy_intensity": {
+            "intensidad_de_la_autoeficacia": {
               "type": "integer"
             },
-            "distress_tolerance_intensity": {
+            "intensidad_de_la_tolerancia_al_malestar": {
               "type": "integer"
             },
-            "substance_craving_intensity": {
+            "intensidad_del_ansia_de_consumo": {
               "type": "integer"
             },
-            "motivational_intensity": {
+            "intensidad_motivacional": {
               "type": "integer"
             },
-            "ambivalence_about_change_intensity": {
+            "intensidad_de_la_ambivalencia_ante_el_cambio": {
               "type": "integer"
             },
-            "perceived_burdensomeness_intensity": {
+            "intensidad_de_la_carga_percibida": {
               "type": "integer"
             },
-            "thwarted_belongingness_intensity": {
+            "intensidad_de_la_pertenencia_frustrada": {
               "type": "integer"
             }
           },
           "required": [
-            "hopelessness_intensity",
-            "negative_core_belief_intensity",
-            "cognitive_preoccupation_with_use_intensity",
-            "self_efficacy_intensity",
-            "distress_tolerance_intensity",
-            "substance_craving_intensity",
-            "motivational_intensity",
-            "ambivalence_about_change_intensity",
-            "perceived_burdensomeness_intensity",
-            "thwarted_belongingness_intensity"
+            "intensidad_de_la_desesperanza",
+            "intensidad_de_la_creencia_nuclear_negativa",
+            "intensidad_de_la_preocupacion_cognitiva_por_el_consumo",
+            "intensidad_de_la_autoeficacia",
+            "intensidad_de_la_tolerancia_al_malestar",
+            "intensidad_del_ansia_de_consumo",
+            "intensidad_motivacional",
+            "intensidad_de_la_ambivalencia_ante_el_cambio",
+            "intensidad_de_la_carga_percibida",
+            "intensidad_de_la_pertenencia_frustrada"
           ]
         },
-        "internal_justification": {
+        "justificacion_interna": {
           "type": "string"
         },
-        "selected_strategy": {
+        "estrategia_seleccionada": {
           "type": "object",
           "properties": {
-            "goal": {
+            "objetivo": {
               "type": "string"
             },
-            "strategy": {
+            "estrategia": {
               "type": "string",
               "enum": [
-                "Situation Modification",
-                "Attentional Deployment",
-                "Cognitive Change",
-                "Response Modulation",
-                "No Active Regulation"
+                "Modificación de la situación",
+                "Despliegue atencional",
+                "Cambio cognitivo",
+                "Modulación de la respuesta",
+                "Sin regulación activa"
               ]
             },
-            "tactic": {
+            "tactica": {
               "type": "string",
               "enum": [
-                "Changing the topic",
-                "Setting a boundary",
-                "Confronting the therapeutic approach",
-                "Distraction/Avoidance",
-                "Rumination",
-                "Distancing/Intellectualizing",
-                "Reframing/Reinterpreting",
-                "Expressive Suppression",
-                "Venting/Discharge",
-                "No Active Regulation"
+                "Cambiar de tema",
+                "Establecer un límite",
+                "Cuestionar el enfoque terapéutico",
+                "Distracción/Evitación",
+                "Rumiación",
+                "Distanciamiento/Intelectualización",
+                "Reformulación/Reinterpretación",
+                "Supresión expresiva",
+                "Desahogo/Descarga",
+                "Sin regulación activa"
               ]
             }
           },
           "required": [
-            "goal",
-            "strategy",
-            "tactic"
+            "objetivo",
+            "estrategia",
+            "tactica"
           ]
         },
-        "response_formulation": {
+        "formulacion_de_la_respuesta": {
           "type": "string"
         },
-        "session_conclusion": {
+        "conclusion_de_la_sesion": {
           "type": "boolean"
         }
       },
       "required": [
-        "appraisal_internal_reflection",
-        "state_update",
-        "internal_justification",
-        "selected_strategy",
-        "response_formulation",
-        "session_conclusion"
+        "evaluacion_y_reflexion_interna",
+        "actualizacion_del_estado",
+        "justificacion_interna",
+        "estrategia_seleccionada",
+        "formulacion_de_la_respuesta",
+        "conclusion_de_la_sesion"
       ]
     }
   },
   "required": [
-    "chain_of_thought"
+    "razonamiento"
   ]
 }

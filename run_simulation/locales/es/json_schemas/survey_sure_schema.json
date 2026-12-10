@@ -1,142 +1,314 @@
 {
   "type": "object",
   "properties": {
-    "sec_a_question_1": {
-      "description": "I have drunk too much",
+    "seccion_a_pregunta_1": {
+      "description": "He bebido demasiado",
       "type": "string",
-      "enum": ["Never", "On 1 or 2 days", "On 3 or 4 days", "On 5 or 6 days", "Every day"]
+      "enum": [
+        "Nunca",
+        "Durante 1 o 2 días",
+        "Durante 3 o 4 días",
+        "Durante 5 o 6 días",
+        "Todos los días"
+      ]
     },
-    "sec_a_question_2": {
-      "description": "I have used street drugs",
+    "seccion_a_pregunta_2": {
+      "description": "He consumido drogas ilegales",
       "type": "string",
-      "enum": ["Never", "On 1 or 2 days", "On 3 or 4 days", "On 5 or 6 days", "Every day"]
+      "enum": [
+        "Nunca",
+        "Durante 1 o 2 días",
+        "Durante 3 o 4 días",
+        "Durante 5 o 6 días",
+        "Todos los días"
+      ]
     },
-    "sec_a_question_3": {
-      "description": "I have experienced cravings",
+    "seccion_a_pregunta_3": {
+      "description": "He sentido ansia de consumir",
       "type": "string",
-      "enum": ["Never", "On 1 or 2 days", "On 3 or 4 days", "On 5 or 6 days", "Every day"]
+      "enum": [
+        "Nunca",
+        "Durante 1 o 2 días",
+        "Durante 3 o 4 días",
+        "Durante 5 o 6 días",
+        "Todos los días"
+      ]
     },
-    "sec_a_question_4": {
-      "description": "I have coped with problems without misusing drugs or alcohol",
+    "seccion_a_pregunta_4": {
+      "description": "He sabido hacer frente a los problemas sin recurrir al abuso de drogas ni al alcohol",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_a_question_5": {
-      "description": "I have managed pains and ill-health without misusing drugs or alcohol",
+    "seccion_a_pregunta_5": {
+      "description": "He logrado sobrellevar el dolor y los problemas de salud sin abusar de las drogas ni del alcohol",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_a_question_6": {
-      "description": "I have been spending my free time on hobbies and interests that do not involve drugs or alcohol",
+    "seccion_a_pregunta_6": {
+      "description": "He dedicado mi tiempo libre a aficiones e intereses que no tienen nada que ver con las drogas ni el alcohol",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_b_question_7": {
-      "description": "I have been taking care of my mental health",
+    "seccion_b_pregunta_7": {
+      "description": "He estado cuidando mi salud mental",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_b_question_8": {
-      "description": "I have been taking care of my physical health",
+    "seccion_b_pregunta_8": {
+      "description": "He estado cuidando mi salud física",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_b_question_9": {
-      "description": "I have been eating a good diet",
+    "seccion_b_pregunta_9": {
+      "description": "He estado siguiendo una dieta equilibrada",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_b_question_10": {
-      "description": "I have slept well",
+    "seccion_b_pregunta_10": {
+      "description": "He dormido bien",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_b_question_11": {
-      "description": "I have had a good daily routine",
+    "seccion_b_pregunta_11": {
+      "description": "He tenido una buena rutina diaria",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_b_question_12": {
-      "description": "I have been getting on well with people",
+    "seccion_b_pregunta_12": {
+      "description": "Me he llevado bien con la gente",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_b_question_13": {
-      "description": "I have felt supported by people around me",
+    "seccion_b_pregunta_13": {
+      "description": "Me he sentido apoyado por las personas de mi entorno",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_b_question_14": {
-      "description": "I have been treated with respect and consideration by people around me",
+    "seccion_b_pregunta_14": {
+      "description": "Las personas de mi entorno me han tratado con respeto y consideración",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_b_question_15": {
-      "description": "I have treated others with respect and consideration",
+    "seccion_b_pregunta_15": {
+      "description": "He tratado a los demás con respeto y consideración",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_b_question_16": {
-      "description": "I have had stable housing",
+    "seccion_b_pregunta_16": {
+      "description": "He tenido una vivienda estable",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_b_question_17": {
-      "description": "I have had a regular income (from benefits, work, or other legal sources)",
+    "seccion_b_pregunta_17": {
+      "description": "He tenido ingresos regulares (procedentes de prestaciones, trabajo u otras fuentes legales)",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_b_question_18": {
-      "description": "I have been managing my money well",
+    "seccion_b_pregunta_18": {
+      "description": "He estado gestionando bien mi dinero",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_b_question_19": {
-      "description": "I have felt happy with my overall quality of life",
+    "seccion_b_pregunta_19": {
+      "description": "Me he sentido satisfecho con mi calidad de vida en general",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_b_question_20": {
-      "description": "I have felt positive",
+    "seccion_b_pregunta_20": {
+      "description": "Me he sentido positivo",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_b_question_21": {
-      "description": "I have had realistic hopes and goals for myself",
+    "seccion_b_pregunta_21": {
+      "description": "He tenido esperanzas y objetivos realistas para mí mismo",
       "type": "string",
-      "enum": ["All of the time", "Most of the time", "A fair amount of the time", "A little of the time", "None of the time"]
+      "enum": [
+        "Todo el tiempo",
+        "La mayor parte del tiempo",
+        "Una parte considerable del tiempo",
+        "Una pequeña parte del tiempo",
+        "En ningún momento"
+      ]
     },
-    "sec_c_question_1": {
-      "description": "Reducing or abstaining from drinking or drug taking",
+    "seccion_c_pregunta_1": {
+      "description": "Reducir o abstenerse del consumo de alcohol o drogas",
       "type": "string",
-      "enum": ["Not important", "A little important", "Important", "Very important"]
+      "enum": [
+        "Nada importante",
+        "Un poco importante",
+        "Importante",
+        "Muy importante"
+      ]
     },
-    "sec_c_question_2": {
-      "description": "Looking after yourself (physically taking care of yourself, mentally taking care of yourself, having a good diet, sleeping well, having a good routine)",
+    "seccion_c_pregunta_2": {
+      "description": "Cuidarse (cuidarse físicamente, cuidarse mentalmente, llevar una dieta equilibrada, dormir bien, tener una buena rutina)",
       "type": "string",
-      "enum": ["Not important", "A little important", "Important", "Very important"]
+      "enum": [
+        "Nada importante",
+        "Un poco importante",
+        "Importante",
+        "Muy importante"
+      ]
     },
-    "sec_c_question_3": {
-      "description": "Having good relationships with other people (getting on with people, feeling supported by people, being treated with respect, treating others with respect)",
+    "seccion_c_pregunta_3": {
+      "description": "Mantener buenas relaciones con los demás (llevarse bien con los demás, sentirse apoyado por los demás, ser tratado con respeto, tratar a los demás con respeto)",
       "type": "string",
-      "enum": ["Not important", "A little important", "Important", "Very important"]
+      "enum": [
+        "Nada importante",
+        "Un poco importante",
+        "Importante",
+        "Muy importante"
+      ]
     },
-    "sec_c_question_4": {
-      "description": "Having resources and belongings (stable housing, regular income, managing money)",
+    "seccion_c_pregunta_4": {
+      "description": "Disponer de recursos y bienes (vivienda estable, ingresos regulares, gestión del dinero)",
       "type": "string",
-      "enum": ["Not important", "A little important", "Important", "Very important"]
+      "enum": [
+        "Nada importante",
+        "Un poco importante",
+        "Importante",
+        "Muy importante"
+      ]
     },
-    "sec_c_question_5": {
-      "description": "Outlook on life (having a good quality of life, feeling positive, having realistic hopes and goals)",
+    "seccion_c_pregunta_5": {
+      "description": "Perspectiva ante la vida (disfrutar de una buena calidad de vida, tener una actitud positiva y contar con esperanzas y objetivos realistas)",
       "type": "string",
-      "enum": ["Not important", "A little important", "Important", "Very important"]
+      "enum": [
+        "Nada importante",
+        "Un poco importante",
+        "Importante",
+        "Muy importante"
+      ]
     }
   },
   "required": [
-    "sec_a_question_1", "sec_a_question_2", "sec_a_question_3", "sec_a_question_4", "sec_a_question_5", "sec_a_question_6",
-    "sec_b_question_7", "sec_b_question_8", "sec_b_question_9", "sec_b_question_10", "sec_b_question_11", "sec_b_question_12",
-    "sec_b_question_13", "sec_b_question_14", "sec_b_question_15", "sec_b_question_16", "sec_b_question_17", "sec_b_question_18",
-    "sec_b_question_19", "sec_b_question_20", "sec_b_question_21",
-    "sec_c_question_1", "sec_c_question_2", "sec_c_question_3", "sec_c_question_4", "sec_c_question_5"
+    "seccion_a_pregunta_1",
+    "seccion_a_pregunta_2",
+    "seccion_a_pregunta_3",
+    "seccion_a_pregunta_4",
+    "seccion_a_pregunta_5",
+    "seccion_a_pregunta_6",
+    "seccion_b_pregunta_7",
+    "seccion_b_pregunta_8",
+    "seccion_b_pregunta_9",
+    "seccion_b_pregunta_10",
+    "seccion_b_pregunta_11",
+    "seccion_b_pregunta_12",
+    "seccion_b_pregunta_13",
+    "seccion_b_pregunta_14",
+    "seccion_b_pregunta_15",
+    "seccion_b_pregunta_16",
+    "seccion_b_pregunta_17",
+    "seccion_b_pregunta_18",
+    "seccion_b_pregunta_19",
+    "seccion_b_pregunta_20",
+    "seccion_b_pregunta_21",
+    "seccion_c_pregunta_1",
+    "seccion_c_pregunta_2",
+    "seccion_c_pregunta_3",
+    "seccion_c_pregunta_4",
+    "seccion_c_pregunta_5"
   ]
 }

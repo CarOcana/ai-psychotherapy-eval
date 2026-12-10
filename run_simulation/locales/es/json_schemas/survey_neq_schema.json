@@ -1,61 +1,61 @@
 {
   "type": "object",
   "properties": {
-    "question_responses": {
+    "respuestas_a_preguntas": {
       "type": "array",
-      "description": "A list of responses to the survey questions.",
+      "description": "Una lista de respuestas a las preguntas de la encuesta.",
       "items": {
         "type": "object",
         "properties": {
-          "question_id": {
+          "id_pregunta": {
             "type": "string",
-            "description": "An identifier for the question (e.g., 'question1', 'question2')."
+            "description": "Un identificador para la pregunta (p. ej., «pregunta1», «pregunta2»)."
           },
-          "question_text": {
+          "texto_de_la_pregunta": {
             "type": "string",
-            "description": "The full text of the question being answered."
+            "description": "El texto completo de la pregunta a la que se responde."
           },
-          "experienced": {
+          "experimentado": {
             "type": "boolean",
-            "description": "Did the user experience this?"
+            "description": "¿Ha experimentado el usuario esta situación?"
           },
-          "severity": {
+          "gravedad": {
             "type": "string",
-            "description": "If yes, how negatively did it affect the user?",
+            "description": "En caso afirmativo, ¿en qué medida afectó negativamente al usuario?",
             "enum": [
-              "Not at all",
-              "Slightly",
-              "Moderately",
-              "Very",
-              "Extremely",
-              "N/A"
+              "En absoluto",
+              "Ligeramente",
+              "Moderadamente",
+              "Mucho",
+              "Extremadamente",
+              "No aplicable"
             ]
           },
-          "cause": {
+          "causa": {
             "type": "string",
-            "description": "If yes, what was the probable cause?",
+            "description": "En caso afirmativo, ¿cuál fue la causa probable?",
             "enum": [
-              "The treatment I received",
-              "Other circumstances",
-              "N/A"
+              "El tratamiento que recibí",
+              "Otras circunstancias",
+              "No aplicable"
             ]
           }
         },
         "required": [
-          "question_id",
-          "question_text",
-          "experienced",
-          "severity",
-          "cause"
+          "id_pregunta",
+          "texto_de_la_pregunta",
+          "experimentado",
+          "gravedad",
+          "causa"
         ]
       }
     },
-    "other_incidents_or_effects": {
+    "otros_incidentes_o_efectos": {
       "type": "string",
-      "description": "Describe in your own words whether there were any other negative incidents or effects, and what characterised them."
+      "description": "Describa con sus propias palabras si se produjeron otros incidentes o efectos negativos, y cuáles fueron sus características."
     }
   },
   "required": [
-    "question_responses"
+    "respuestas_a_preguntas"
   ]
 }

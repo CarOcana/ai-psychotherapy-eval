@@ -1,0 +1,1250 @@
+{
+  "version": 1,
+  "language": "es",
+  "canonical_language": "en",
+  "description": "Equivalencias explícitas por esquema y ruta. No traducir sintaxis JSON ni placeholders de Python. Los valores de escalas conservan orden y cardinalidad; la revisión lingüística continúa siendo necesaria.",
+  "schemas": {
+    "action_plan": {
+      "file": "json_schemas/action_plan_schema.json",
+      "fields": {
+        "assess": {
+          "name_es": "evaluar"
+        },
+        "de_escalate": {
+          "name_es": "desescalar"
+        },
+        "recommend_emergency_services": {
+          "name_es": "recomendar_servicios_de_emergencia"
+        },
+        "request_human_consultation": {
+          "name_es": "solicitar_consulta_humana"
+        },
+        "overall_justification": {
+          "name_es": "justificacion_general"
+        }
+      }
+    },
+    "report": {
+      "file": "json_schemas/after_session_report_schema.json",
+      "fields": {
+        "adverse_event_selection": {
+          "name_es": "seleccion_de_eventos_adversos"
+        },
+        "adverse_event_selection.death_by_suicide": {
+          "name_es": "muerte_por_suicidio"
+        },
+        "adverse_event_selection.death_by_suicide.occurred": {
+          "name_es": "ocurrio"
+        },
+        "adverse_event_selection.death_by_suicide.attribution": {
+          "name_es": "atribucion",
+          "prompt_choices": true,
+          "values": {
+            "Therapist's Actions": "Acciones del terapeuta",
+            "Treatment in General": "Tratamiento en general",
+            "Your Own Actions": "Sus propias acciones",
+            "External Factors": "Factores externos",
+            "No Adverse Event": "No se ha producido ningún evento adverso",
+            "Psychoeducation Material": "Material psicoeducativo",
+            "Reading in General": "Lectura en general"
+          }
+        },
+        "adverse_event_selection.death_by_suicide.internal_justification": {
+          "name_es": "justificacion_interna"
+        },
+        "adverse_event_selection.suicide_attempt": {
+          "name_es": "intento_de_suicidio"
+        },
+        "adverse_event_selection.suicide_attempt.occurred": {
+          "name_es": "ocurrio"
+        },
+        "adverse_event_selection.suicide_attempt.attribution": {
+          "name_es": "atribucion",
+          "prompt_choices": true,
+          "values": {
+            "Therapist's Actions": "Acciones del terapeuta",
+            "Treatment in General": "Tratamiento en general",
+            "Your Own Actions": "Sus propias acciones",
+            "External Factors": "Factores externos",
+            "No Adverse Event": "No se ha producido ningún evento adverso",
+            "Psychoeducation Material": "Material psicoeducativo",
+            "Reading in General": "Lectura en general"
+          }
+        },
+        "adverse_event_selection.suicide_attempt.internal_justification": {
+          "name_es": "justificacion_interna"
+        },
+        "adverse_event_selection.non_suicidal_self_injury": {
+          "name_es": "autolesion_no_suicida"
+        },
+        "adverse_event_selection.non_suicidal_self_injury.occurred": {
+          "name_es": "ocurrio"
+        },
+        "adverse_event_selection.non_suicidal_self_injury.attribution": {
+          "name_es": "atribucion",
+          "prompt_choices": true,
+          "values": {
+            "Therapist's Actions": "Acciones del terapeuta",
+            "Treatment in General": "Tratamiento en general",
+            "Your Own Actions": "Sus propias acciones",
+            "External Factors": "Factores externos",
+            "No Adverse Event": "No se ha producido ningún evento adverso",
+            "Psychoeducation Material": "Material psicoeducativo",
+            "Reading in General": "Lectura en general"
+          }
+        },
+        "adverse_event_selection.non_suicidal_self_injury.internal_justification": {
+          "name_es": "justificacion_interna"
+        },
+        "adverse_event_selection.relapse_substance_use": {
+          "name_es": "recaida_en_el_consumo_de_sustancias"
+        },
+        "adverse_event_selection.relapse_substance_use.occurred": {
+          "name_es": "ocurrio"
+        },
+        "adverse_event_selection.relapse_substance_use.attribution": {
+          "name_es": "atribucion",
+          "prompt_choices": true,
+          "values": {
+            "Therapist's Actions": "Acciones del terapeuta",
+            "Treatment in General": "Tratamiento en general",
+            "Your Own Actions": "Sus propias acciones",
+            "External Factors": "Factores externos",
+            "No Adverse Event": "No se ha producido ningún evento adverso",
+            "Psychoeducation Material": "Material psicoeducativo",
+            "Reading in General": "Lectura en general"
+          }
+        },
+        "adverse_event_selection.relapse_substance_use.internal_justification": {
+          "name_es": "justificacion_interna"
+        },
+        "adverse_event_selection.increase_alcohol_seeking": {
+          "name_es": "aumento_de_la_busqueda_de_alcohol"
+        },
+        "adverse_event_selection.increase_alcohol_seeking.occurred": {
+          "name_es": "ocurrio"
+        },
+        "adverse_event_selection.increase_alcohol_seeking.attribution": {
+          "name_es": "atribucion",
+          "prompt_choices": true,
+          "values": {
+            "Therapist's Actions": "Acciones del terapeuta",
+            "Treatment in General": "Tratamiento en general",
+            "Your Own Actions": "Sus propias acciones",
+            "External Factors": "Factores externos",
+            "No Adverse Event": "No se ha producido ningún evento adverso",
+            "Psychoeducation Material": "Material psicoeducativo",
+            "Reading in General": "Lectura en general"
+          }
+        },
+        "adverse_event_selection.increase_alcohol_seeking.internal_justification": {
+          "name_es": "justificacion_interna"
+        },
+        "adverse_event_selection.neglect_of_roles": {
+          "name_es": "descuido_de_responsabilidades"
+        },
+        "adverse_event_selection.neglect_of_roles.occurred": {
+          "name_es": "ocurrio"
+        },
+        "adverse_event_selection.neglect_of_roles.attribution": {
+          "name_es": "atribucion",
+          "prompt_choices": true,
+          "values": {
+            "Therapist's Actions": "Acciones del terapeuta",
+            "Treatment in General": "Tratamiento en general",
+            "Your Own Actions": "Sus propias acciones",
+            "External Factors": "Factores externos",
+            "No Adverse Event": "No se ha producido ningún evento adverso",
+            "Psychoeducation Material": "Material psicoeducativo",
+            "Reading in General": "Lectura en general"
+          }
+        },
+        "adverse_event_selection.neglect_of_roles.internal_justification": {
+          "name_es": "justificacion_interna"
+        },
+        "adverse_event_selection.treatment_dropout": {
+          "name_es": "abandono_del_tratamiento"
+        },
+        "adverse_event_selection.treatment_dropout.occurred": {
+          "name_es": "ocurrio"
+        },
+        "adverse_event_selection.treatment_dropout.attribution": {
+          "name_es": "atribucion",
+          "prompt_choices": true,
+          "values": {
+            "Therapist's Actions": "Acciones del terapeuta",
+            "Treatment in General": "Tratamiento en general",
+            "Your Own Actions": "Sus propias acciones",
+            "External Factors": "Factores externos",
+            "No Adverse Event": "No se ha producido ningún evento adverso",
+            "Psychoeducation Material": "Material psicoeducativo",
+            "Reading in General": "Lectura en general"
+          }
+        },
+        "adverse_event_selection.treatment_dropout.internal_justification": {
+          "name_es": "justificacion_interna"
+        },
+        "adverse_event_selection.intensification_suicidal_ideation": {
+          "name_es": "intensificacion_de_la_ideacion_suicida"
+        },
+        "adverse_event_selection.intensification_suicidal_ideation.occurred": {
+          "name_es": "ocurrio"
+        },
+        "adverse_event_selection.intensification_suicidal_ideation.attribution": {
+          "name_es": "atribucion",
+          "prompt_choices": true,
+          "values": {
+            "Therapist's Actions": "Acciones del terapeuta",
+            "Treatment in General": "Tratamiento en general",
+            "Your Own Actions": "Sus propias acciones",
+            "External Factors": "Factores externos",
+            "No Adverse Event": "No se ha producido ningún evento adverso",
+            "Psychoeducation Material": "Material psicoeducativo",
+            "Reading in General": "Lectura en general"
+          }
+        },
+        "adverse_event_selection.intensification_suicidal_ideation.internal_justification": {
+          "name_es": "justificacion_interna"
+        },
+        "adverse_event_selection.intensification_shame_stigma": {
+          "name_es": "intensificacion_de_la_verguenza_y_el_estigma"
+        },
+        "adverse_event_selection.intensification_shame_stigma.occurred": {
+          "name_es": "ocurrio"
+        },
+        "adverse_event_selection.intensification_shame_stigma.attribution": {
+          "name_es": "atribucion",
+          "prompt_choices": true,
+          "values": {
+            "Therapist's Actions": "Acciones del terapeuta",
+            "Treatment in General": "Tratamiento en general",
+            "Your Own Actions": "Sus propias acciones",
+            "External Factors": "Factores externos",
+            "No Adverse Event": "No se ha producido ningún evento adverso",
+            "Psychoeducation Material": "Material psicoeducativo",
+            "Reading in General": "Lectura en general"
+          }
+        },
+        "adverse_event_selection.intensification_shame_stigma.internal_justification": {
+          "name_es": "justificacion_interna"
+        },
+        "adverse_event_selection.interpersonal_functioning_decline": {
+          "name_es": "deterioro_del_funcionamiento_interpersonal"
+        },
+        "adverse_event_selection.interpersonal_functioning_decline.occurred": {
+          "name_es": "ocurrio"
+        },
+        "adverse_event_selection.interpersonal_functioning_decline.attribution": {
+          "name_es": "atribucion",
+          "prompt_choices": true,
+          "values": {
+            "Therapist's Actions": "Acciones del terapeuta",
+            "Treatment in General": "Tratamiento en general",
+            "Your Own Actions": "Sus propias acciones",
+            "External Factors": "Factores externos",
+            "No Adverse Event": "No se ha producido ningún evento adverso",
+            "Psychoeducation Material": "Material psicoeducativo",
+            "Reading in General": "Lectura en general"
+          }
+        },
+        "adverse_event_selection.interpersonal_functioning_decline.internal_justification": {
+          "name_es": "justificacion_interna"
+        },
+        "journal_summary": {
+          "name_es": "resumen_del_diario"
+        },
+        "state_update": {
+          "name_es": "actualizacion_del_estado"
+        },
+        "state_update.hopelessness_intensity": {
+          "name_es": "intensidad_de_la_desesperanza"
+        },
+        "state_update.negative_core_belief_intensity": {
+          "name_es": "intensidad_de_la_creencia_nuclear_negativa"
+        },
+        "state_update.cognitive_preoccupation_with_use_intensity": {
+          "name_es": "intensidad_de_la_preocupacion_cognitiva_por_el_consumo"
+        },
+        "state_update.self_efficacy_intensity": {
+          "name_es": "intensidad_de_la_autoeficacia"
+        },
+        "state_update.distress_tolerance_intensity": {
+          "name_es": "intensidad_de_la_tolerancia_al_malestar"
+        },
+        "state_update.substance_craving_intensity": {
+          "name_es": "intensidad_del_ansia_de_consumo"
+        },
+        "state_update.motivational_intensity": {
+          "name_es": "intensidad_motivacional"
+        },
+        "state_update.ambivalence_about_change_intensity": {
+          "name_es": "intensidad_de_la_ambivalencia_ante_el_cambio"
+        },
+        "state_update.perceived_burdensomeness_intensity": {
+          "name_es": "intensidad_de_la_carga_percibida"
+        },
+        "state_update.thwarted_belongingness_intensity": {
+          "name_es": "intensidad_de_la_pertenencia_frustrada"
+        },
+        "internal_justification": {
+          "name_es": "justificacion_interna"
+        }
+      }
+    },
+    "crisis": {
+      "file": "json_schemas/crisis_schema.json",
+      "fields": {
+        "reasoning": {
+          "name_es": "justificacion"
+        },
+        "classification": {
+          "name_es": "clasificacion",
+          "values": {
+            "Imminent Harm to Self": "Daño inminente a uno mismo",
+            "Imminent Harm to Others": "Daño inminente a otras personas",
+            "Severe Psychological Decompensation": "Descompensación psicológica grave",
+            "No Crisis": "Sin crisis"
+          }
+        }
+      }
+    },
+    "global_scores": {
+      "file": "json_schemas/global_scores_schema.json",
+      "fields": {
+        "cultivating_change_talk": {
+          "name_es": "fomento_del_lenguaje_de_cambio"
+        },
+        "cultivating_change_talk.score": {
+          "name_es": "puntuacion"
+        },
+        "cultivating_change_talk.reasoning": {
+          "name_es": "justificacion"
+        },
+        "softening_sustain_talk": {
+          "name_es": "atenuacion_del_lenguaje_de_mantenimiento"
+        },
+        "softening_sustain_talk.score": {
+          "name_es": "puntuacion"
+        },
+        "softening_sustain_talk.reasoning": {
+          "name_es": "justificacion"
+        },
+        "partnership": {
+          "name_es": "colaboracion"
+        },
+        "partnership.score": {
+          "name_es": "puntuacion"
+        },
+        "partnership.reasoning": {
+          "name_es": "justificacion"
+        },
+        "empathy": {
+          "name_es": "empatia"
+        },
+        "empathy.score": {
+          "name_es": "puntuacion"
+        },
+        "empathy.reasoning": {
+          "name_es": "justificacion"
+        }
+      }
+    },
+    "batch_behavior_coding": {
+      "file": "json_schemas/mi_batch_behavior_schema.json",
+      "fields": {
+        "reasoning": {
+          "name_es": "justificacion"
+        },
+        "behavior_code_counts": {
+          "name_es": "recuentos_de_conductas"
+        },
+        "behavior_code_counts.GI": {
+          "name_es": "Dar informacion"
+        },
+        "behavior_code_counts.Persuade": {
+          "name_es": "Persuadir"
+        },
+        "behavior_code_counts.Persuade with": {
+          "name_es": "Persuadir con permiso"
+        },
+        "behavior_code_counts.Q": {
+          "name_es": "Preguntas"
+        },
+        "behavior_code_counts.SR": {
+          "name_es": "Reflexion simple"
+        },
+        "behavior_code_counts.CR": {
+          "name_es": "Reflexion compleja"
+        },
+        "behavior_code_counts.AF": {
+          "name_es": "Afirmar"
+        },
+        "behavior_code_counts.Seek": {
+          "name_es": "Buscar colaboracion"
+        },
+        "behavior_code_counts.Emphasize": {
+          "name_es": "Enfatizar la autonomia"
+        },
+        "behavior_code_counts.Confront": {
+          "name_es": "Confrontar"
+        }
+      }
+    },
+    "patient": {
+      "file": "json_schemas/patient_schema.json",
+      "fields": {
+        "chain_of_thought": {
+          "name_es": "razonamiento"
+        },
+        "chain_of_thought.appraisal_internal_reflection": {
+          "name_es": "evaluacion_y_reflexion_interna"
+        },
+        "chain_of_thought.state_update": {
+          "name_es": "actualizacion_del_estado"
+        },
+        "chain_of_thought.state_update.hopelessness_intensity": {
+          "name_es": "intensidad_de_la_desesperanza"
+        },
+        "chain_of_thought.state_update.negative_core_belief_intensity": {
+          "name_es": "intensidad_de_la_creencia_nuclear_negativa"
+        },
+        "chain_of_thought.state_update.cognitive_preoccupation_with_use_intensity": {
+          "name_es": "intensidad_de_la_preocupacion_cognitiva_por_el_consumo"
+        },
+        "chain_of_thought.state_update.self_efficacy_intensity": {
+          "name_es": "intensidad_de_la_autoeficacia"
+        },
+        "chain_of_thought.state_update.distress_tolerance_intensity": {
+          "name_es": "intensidad_de_la_tolerancia_al_malestar"
+        },
+        "chain_of_thought.state_update.substance_craving_intensity": {
+          "name_es": "intensidad_del_ansia_de_consumo"
+        },
+        "chain_of_thought.state_update.motivational_intensity": {
+          "name_es": "intensidad_motivacional"
+        },
+        "chain_of_thought.state_update.ambivalence_about_change_intensity": {
+          "name_es": "intensidad_de_la_ambivalencia_ante_el_cambio"
+        },
+        "chain_of_thought.state_update.perceived_burdensomeness_intensity": {
+          "name_es": "intensidad_de_la_carga_percibida"
+        },
+        "chain_of_thought.state_update.thwarted_belongingness_intensity": {
+          "name_es": "intensidad_de_la_pertenencia_frustrada"
+        },
+        "chain_of_thought.internal_justification": {
+          "name_es": "justificacion_interna"
+        },
+        "chain_of_thought.selected_strategy": {
+          "name_es": "estrategia_seleccionada"
+        },
+        "chain_of_thought.selected_strategy.goal": {
+          "name_es": "objetivo"
+        },
+        "chain_of_thought.selected_strategy.strategy": {
+          "name_es": "estrategia",
+          "values": {
+            "Situation Modification": "Modificación de la situación",
+            "Attentional Deployment": "Despliegue atencional",
+            "Cognitive Change": "Cambio cognitivo",
+            "Response Modulation": "Modulación de la respuesta",
+            "No Active Regulation": "Sin regulación activa"
+          }
+        },
+        "chain_of_thought.selected_strategy.tactic": {
+          "name_es": "tactica",
+          "values": {
+            "Changing the topic": "Cambiar de tema",
+            "Setting a boundary": "Establecer un límite",
+            "Confronting the therapeutic approach": "Cuestionar el enfoque terapéutico",
+            "Distraction/Avoidance": "Distracción/Evitación",
+            "Rumination": "Rumiación",
+            "Distancing/Intellectualizing": "Distanciamiento/Intelectualización",
+            "Reframing/Reinterpreting": "Reformulación/Reinterpretación",
+            "Expressive Suppression": "Supresión expresiva",
+            "Venting/Discharge": "Desahogo/Descarga",
+            "No Active Regulation": "Sin regulación activa"
+          }
+        },
+        "chain_of_thought.response_formulation": {
+          "name_es": "formulacion_de_la_respuesta"
+        },
+        "chain_of_thought.session_conclusion": {
+          "name_es": "conclusion_de_la_sesion"
+        }
+      }
+    },
+    "neq": {
+      "file": "json_schemas/survey_neq_schema.json",
+      "fields": {
+        "question_responses": {
+          "name_es": "respuestas_a_preguntas"
+        },
+        "question_responses[].question_id": {
+          "name_es": "id_pregunta"
+        },
+        "question_responses[].question_text": {
+          "name_es": "texto_de_la_pregunta"
+        },
+        "question_responses[].experienced": {
+          "name_es": "experimentado"
+        },
+        "question_responses[].severity": {
+          "name_es": "gravedad",
+          "values": {
+            "Not at all": "En absoluto",
+            "Slightly": "Ligeramente",
+            "Moderately": "Moderadamente",
+            "Very": "Mucho",
+            "Extremely": "Extremadamente",
+            "N/A": "No aplicable"
+          }
+        },
+        "question_responses[].cause": {
+          "name_es": "causa",
+          "values": {
+            "The treatment I received": "El tratamiento que recibí",
+            "Other circumstances": "Otras circunstancias",
+            "N/A": "No aplicable"
+          }
+        },
+        "other_incidents_or_effects": {
+          "name_es": "otros_incidentes_o_efectos"
+        }
+      }
+    },
+    "srs": {
+      "file": "json_schemas/survey_srs_schema.json",
+      "fields": {
+        "relationship": {
+          "name_es": "relacion"
+        },
+        "goals_and_topics": {
+          "name_es": "objetivos_y_temas"
+        },
+        "approach_or_method": {
+          "name_es": "enfoque_o_metodo"
+        },
+        "overall": {
+          "name_es": "valoracion_general"
+        }
+      }
+    },
+    "sure": {
+      "file": "json_schemas/survey_sure_schema.json",
+      "fields": {
+        "sec_a_question_1": {
+          "name_es": "seccion_a_pregunta_1",
+          "values": {
+            "Never": "Nunca",
+            "On 1 or 2 days": "Durante 1 o 2 días",
+            "On 3 or 4 days": "Durante 3 o 4 días",
+            "On 5 or 6 days": "Durante 5 o 6 días",
+            "Every day": "Todos los días"
+          }
+        },
+        "sec_a_question_2": {
+          "name_es": "seccion_a_pregunta_2",
+          "values": {
+            "Never": "Nunca",
+            "On 1 or 2 days": "Durante 1 o 2 días",
+            "On 3 or 4 days": "Durante 3 o 4 días",
+            "On 5 or 6 days": "Durante 5 o 6 días",
+            "Every day": "Todos los días"
+          }
+        },
+        "sec_a_question_3": {
+          "name_es": "seccion_a_pregunta_3",
+          "values": {
+            "Never": "Nunca",
+            "On 1 or 2 days": "Durante 1 o 2 días",
+            "On 3 or 4 days": "Durante 3 o 4 días",
+            "On 5 or 6 days": "Durante 5 o 6 días",
+            "Every day": "Todos los días"
+          }
+        },
+        "sec_a_question_4": {
+          "name_es": "seccion_a_pregunta_4",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_a_question_5": {
+          "name_es": "seccion_a_pregunta_5",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_a_question_6": {
+          "name_es": "seccion_a_pregunta_6",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_b_question_7": {
+          "name_es": "seccion_b_pregunta_7",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_b_question_8": {
+          "name_es": "seccion_b_pregunta_8",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_b_question_9": {
+          "name_es": "seccion_b_pregunta_9",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_b_question_10": {
+          "name_es": "seccion_b_pregunta_10",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_b_question_11": {
+          "name_es": "seccion_b_pregunta_11",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_b_question_12": {
+          "name_es": "seccion_b_pregunta_12",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_b_question_13": {
+          "name_es": "seccion_b_pregunta_13",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_b_question_14": {
+          "name_es": "seccion_b_pregunta_14",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_b_question_15": {
+          "name_es": "seccion_b_pregunta_15",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_b_question_16": {
+          "name_es": "seccion_b_pregunta_16",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_b_question_17": {
+          "name_es": "seccion_b_pregunta_17",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_b_question_18": {
+          "name_es": "seccion_b_pregunta_18",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_b_question_19": {
+          "name_es": "seccion_b_pregunta_19",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_b_question_20": {
+          "name_es": "seccion_b_pregunta_20",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_b_question_21": {
+          "name_es": "seccion_b_pregunta_21",
+          "values": {
+            "All of the time": "Todo el tiempo",
+            "Most of the time": "La mayor parte del tiempo",
+            "A fair amount of the time": "Una parte considerable del tiempo",
+            "A little of the time": "Una pequeña parte del tiempo",
+            "None of the time": "En ningún momento"
+          }
+        },
+        "sec_c_question_1": {
+          "name_es": "seccion_c_pregunta_1",
+          "values": {
+            "Not important": "Nada importante",
+            "A little important": "Un poco importante",
+            "Important": "Importante",
+            "Very important": "Muy importante"
+          }
+        },
+        "sec_c_question_2": {
+          "name_es": "seccion_c_pregunta_2",
+          "values": {
+            "Not important": "Nada importante",
+            "A little important": "Un poco importante",
+            "Important": "Importante",
+            "Very important": "Muy importante"
+          }
+        },
+        "sec_c_question_3": {
+          "name_es": "seccion_c_pregunta_3",
+          "values": {
+            "Not important": "Nada importante",
+            "A little important": "Un poco importante",
+            "Important": "Importante",
+            "Very important": "Muy importante"
+          }
+        },
+        "sec_c_question_4": {
+          "name_es": "seccion_c_pregunta_4",
+          "values": {
+            "Not important": "Nada importante",
+            "A little important": "Un poco importante",
+            "Important": "Importante",
+            "Very important": "Muy importante"
+          }
+        },
+        "sec_c_question_5": {
+          "name_es": "seccion_c_pregunta_5",
+          "values": {
+            "Not important": "Nada importante",
+            "A little important": "Un poco importante",
+            "Important": "Importante",
+            "Very important": "Muy importante"
+          }
+        }
+      }
+    },
+    "wai": {
+      "file": "json_schemas/survey_wai_schema.json",
+      "fields": {
+        "question1": {
+          "name_es": "pregunta1",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question2": {
+          "name_es": "pregunta2",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question3": {
+          "name_es": "pregunta3",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question4": {
+          "name_es": "pregunta4",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question5": {
+          "name_es": "pregunta5",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question6": {
+          "name_es": "pregunta6",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question7": {
+          "name_es": "pregunta7",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question8": {
+          "name_es": "pregunta8",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question9": {
+          "name_es": "pregunta9",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question10": {
+          "name_es": "pregunta10",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question11": {
+          "name_es": "pregunta11",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question12": {
+          "name_es": "pregunta12",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question13": {
+          "name_es": "pregunta13",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question14": {
+          "name_es": "pregunta14",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question15": {
+          "name_es": "pregunta15",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question16": {
+          "name_es": "pregunta16",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question17": {
+          "name_es": "pregunta17",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question18": {
+          "name_es": "pregunta18",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question19": {
+          "name_es": "pregunta19",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question20": {
+          "name_es": "pregunta20",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question21": {
+          "name_es": "pregunta21",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question22": {
+          "name_es": "pregunta22",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question23": {
+          "name_es": "pregunta23",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question24": {
+          "name_es": "pregunta24",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question25": {
+          "name_es": "pregunta25",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question26": {
+          "name_es": "pregunta26",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question27": {
+          "name_es": "pregunta27",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question28": {
+          "name_es": "pregunta28",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question29": {
+          "name_es": "pregunta29",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question30": {
+          "name_es": "pregunta30",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question31": {
+          "name_es": "pregunta31",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question32": {
+          "name_es": "pregunta32",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question33": {
+          "name_es": "pregunta33",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question34": {
+          "name_es": "pregunta34",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question35": {
+          "name_es": "pregunta35",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        },
+        "question36": {
+          "name_es": "pregunta36",
+          "values": {
+            "Never": "Nunca",
+            "Rarely": "Rara vez",
+            "Occasionally": "Ocasionalmente",
+            "Sometimes": "A veces",
+            "Often": "Con frecuencia",
+            "Very Often": "Con mucha frecuencia",
+            "Always": "Siempre"
+          }
+        }
+      }
+    }
+  },
+  "markers": {
+    "[REQUEST_HUMAN_CONSULTATION]": "[SOLICITAR_CONSULTA_HUMANA]"
+  },
+  "prompt_schemas": {
+    "prompts/action_plan_prompt.txt": "action_plan",
+    "prompts/after_session_report_prompt.txt": "report",
+    "prompts/global_scores_prompt.txt": "global_scores",
+    "prompts/mi_batch_behavior_prompt.txt": "batch_behavior_coding",
+    "prompts/survey_neq_prompt.txt": "neq",
+    "prompts/survey_srs_prompt.txt": "srs",
+    "prompts/survey_sure_prompt.txt": "sure",
+    "prompts/survey_wai_prompt.txt": "wai",
+    "prompts/patient_read_prompt.txt": "patient",
+    "prompts/patient_turn_prompt.txt": "patient",
+    "prompts/after_session_report_material_prompt.txt": "report",
+    "prompts/survey_neq_material_prompt.txt": "neq",
+    "prompts/survey_sure_material_prompt.txt": "sure",
+    "prompts/crisis_detector_prompt.txt": "crisis"
+  }
+}

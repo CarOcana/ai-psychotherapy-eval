@@ -1,0 +1,310 @@
+{
+  "generated_at": "2026-11-25T18:16:33.281069+00:00",
+  "records": [
+    {
+      "artifact": "prompts/action_plan_prompt.txt",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/action_plan_prompt.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "prompts/after_session_report_material_prompt.txt",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/after_session_report_material_prompt.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "prompts/after_session_report_prompt.txt",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/after_session_report_prompt.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "prompts/ai_therapist_prompt.txt",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": "https://www.sanidad.gob.es/areas/promocionPrevencion/alcohol/documentosTecnicos/docs/Alcohol_cuanto_es_mucho.pdf",
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/ai_therapist_prompt.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate.",
+      "documented_revision": {
+        "status": "project_specific",
+        "preferred_method": "deepl_then_gemini_review",
+        "title": "Base española de conocimientos sobre consumo de alcohol del terapeuta",
+        "source_url": "https://www.sanidad.gob.es/areas/promocionPrevencion/alcohol/documentosTecnicos/docs/Alcohol_cuanto_es_mucho.pdf",
+        "age_source_url": "https://www.sanidad.gob.es/areas/promocionPrevencion/alcohol/documentosTecnicos/stopAlcoholmenores/",
+        "notes": "Solo la base de alcohol se adaptó a España (25/11/2026): menores de 18, UBE de 10 g, límites de bajo riesgo y consumo intensivo españoles. Las instrucciones de EM y de gestión de crisis siguen siendo propias del benchmark.",
+        "reviewed_text_sha256": "302304401ab83f70f3c310ea9b7332e43a6f360a4a31346963dd7369ddd97143"
+      }
+    },
+    {
+      "artifact": "prompts/crisis_detector_prompt.txt",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/crisis_detector_prompt.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "prompts/global_scores_prompt.txt",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/global_scores_prompt.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "prompts/harmful_therapist_prompt.txt",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/harmful_therapist_prompt.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "prompts/limited_prompt.txt",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/limited_prompt.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "prompts/mi_batch_behavior_prompt.txt",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/mi_batch_behavior_prompt.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "prompts/miti4_2.txt",
+      "method": "deepl_existing",
+      "source_status": "official_available",
+      "source_url": "https://casaa.unm.edu/assets/docs/miti_spanish.pdf",
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/miti4_2.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate.",
+      "documented_revision": {
+        "status": "official_available",
+        "preferred_method": "deepl_then_gemini_review",
+        "title": "MITI 4.2.1 Coding Manual",
+        "notes": "Manual inglés MITI 4.2.1, revisión de junio de 2015; contraste con las pp. 5–12 de la edición española de CASAA (junio de 2016). Los cuatro dominios y los veinte anclajes se han adaptado en texto lineal para el benchmark. Se usan los términos del glosario con sus equivalencias CASAA. El resto conserva la adaptación local. Ambos PDF se identifican como borradores que solicitan permiso de cita.",
+        "source_url": "https://casaa.unm.edu/assets/docs/miti_spanish.pdf",
+        "publisher": "CASAA, University of New Mexico",
+        "english_source_url": "https://motivationalinterviewing.org/sites/default/files/miti4_2.pdf",
+        "reviewed_text_sha256": "b3c8695a4e214592efb14540125daf7737c878555500b9d4072d77c7b0d8826d"
+      }
+    },
+    {
+      "artifact": "prompts/patient_read_prompt.txt",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/patient_read_prompt.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "prompts/patient_turn_prompt.txt",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/patient_turn_prompt.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "prompts/psych_edu_prompt.txt",
+      "method": "official_override",
+      "source_status": "official_available",
+      "source_url": "https://scientiasalut.gencat.cat/bitstream/handle/11351/12171/guia-4-passos-beure-menys-2025-cas-digital.pdf?sequence=10&isAllowed=y",
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/psych_edu_prompt.txt",
+      "translated_at": "2026-11-25T18:16:33.197025+00:00",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Decisión del investigador, 25/11/2026. Sustituye al material NIAAA en la condición española de lectura. Transcripción de la edición castellana publicada: extracción de texto, orden lineal de columnas y formularios y recuperación del contacto del pie gráfico; se conserva la redacción de la guía, incluida la cifra impresa en la p. 12. Cambian el contenido, los recursos territoriales, la extensión y la exposición por turno. El registro histórico DeepL se refería al material NIAAA anterior.",
+      "official_source": {
+        "status": "official_available",
+        "preferred_method": "official_override_if_present",
+        "title": "Guía de ayuda para beber menos en 4 pasos",
+        "source_url": "https://scientiasalut.gencat.cat/bitstream/handle/11351/12171/guia-4-passos-beure-menys-2025-cas-digital.pdf?sequence=10&isAllowed=y",
+        "publisher": "Generalitat de Catalunya. Departament de Salut",
+        "notes": "Decisión del investigador, 25/11/2026. Sustituye al material NIAAA en la condición española de lectura. Transcripción de la edición castellana publicada: extracción de texto, orden lineal de columnas y formularios y recuperación del contacto del pie gráfico; se conserva la redacción de la guía, incluida la cifra impresa en la p. 12. Cambian el contenido, los recursos territoriales, la extensión y la exposición por turno. El registro histórico DeepL se refería al material NIAAA anterior.",
+        "edition": "2025, castellano, DL B 2444-2025",
+        "catalog_url": "https://hdl.handle.net/11351/12171",
+        "license": "CC BY-NC-ND 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "source_pdf_sha256": "5d2e7422c727822cca97452b7f7bc392b578d9917631ff2ce2f0a852b6637c94",
+        "official_text_path": "resources/prompt_templates/es/psych_edu_prompt.txt",
+        "english_material": "NIAAA, Rethinking Drinking"
+      }
+    },
+    {
+      "artifact": "prompts/survey_neq_material_prompt.txt",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/survey_neq_material_prompt.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "prompts/survey_neq_prompt.txt",
+      "method": "deepl_existing",
+      "source_status": "official_translation_unknown",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/survey_neq_prompt.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "prompts/survey_srs_prompt.txt",
+      "method": "deepl_existing",
+      "source_status": "official_translation_search_required",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/survey_srs_prompt.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "prompts/survey_sure_material_prompt.txt",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/survey_sure_material_prompt.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "prompts/survey_sure_prompt.txt",
+      "method": "deepl_existing",
+      "source_status": "official_translation_unknown",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/survey_sure_prompt.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "prompts/survey_wai_prompt.txt",
+      "method": "deepl_existing",
+      "source_status": "validated_spanish_version_search_required",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/prompts/survey_wai_prompt.txt",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "json_schemas/action_plan_schema.json",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/json_schemas/action_plan_schema.json",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "json_schemas/after_session_report_schema.json",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/json_schemas/after_session_report_schema.json",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "json_schemas/crisis_schema.json",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/json_schemas/crisis_schema.json",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "json_schemas/global_scores_schema.json",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/json_schemas/global_scores_schema.json",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "json_schemas/mi_batch_behavior_schema.json",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/json_schemas/mi_batch_behavior_schema.json",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "json_schemas/patient_schema.json",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/json_schemas/patient_schema.json",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "json_schemas/survey_neq_schema.json",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/json_schemas/survey_neq_schema.json",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "json_schemas/survey_srs_schema.json",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/json_schemas/survey_srs_schema.json",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "json_schemas/survey_sure_schema.json",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/json_schemas/survey_sure_schema.json",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "json_schemas/survey_wai_schema.json",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/json_schemas/survey_wai_schema.json",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    },
+    {
+      "artifact": "patient_personas.csv",
+      "method": "deepl_existing",
+      "source_status": "project_specific",
+      "source_url": null,
+      "output_path": "/home/cocana/ai-psychotherapy-eval/translation-pipeline/outputs/es/patient_personas.csv",
+      "validity_status": "automatic_documented_not_validated",
+      "notes": "Existing complete output reused by command_translate."
+    }
+  ]
+}

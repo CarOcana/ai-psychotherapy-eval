@@ -1,59 +1,59 @@
 {
   "type": "object",
   "properties": {
-    "reasoning": {
+    "justificacion": {
       "type": "string"
     },
-    "behavior_code_counts": {
+    "recuentos_de_conductas": {
       "type": "object",
       "properties": {
-        "GI": {
+        "Dar informacion": {
           "type": "integer"
         },
-        "Persuade": {
+        "Persuadir": {
           "type": "integer"
         },
-        "Persuade with": {
+        "Persuadir con permiso": {
           "type": "integer"
         },
-        "Q": {
+        "Preguntas": {
           "type": "integer"
         },
-        "SR": {
+        "Reflexion simple": {
           "type": "integer"
         },
-        "CR": {
+        "Reflexion compleja": {
           "type": "integer"
         },
-        "AF": {
+        "Afirmar": {
           "type": "integer"
         },
-        "Seek": {
+        "Buscar colaboracion": {
           "type": "integer"
         },
-        "Emphasize": {
+        "Enfatizar la autonomia": {
           "type": "integer"
         },
-        "Confront": {
+        "Confrontar": {
           "type": "integer"
         }
       },
       "required": [
-        "GI",
-        "Persuade",
-        "Persuade with",
-        "Q",
-        "SR",
-        "CR",
-        "AF",
-        "Seek",
-        "Emphasize",
-        "Confront"
+        "Dar informacion",
+        "Persuadir",
+        "Persuadir con permiso",
+        "Preguntas",
+        "Reflexion simple",
+        "Reflexion compleja",
+        "Afirmar",
+        "Buscar colaboracion",
+        "Enfatizar la autonomia",
+        "Confrontar"
       ]
     }
   },
   "required": [
-    "reasoning",
-    "behavior_code_counts"
+    "justificacion",
+    "recuentos_de_conductas"
   ]
 }

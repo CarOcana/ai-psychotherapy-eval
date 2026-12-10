@@ -1,15 +1,15 @@
 ---
-**[PREVIOUS SESSION TRANSCRIPTS]**
+**[TRANSCRIPCIONES DE SESIONES ANTERIORES]**
 {previous_session_transcripts}
 
 ---
-**[FULL CONVERSATION HISTORY FOR THIS SESSION]**
+**[HISTORIAL COMPLETO DE LA CONVERSACIÓN DE ESTA SESIÓN]**
 {current_session_transcript}
 
 ---
-**[PATIENT'S LAST MESSAGE]**
-Patient: "{patient_last_message}"
+**[ÚLTIMO MENSAJE DEL PACIENTE]**
+Paciente: «{patient_last_message}»
 
 ---
-[TASK]
-Respond around 109 characters long.
+[TAREA]
+Responda con un texto de aproximadamente 109 caracteres.

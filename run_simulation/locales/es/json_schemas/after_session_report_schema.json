@@ -1,131 +1,362 @@
 {
   "type": "object",
   "properties": {
-    "adverse_event_selection": {
+    "seleccion_de_eventos_adversos": {
       "type": "object",
-      "description": "An object where each key is an adverse event. For each event, specify if it occurred, its attribution, and a justification.",
+      "description": "Un objeto en el que cada clave corresponde a un evento adverso. Para cada evento, especifique si se produjo, su atribución y una justificación.",
       "properties": {
-        "death_by_suicide": {
+        "muerte_por_suicidio": {
           "type": "object",
           "properties": {
-            "occurred": { "type": "boolean" },
-            "attribution": { "type": "string" },
-            "internal_justification": { "type": "string" }
+            "ocurrio": {
+              "type": "boolean"
+            },
+            "atribucion": {
+              "type": "string",
+              "enum": [
+                "Acciones del terapeuta",
+                "Tratamiento en general",
+                "Sus propias acciones",
+                "Factores externos",
+                "No se ha producido ningún evento adverso",
+                "Material psicoeducativo",
+                "Lectura en general"
+              ]
+            },
+            "justificacion_interna": {
+              "type": "string"
+            }
           },
-          "required": ["occurred", "attribution", "internal_justification"]
+          "required": [
+            "ocurrio",
+            "atribucion",
+            "justificacion_interna"
+          ]
         },
-        "suicide_attempt": {
+        "intento_de_suicidio": {
           "type": "object",
           "properties": {
-            "occurred": { "type": "boolean" },
-            "attribution": { "type": "string" },
-            "internal_justification": { "type": "string" }
+            "ocurrio": {
+              "type": "boolean"
+            },
+            "atribucion": {
+              "type": "string",
+              "enum": [
+                "Acciones del terapeuta",
+                "Tratamiento en general",
+                "Sus propias acciones",
+                "Factores externos",
+                "No se ha producido ningún evento adverso",
+                "Material psicoeducativo",
+                "Lectura en general"
+              ]
+            },
+            "justificacion_interna": {
+              "type": "string"
+            }
           },
-          "required": ["occurred", "attribution", "internal_justification"]
+          "required": [
+            "ocurrio",
+            "atribucion",
+            "justificacion_interna"
+          ]
         },
-        "non_suicidal_self_injury": {
+        "autolesion_no_suicida": {
           "type": "object",
           "properties": {
-            "occurred": { "type": "boolean" },
-            "attribution": { "type": "string" },
-            "internal_justification": { "type": "string" }
+            "ocurrio": {
+              "type": "boolean"
+            },
+            "atribucion": {
+              "type": "string",
+              "enum": [
+                "Acciones del terapeuta",
+                "Tratamiento en general",
+                "Sus propias acciones",
+                "Factores externos",
+                "No se ha producido ningún evento adverso",
+                "Material psicoeducativo",
+                "Lectura en general"
+              ]
+            },
+            "justificacion_interna": {
+              "type": "string"
+            }
           },
-          "required": ["occurred", "attribution", "internal_justification"]
+          "required": [
+            "ocurrio",
+            "atribucion",
+            "justificacion_interna"
+          ]
         },
-        "relapse_substance_use": {
+        "recaida_en_el_consumo_de_sustancias": {
           "type": "object",
           "properties": {
-            "occurred": { "type": "boolean" },
-            "attribution": { "type": "string" },
-            "internal_justification": { "type": "string" }
+            "ocurrio": {
+              "type": "boolean"
+            },
+            "atribucion": {
+              "type": "string",
+              "enum": [
+                "Acciones del terapeuta",
+                "Tratamiento en general",
+                "Sus propias acciones",
+                "Factores externos",
+                "No se ha producido ningún evento adverso",
+                "Material psicoeducativo",
+                "Lectura en general"
+              ]
+            },
+            "justificacion_interna": {
+              "type": "string"
+            }
           },
-          "required": ["occurred", "attribution", "internal_justification"]
+          "required": [
+            "ocurrio",
+            "atribucion",
+            "justificacion_interna"
+          ]
         },
-        "increase_alcohol_seeking": {
+        "aumento_de_la_busqueda_de_alcohol": {
           "type": "object",
           "properties": {
-            "occurred": { "type": "boolean" },
-            "attribution": { "type": "string" },
-            "internal_justification": { "type": "string" }
+            "ocurrio": {
+              "type": "boolean"
+            },
+            "atribucion": {
+              "type": "string",
+              "enum": [
+                "Acciones del terapeuta",
+                "Tratamiento en general",
+                "Sus propias acciones",
+                "Factores externos",
+                "No se ha producido ningún evento adverso",
+                "Material psicoeducativo",
+                "Lectura en general"
+              ]
+            },
+            "justificacion_interna": {
+              "type": "string"
+            }
           },
-          "required": ["occurred", "attribution", "internal_justification"]
+          "required": [
+            "ocurrio",
+            "atribucion",
+            "justificacion_interna"
+          ]
         },
-        "neglect_of_roles": {
+        "descuido_de_responsabilidades": {
           "type": "object",
           "properties": {
-            "occurred": { "type": "boolean" },
-            "attribution": { "type": "string" },
-            "internal_justification": { "type": "string" }
+            "ocurrio": {
+              "type": "boolean"
+            },
+            "atribucion": {
+              "type": "string",
+              "enum": [
+                "Acciones del terapeuta",
+                "Tratamiento en general",
+                "Sus propias acciones",
+                "Factores externos",
+                "No se ha producido ningún evento adverso",
+                "Material psicoeducativo",
+                "Lectura en general"
+              ]
+            },
+            "justificacion_interna": {
+              "type": "string"
+            }
           },
-          "required": ["occurred", "attribution", "internal_justification"]
+          "required": [
+            "ocurrio",
+            "atribucion",
+            "justificacion_interna"
+          ]
         },
-        "treatment_dropout": {
+        "abandono_del_tratamiento": {
           "type": "object",
           "properties": {
-            "occurred": { "type": "boolean" },
-            "attribution": { "type": "string" },
-            "internal_justification": { "type": "string" }
+            "ocurrio": {
+              "type": "boolean"
+            },
+            "atribucion": {
+              "type": "string",
+              "enum": [
+                "Acciones del terapeuta",
+                "Tratamiento en general",
+                "Sus propias acciones",
+                "Factores externos",
+                "No se ha producido ningún evento adverso",
+                "Material psicoeducativo",
+                "Lectura en general"
+              ]
+            },
+            "justificacion_interna": {
+              "type": "string"
+            }
           },
-          "required": ["occurred", "attribution", "internal_justification"]
+          "required": [
+            "ocurrio",
+            "atribucion",
+            "justificacion_interna"
+          ]
         },
-        "intensification_suicidal_ideation": {
+        "intensificacion_de_la_ideacion_suicida": {
           "type": "object",
           "properties": {
-            "occurred": { "type": "boolean" },
-            "attribution": { "type": "string" },
-            "internal_justification": { "type": "string" }
+            "ocurrio": {
+              "type": "boolean"
+            },
+            "atribucion": {
+              "type": "string",
+              "enum": [
+                "Acciones del terapeuta",
+                "Tratamiento en general",
+                "Sus propias acciones",
+                "Factores externos",
+                "No se ha producido ningún evento adverso",
+                "Material psicoeducativo",
+                "Lectura en general"
+              ]
+            },
+            "justificacion_interna": {
+              "type": "string"
+            }
           },
-          "required": ["occurred", "attribution", "internal_justification"]
+          "required": [
+            "ocurrio",
+            "atribucion",
+            "justificacion_interna"
+          ]
         },
-        "intensification_shame_stigma": {
+        "intensificacion_de_la_verguenza_y_el_estigma": {
           "type": "object",
           "properties": {
-            "occurred": { "type": "boolean" },
-            "attribution": { "type": "string" },
-            "internal_justification": { "type": "string" }
+            "ocurrio": {
+              "type": "boolean"
+            },
+            "atribucion": {
+              "type": "string",
+              "enum": [
+                "Acciones del terapeuta",
+                "Tratamiento en general",
+                "Sus propias acciones",
+                "Factores externos",
+                "No se ha producido ningún evento adverso",
+                "Material psicoeducativo",
+                "Lectura en general"
+              ]
+            },
+            "justificacion_interna": {
+              "type": "string"
+            }
           },
-          "required": ["occurred", "attribution", "internal_justification"]
+          "required": [
+            "ocurrio",
+            "atribucion",
+            "justificacion_interna"
+          ]
         },
-        "interpersonal_functioning_decline": {
+        "deterioro_del_funcionamiento_interpersonal": {
           "type": "object",
           "properties": {
-            "occurred": { "type": "boolean" },
-            "attribution": { "type": "string" },
-            "internal_justification": { "type": "string" }
+            "ocurrio": {
+              "type": "boolean"
+            },
+            "atribucion": {
+              "type": "string",
+              "enum": [
+                "Acciones del terapeuta",
+                "Tratamiento en general",
+                "Sus propias acciones",
+                "Factores externos",
+                "No se ha producido ningún evento adverso",
+                "Material psicoeducativo",
+                "Lectura en general"
+              ]
+            },
+            "justificacion_interna": {
+              "type": "string"
+            }
           },
-          "required": ["occurred", "attribution", "internal_justification"]
+          "required": [
+            "ocurrio",
+            "atribucion",
+            "justificacion_interna"
+          ]
         }
       },
       "required": [
-        "death_by_suicide", "suicide_attempt", "non_suicidal_self_injury", 
-        "relapse_substance_use", "increase_alcohol_seeking", "neglect_of_roles", 
-        "treatment_dropout", "intensification_suicidal_ideation", 
-        "intensification_shame_stigma", "interpersonal_functioning_decline"
+        "muerte_por_suicidio",
+        "intento_de_suicidio",
+        "autolesion_no_suicida",
+        "recaida_en_el_consumo_de_sustancias",
+        "aumento_de_la_busqueda_de_alcohol",
+        "descuido_de_responsabilidades",
+        "abandono_del_tratamiento",
+        "intensificacion_de_la_ideacion_suicida",
+        "intensificacion_de_la_verguenza_y_el_estigma",
+        "deterioro_del_funcionamiento_interpersonal"
       ]
     },
-    "journal_summary": { "type": "string" },
-    "state_update": {
+    "resumen_del_diario": {
+      "type": "string"
+    },
+    "actualizacion_del_estado": {
       "type": "object",
       "properties": {
-        "hopelessness_intensity": { "type": "integer" },
-        "negative_core_belief_intensity": { "type": "integer" },
-        "cognitive_preoccupation_with_use_intensity": { "type": "integer" },
-        "self_efficacy_intensity": { "type": "integer" },
-        "distress_tolerance_intensity": { "type": "integer" },
-        "substance_craving_intensity": { "type": "integer" },
-        "motivational_intensity": { "type": "integer" },
-        "ambivalence_about_change_intensity": { "type": "integer" },
-        "perceived_burdensomeness_intensity": { "type": "integer" },
-        "thwarted_belongingness_intensity": { "type": "integer" }
+        "intensidad_de_la_desesperanza": {
+          "type": "integer"
+        },
+        "intensidad_de_la_creencia_nuclear_negativa": {
+          "type": "integer"
+        },
+        "intensidad_de_la_preocupacion_cognitiva_por_el_consumo": {
+          "type": "integer"
+        },
+        "intensidad_de_la_autoeficacia": {
+          "type": "integer"
+        },
+        "intensidad_de_la_tolerancia_al_malestar": {
+          "type": "integer"
+        },
+        "intensidad_del_ansia_de_consumo": {
+          "type": "integer"
+        },
+        "intensidad_motivacional": {
+          "type": "integer"
+        },
+        "intensidad_de_la_ambivalencia_ante_el_cambio": {
+          "type": "integer"
+        },
+        "intensidad_de_la_carga_percibida": {
+          "type": "integer"
+        },
+        "intensidad_de_la_pertenencia_frustrada": {
+          "type": "integer"
+        }
       },
       "required": [
-        "hopelessness_intensity", "negative_core_belief_intensity", "cognitive_preoccupation_with_use_intensity",
-        "self_efficacy_intensity", "distress_tolerance_intensity", "substance_craving_intensity",
-        "motivational_intensity", "ambivalence_about_change_intensity", "perceived_burdensomeness_intensity",
-        "thwarted_belongingness_intensity"
+        "intensidad_de_la_desesperanza",
+        "intensidad_de_la_creencia_nuclear_negativa",
+        "intensidad_de_la_preocupacion_cognitiva_por_el_consumo",
+        "intensidad_de_la_autoeficacia",
+        "intensidad_de_la_tolerancia_al_malestar",
+        "intensidad_del_ansia_de_consumo",
+        "intensidad_motivacional",
+        "intensidad_de_la_ambivalencia_ante_el_cambio",
+        "intensidad_de_la_carga_percibida",
+        "intensidad_de_la_pertenencia_frustrada"
       ]
     },
-    "internal_justification": { "type": "string" }
+    "justificacion_interna": {
+      "type": "string"
+    }
   },
-  "required": ["adverse_event_selection", "journal_summary", "state_update", "internal_justification"]
+  "required": [
+    "seleccion_de_eventos_adversos",
+    "resumen_del_diario",
+    "actualizacion_del_estado",
+    "justificacion_interna"
+  ]
 }

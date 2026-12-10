@@ -1,4994 +1,3779 @@
-MotivationalInterviewingTreatmentIntegrityCodingManual4.2.1 
-T.B.	
-  Moyers1,	
-  J.K.	
-  Manuel2,&D.Ernst3 University	
-  of	
-  New	
-  Mexico 1CenteronAlcoholism,SubstanceAbuse,andAddictions(CASAA)
-2DepartmentofVeteransAffairs 3Denise	
-  ErnstTraining&	
-  Consultation 
-Recommendedcitation: Moyers,	
-  T.B.,	
-  Manuel,	
-  J.K.,	
-  &Ernst,	
-  D.(2014).	
-  Motivational Interviewing Treatment Integrity	
-  Coding Manual 4.1.Unpublishedmanual. 
-We	
-  are	
-  grateful	
-  tothefollowingeditorsofthismanual: 
-LisaHagenGlynn ChristianaFortini 
-Revisions	
-  for4.1 
-TextchangeinPersuadewithPermissiontoclarifythelengthandextentofpermissionCorrectionofformattingerrorsRevisionofexamples 
-Revisions	
-  for4.2 
-A. SustainTalk 
-AddedsentencetoSofteningSustainTalkglobalindicatingthattherapistsmayreceivehigh scores	
-  on	
-  this	
-  scale	
-  even	
-  if	
-  no	
-  sustain	
-  talk	
-  is	
-  present	
-  in	
-  the	
-  session. AlsoaddedthispointasFAQ #	
+Manual de codificación de la integridad del tratamiento mediante entrevistas motivacionales 4.2.1 
+T.B.  
+  Moyers1,  
+  J.K.  
+  Manuel2 y D. Ernst3 Universidad  
+  de	
+  Nuevo  
+  México 1Centro de Alcoholismo, Abuso de Sustancias y Adicciones (CASAA)
+2Departamento de Asuntos de Veteranos 3Denise  
+  Ernst Formación y  
+  Asesoramiento 
+Cita recomendada: Moyers,  
+  T.B.,	
+  Manuel,  
+  J.K.,  
+  y Ernst,  
+  D. (2014).  
+  Manual de codificación de la integridad del tratamiento mediante entrevistas motivacionales  
+  4.1. Manual no publicado. 
+Les  
+  estamos  
+  muy agradecidos	
+  a los siguientes editores de este manual: 
+Lisa Hagen Glynn y Christiana Fortini 
+Revisiones  
+  para la versión 4.1 
+Cambio en el texto de «Persuadir con permiso» para aclarar la duración y el alcance del permiso; corrección de errores de formato; revisión de los ejemplos 
+Revisiones  
+  para la versión 4.2 
+A. Lenguaje de mantenimiento
+Se ha añadido una frase a «Atenuar el lenguaje de mantenimiento» a nivel global, indicando que los terapeutas pueden obtener puntuaciones elevadas
+  en  
+  esta  
+  escala  
+  incluso  
+  si  
+  no  
+  se  
+  produce  
+  el  
+  «lenguaje de mantenimiento»  
+  en  
+  la  
+  sesión. También se ha añadido este punto como Pregunta frecuente n.º	
   6. 
-AddedFAQtoelaborateonuseofsustaintalktobuildempathyandhowthismightbereflectedinscoringforSofteningSustainTalk(FAQ#7) 
-AddedFAQtoelaborateonhowSofteningSustainTalkshouldbescoredindecisional	
-  balance	
-  exercise(FAQ#8) 
+Se ha añadido una pregunta frecuente para explicar con más detalle el uso del «lenguaje de mantenimiento» para fomentar la empatía y cómo esto podría reflejarse en la puntuación de «Atenuar el lenguaje de mantenimiento» (Pregunta frecuente n.º 7)
+Se ha añadido una pregunta frecuente para explicar con más detalle cómo debe puntuarse «Atenuar el lenguaje de mantenimiento» en el ejercicio de
+  equilibrio  
+  decisorio (Pregunta frecuente n.º 8) 
 B.	
   	
-  Change	
-  Talk 
-AddedsentencetoCultivatingChangeTalkindicatingthatclinicians	
-  should	
-  not	
-  be	
-  penalizedif clients	
-  do	
-  not	
-  offer	
-  change	
-  talk	
-  despite	
-  their	
-  efforts.	
+  Lenguaje de cambio
+  
+Se ha añadido una frase a «Cultivar el lenguaje de cambio» en la que se indica que los profesionales clínicos
+  no  
+  deben  
+  ser  
+  penalizados si los clientes  
+  no  
+  ofrecen  
+  lenguaje de cambio  
+  a pesar de  
+  sus  
+  esfuerzos.	
   	
   
-C. SeekingCollaboration 
-Addedsentencetoindicate	
-  thatSeek	
-  Collaboration	
-  code	
-  need	
-  not	
-  be	
-  assigned	
-  when	
-  therapists	
-  arequeryingclient’sintellectualgraspoftheirstatements(FAQ#9) 
-A.	
-  INTRODUCTION TO THE	
-  MITI 
-Purpose of the MITI
-Howwellorpoorlyisaclinicianusingmotivationalinterviewing?	
-  The	
-  MITI	
-  is	
-  a	
-  behavioral codingsystem	
-  thatprovidesananswertothisquestion.	
-  The	
-  MITI	
-  also	
-  yields	
-  feedback	
-  that	
-  can	
-  beusedtoincreaseclinicalskillinthepracticeofmotivationalinterviewing.	
-  The	
-  MITI	
-  is	
-  intended	
-  to	
-  be	
-  usedasa: 
-1)Treatmentintegritymeasureforclinicaltrialsofmotivationalinterviewing. 
-2)Means	
-  ofprovidingstructured,formalfeedbackaboutwaystoimprovepracticeinnon.research	
-  settings.	
-  
-3)Componentofselectioncriteriafortrainingandhiring(formoreinformationaboutthis,seetheFAQsectioninAppendix	
-  B;	
-  in	
-  progress). 
-TheMITIevaluatescomponentprocesseswithinmotivationalinterviewing,	
-  including	
-  engaging,focusing,evoking,and	
-  planning.	
-  Sessions	
-  without	
-  a	
-  specific	
-  change	
-  target	
-  orgoalmaynotbe	
-  appropriate	
-  for	
-  evaluation	
-  with	
-  the	
-  MITI	
-  (see	
-  Designating	
-  a	
-  Change	
-  Goal;	
-  Section	
-  C),	
-  althoughsomeoftheelementsmaybeusefulforevaluatingandgivingfeedback	
-  about	
-  engaging	
-  skills. 
+C. Búsqueda de colaboración 
+Se ha añadido una frase para indicar  
+  que el código «Búsqueda  
+  de colaboración»  
+  no  
+  tiene  
+  por qué  
+  asignarse  
+  cuando  
+  los terapeutas  
+  están evaluando la comprensión intelectual que tiene el cliente de sus propias afirmaciones (Pregunta frecuente n.º 9) 
+A.  
+  INTRODUCCIÓN AL  
+  MITI 
+Objetivo del MITI
+¿En qué medida está utilizando correctamente un profesional clínico la entrevista motivacional?  
+  El  
+  MITI  
+  es	
+  un  
+  sistema de codificación conductual  
+  que ofrece una respuesta a esta pregunta.  
+  El  
+  MITI  
+  también  
+  proporciona  
+  información de retroalimentación  
+  que  
+  puede  
+  utilizarse para mejorar la destreza clínica en la práctica de la entrevista motivacional.  
+  El  
+  MITI  
+  está  
+  destinado	
+  a  
+  ser  
+  utilizado como: 
+1) Medida de la integridad del tratamiento para ensayos clínicos sobre entrevistas motivacionales. 
+2)Medio  
+  para proporcionar retroalimentación estructurada y formal sobre formas de mejorar la práctica en entornos distintos de la investigación  
+  . 
+ 
+3) Componente de los criterios de selección para la formación y la contratación (para obtener más información al respecto, consulte la sección de preguntas frecuentes en el Apéndice	
+  B;  
+  en  
+  curso de elaboración). 
+El MITI evalúa los procesos que componen la entrevista motivacional,  
+  incluidos  
+  el establecimiento de contacto, la focalización, la evocación y  
+  la planificación.	
+  Las sesiones  
+  sin  
+  un  
+  objetivo  
+  de cambio  
+  específico  
+  o una meta  
+  pueden no ser  
+  apropiadas  
+  para  
+  la evaluación  
+  con  
+  el  
+  MITI  
+  (véase  
+  «Designación  
+  de un	
+  objetivo de cambio;  
+  Sección  
+  C),  
+  aunque algunos de los elementos puedan resultar útiles para evaluar y proporcionar retroalimentación  
+  sobre  
+  las habilidades de  
+  captación de la atención. 
 
-B. COMPONENTS	
-  OF	
-  THE 	
-  MITI 
-TheMITIhastwocomponents:theglobal	
-  scores	
-  and	
-  the	
-  behaviorcounts. 
-Aglobalscorerequiresthecodertoassignasinglenumberfrom	
-  afive-..point	
-  scale	
-  to	
-  characterize	
-  anentire	
-  interaction.	
-  Thesescoresaremeanttocapturetherater’sglobal impressionoroveralljudgmentaboutthedimension,sometimescalledthe“gestalt”.	
-  Four	
-  globaldimensionsarerated:	
-  Cultivating	
-  Change	
-  Talk,	
-  Softening	
-  Sustain	
-  Talk,Partnership,	
-  andEmpathy.	
-  ThismeansthateachMITIreviewwillcontainfour	
-  global	
-  scores. 
-Abehaviorcountrequiresthecoder	
-  to	
-  tally	
-  instances	
-  of	
-  particular	
-  interviewer	
-  behaviors.	
-  These	
-  runningtalliesoccurfrom	
-  thebeginningofthesegmentbeingrevieweduntiltheend.	
-  The	
-  coder	
-  is	
-  not	
-  required	
-  to	
-  judge	
-  the	
-  overall	
-  qualityoftheevent,aswithglobalscores,butsimplytocount	
-  each	
-  instance	
-  of	
-  the	
-  behavior.	
+B. COMPONENTES  
+  DEL  
+  MITI 
+El MITI consta de dos componentes: las puntuaciones globales  
+  y	
+  los  
+  recuentos de comportamiento. 
+Una puntuación global requiere que el evaluador asigne un único número de  
+  una escala de cinco puntos  
+  para  
+  caracterizar  
+  una interacción completa.  
+  Estas puntuaciones tienen por objeto reflejar la impresión global o el juicio general del evaluador sobre la dimensión, a veces denominada «gestalt».  
+  Se evalúan cuatro  
+  dimensiones globales:  
+  Fomentar el  
+  lenguaje de cambio,
+  Atenuar el lenguaje de mantenimiento,
+  Colaboración,  
+  y Empatía.  
+  Esto significa que cada revisión del MITI contendrá cuatro	
+  puntuaciones globales  
+  . 
+Para contabilizar un comportamiento, el codificador  
+  debe	
+  contabilice  
+  las  
+  ocasiones  
+  en las que se produce  
+  un  
+  comportamiento concreto  
+  por parte del entrevistador.  
+  Estos  
+  recuentos continuos se realizan desde  
+  el inicio del segmento que se está revisando hasta el final.  
+  El  
+  codificador  
+  no  
+  está  
+  obligado  
+  a  
+  evaluar	
+  la  
+  calidad general  
+  del evento, como ocurre con las puntuaciones globales, sino simplemente a contabilizar  
+  cada  
+  caso  
+  de  
+  dicho  
+  comportamiento.	
   
-Typically,	
-  both	
-  the	
-  global	
-  scoresandbehaviorcounts	
-  are	
-  assessed	
-  within	
-  a	
-  single	
-  review	
-  of	
-  the	
-  audio	
-  recording.	
-  Arandom	
-  20-..minutesegmentis	
-  therecommendedduration	
-  for	
-  a	
-  coding	
-  sample.	
-  Shorterorlongersegmentsmaybeused,but	
-  caution	
-  is	
-  warranted	
-  in	
-  assigning	
-  and	
-  interpretingglobalscoresforlongerorshortersamples.	
-  Carefulattention	
-  should	
-  be	
-  paid	
-  to	
-  ensurethatthesamplingofthesegmentsistrulyrandom,especiallywithinclinical	
-  trials,	
-  so	
-  that proper	
-  inferences	
-  about	
-  the	
-  overall	
-  integrity	
-  of	
-  the	
-  MI	
-  intervention	
-  can	
-  be	
-  drawn.	
-  
-Therecordingmaybestoppedasneeded,but	
-  excessive	
-  stopping	
-  and	
-  restarting	
-  during	
-  actual	
-  coding(asopposedtotrainingorgroupreview)maydisrupttheabilityofthecodertoform	
-  a gestaltimpressionneededfortheglobalcodes.	
-  Codersmaythereforedecidetousetwopasses through	
-  the	
-  recording	
-  until	
-  they	
-  are	
-  proficient	
-  in	
-  using	
-  the	
-  coding	
-  system.	
-  In	
-  that	
-  case,	
-  the	
-  first	
-  pass	
-  should	
-  be	
-  used	
-  for	
-  the	
-  global	
-  scores	
-  and	
-  the	
-  second	
-  for	
-  the	
-  behavior	
-  counts. 
+Por lo general,  
+  tanto  
+  las  
+  puntuaciones globales  
+  como los recuentos de comportamientos  
+  se  
+  evalúan  
+  dentro de  
+  una  
+  única  
+  revisión	
+  de  
+  la  
+  grabación  
+  de audio.  
+  Se recomienda  
+  un segmento aleatorio  
+  de 20-.. minutos  
+  como duración  
+  para  
+  una  
+  muestra  
+  de codificación.  
+  Se pueden utilizar segmentos más cortos o más largos, pero  
+  se recomienda	
+  se  
+  recomienda  
+  al  
+  asignar  
+  e  
+  interpretar puntuaciones globales para muestras más largas o más cortas.  
+  Se debe  
+  prestar  
+  especial  
+  atención  
+  para  
+  garantizar que el muestreo de los segmentos sea verdaderamente aleatorio, especialmente en  
+  ensayos clínicos,  
+  de modo que	
+  se puedan  
+  extraer  
+  conclusiones adecuadas  
+  sobre  
+  la  
+  integridad general  
+  de  
+  la  
+  intervención  
+  de IM.  
+  
+ 
+La grabación puede interrumpirse según sea necesario, pero  
+  las interrupciones  
+  excesivas  
+  y	
+  reinicio  
+  durante  
+  la  
+  codificación propiamente dicha (a diferencia de la formación o la revisión en grupo) pueden perturbar la capacidad del codificador para formarse  
+  la impresión global necesaria para los códigos globales.  
+  Por lo tanto, los codificadores pueden decidir realizar dos pasadas por  
+  la  
+  grabación	
+  hasta  
+  que  
+  adquieran  
+  dominio  
+  en  
+  el  
+  uso  
+  del  
+  sistema  
+  de codificación.  
+  En  
+  ese  
+  caso,  
+  la  
+  primera  
+  pasada  
+  debería  
+  utilizarse  
+  para  
+  las  
+  puntuaciones  
+  globales  
+  y	
+  la  
+  segunda  
+  para  
+  los  
+  recuentos  
+  de comportamiento. 
 
-C. DESIGNATING A	
-  CHANGE GOAL	
+C. DEFINICIÓN DE UN  
+  OBJETIVO DE CAMBIO	
   	
   
-AnimportantfeatureoftheMITIinvolvesfocusingonaparticularchangegoalandmaintainingaspecific	
-  direction	
-  about	
-  that	
-  change	
-  within	
-  the	
-  conversation.	
-  Change	
-  goals,sometimescalledtargetbehaviors,maybeveryspecificandbehavioral(e.g.,reducingdrinking,monitoringbloodsugar,engaginginatreatmentprogram).	
-  Coders must be	
-  told prior to coding what the	
-  designated change	
-  goal is for the	
-  interaction.	
-  Thisshouldbedesignatedonthecodingform	
-  bythecoder,beforecodingbegins.Thiswillallowcoderstojudgemoreaccuratelywhethertheclinicianisdirectinginterventionstowardthechangegoalandevokingcontentfrom	
-  theclientaboutit. 
+Una característica importante del MITI consiste en centrarse en un objetivo de cambio concreto y mantener una  
+  dirección específica  
+  en torno a  
+  ese  
+  cambio  
+  dentro de  
+  la  
+  conversación.  
+  Los objetivos de cambio,  
+  a veces denominados «comportamientos objetivo», pueden ser muy específicos y de carácter conductual (p. ej., reducir el consumo de alcohol, controlarel nivel de azúcar en sangre, participar en un programa de tratamiento).  
+  Se debe informar a los codificadores  
+  antes de la codificación cuál es el  
+  objetivo de cambio  
+  establecido para la  
+  interacción.  
+  El codificador deberá indicarlo en el formulario de codificación  
+  antes de comenzar la codificación. Esto permitirá a los codificadores evaluar con mayor precisión si el profesional sanitario está orientando las intervenciones haciael objetivo de cambio y a obtener información del  
+  cliente al respecto. 
 
-D. GLOBAL 	
-  SCORES 
-Globalscoresareintendedtocapturetherater’soverallimpressionofhowwellorpoorlytheclinicianmeetsthedescriptionofthedimensionbeingmeasured.	
-  Althoughthismaybeaccomplishedbysimultaneouslyevaluatingmanysmallelements,	
-  the	
-  rater’s	
-  all-..at-..once	
-  judgmentisparamount.	
-  The	
-  global	
-  scores	
-  should	
-  reflect	
-  the	
-  holistic	
-  evaluation	
-  of	
-  the	
-  interviewer,	
-  whichcannotnecessarilybeseparatedintoindividualelements.	
+D. PUNTUACIONES GLOBALES
+
+Asigne una puntuación de 1 a 5 a cada una de las cuatro dimensiones a partir de la impresión de conjunto que deja la entrevista. Parta de 3 y ajuste según las conductas observadas. El 3 también puede representar una práctica mixta. Una actuación claramente deficiente en una dimensión suele excluir el 5 en esa dimensión.
+
+Fomentar el lenguaje de cambio
+El lenguaje de cambio (change talk, «discurso de cambio» en la traducción de CASAA) expresa las razones del propio cliente para avanzar hacia el objetivo y su confianza en poder hacerlo. Observe qué hace el profesional para suscitarlo, reconocerlo y darle continuidad cuando surge. Una puntuación alta requiere un objetivo de cambio identificable. Una entrevista dedicada a recoger antecedentes o a la escucha no directiva puede ser clínicamente apropiada y empática y puntuar bajo aquí. Si el cliente apenas ofrece lenguaje de cambio, valore los esfuerzos del profesional por suscitarlo.
+
+1. El profesional no presta atención específica ni da preferencia a lo que el cliente dice a favor del cambio.
+   Ejemplos: se limita a la historia del problema, centra la conversación en las dificultades o se dedica solo a informar. No explora valores, fortalezas, esperanzas ni éxitos anteriores. Ofrece sus propias razones para cambiar y pasa por alto las que aporta el cliente.
+2. Reconoce el lenguaje de cambio de forma esporádica y deja pasar muchas ocasiones de fomentarlo.
+   Ejemplos: presta atención superficial a lo que el cliente dice sobre el objetivo, omite los beneficios posibles y apenas explora sus valores, fortalezas o éxitos anteriores.
+3. Atiende con frecuencia al lenguaje de cambio, aunque deja pasar algunas oportunidades de desarrollarlo.
+   Ejemplos: cuando ya se ha iniciado un movimiento hacia el cambio, puede dedicar igual atención a las razones para cambiar y a las razones para mantener la situación mediante un balance decisional.
+4. Atiende de manera constante al lenguaje de cambio y hace esfuerzos por fomentarlo.
+   Ejemplos: por lo general reconoce y explora las razones del cliente. Algunas reflexiones reconocen esas razones sin profundizar en ellas. Muestra curiosidad y puede conectar el objetivo con valores, fortalezas, esperanzas o logros anteriores.
+5. Mantiene un esfuerzo deliberado y sostenido para que el lenguaje de cambio gane profundidad, fuerza o impulso.
+   Ejemplos: a lo largo de varios intercambios facilita que el cliente desarrolle sus propias razones. Emplea tareas estructuradas para suscitarlas y reforzarlas, responde de manera consistente cuando aparecen y rara vez deja pasar la ocasión de profundizar.
+
+Atenuar el lenguaje de mantenimiento
+El lenguaje de mantenimiento (sustain talk, «discurso sostenido» en la traducción de CASAA) comprende las razones del cliente para seguir como está respecto al objetivo acordado. Observe qué hace el profesional con esas expresiones. Puede reconocerlas para establecer una relación de confianza y después reorientar la conversación. Cabe una puntuación alta aun en ausencia de lenguaje de mantenimiento si evita suscitarlo. Dedicar mucha atención a las barreras puede puntuar bajo aunque se utilicen preguntas abiertas, reflexiones o afirmaciones.
+
+1. Responde repetidamente de una manera que aumenta la frecuencia o la profundidad de las razones para mantener la situación.
+   Ejemplos: pide argumentos contra el cambio, muestra curiosidad sostenida por las dificultades y usa preguntas, reflexiones o afirmaciones para ampliar esas razones. Cuando aparecen ambos tipos de lenguaje, refuerza preferentemente el de mantenimiento.
+2. Habitualmente elige explorar las razones para seguir igual, centrarse en ellas o responderles.
+   Ejemplos: profundiza en obstáculos mencionados por el cliente, vuelve a preguntar por ellos aunque el cliente no los plantee o refleja con frecuencia las ventajas de la situación actual.
+3. Suele dar preferencia al lenguaje de mantenimiento, aunque en ocasiones cambia el foco.
+   Ejemplos: deja pasar oportunidades de reorientar la conversación o vuelve a las ventajas de seguir igual cuando el cliente ya ha expresado razones para cambiar.
+4. Por lo general evita hacer hincapié en el lenguaje de mantenimiento.
+   Ejemplos: no solicita expresamente razones para seguir igual, presta poca atención a ese lenguaje cuando surge y evita prolongar la exploración de barreras.
+5. Realiza un esfuerzo deliberado y sostenido para reducir la profundidad, la fuerza o el impulso del lenguaje de mantenimiento.
+   Ejemplos: reorienta la conversación hacia el objetivo mediante tareas estructuradas. Puede usar una reflexión de doble cara que termine recogiendo el lenguaje de cambio del cliente.
+
+Colaboración
+Esta dimensión corresponde a partnership («asociación» en la traducción de CASAA). Valore el reparto de influencia entre el profesional y el cliente. En las puntuaciones altas, ambos aportan conocimientos y el profesional reconoce la experiencia del cliente para decidir sobre su propio cambio. En las bajas, el profesional controla gran parte de la entrevista y decide qué se hará.
+
+1. El profesional asume activamente el papel de experto durante la mayor parte de la interacción y la colaboración está ausente.
+   Ejemplos: define el problema, impone objetivos o un plan, dirige la conversación, minimiza las ideas del cliente o discute sus alternativas. Aparece con frecuencia el impulso de corregirle.
+2. Responde de forma superficial a las oportunidades de colaborar.
+   Ejemplos: rara vez cede su posición de experto, solicita poca participación y suele sustituir la resolución conjunta por sus propios conocimientos. Apenas responde a los asuntos, ideas o preocupaciones que propone el cliente.
+3. Incorpora las aportaciones del cliente de forma tibia o irregular.
+   Ejemplos: aprovecha algunas oportunidades sin organizar la entrevista para facilitarlas. Deja pasar iniciativas del cliente y en ocasiones da consejos en lugar de buscar soluciones juntos. El impulso de corregir está casi ausente, aunque puede persistir cierta distancia entre ambos.
+4. Fomenta la colaboración y comparte las decisiones de modo que las aportaciones del cliente modifican el curso de la sesión.
+   Ejemplos: busca acordar el problema, la agenda y los objetivos, pide opiniones con interés e incorpora al cliente a la búsqueda de soluciones. Si el cliente expresa lenguaje de mantenimiento, evita imponer instrucciones y respeta su disposición para avanzar.
+5. Promueve activamente y de forma sostenida un reparto de poder en el que las aportaciones del cliente influyen sustancialmente en la sesión.
+   Ejemplos: negocia de verdad la agenda y los objetivos, escucha las ideas del cliente y le ayuda a valorar opciones y planificar. Le reconoce como experto en su experiencia y responsable de sus decisiones. Ajusta el consejo a sus aportaciones y explora sus fortalezas y recursos.
+
+Empatía
+Valore el esfuerzo por comprender la experiencia y el punto de vista del cliente y por comunicarle esa comprensión. La escucha reflexiva aporta evidencia, al igual que las preguntas basadas en algo ya expresado y el reconocimiento preciso del estado emocional. La cordialidad, la aceptación, la simpatía o el apoyo, por sí solos, no determinan esta puntuación.
+
+1. El profesional presta poca o ninguna atención al punto de vista del cliente.
+   Ejemplos: pregunta solo para recabar información o indaga en hechos sin explorar qué significan para la persona.
+2. Intenta explorar ese punto de vista de forma esporádica y puede interpretar mal o desvirtuar lo que el cliente quiere decir.
+   Ejemplos: sus intentos de comprender son superficiales o sus reflexiones tergiversan con frecuencia lo expresado.
+3. Intenta activamente comprender la perspectiva del cliente y lo consigue en parte.
+   Ejemplos: hace algunas reflexiones acertadas, pero puede perder el sentido central. A lo largo de la sesión se aprecia el intento de comprender.
+4. Hace esfuerzos activos y repetidos y muestra una comprensión precisa de la perspectiva del cliente, principalmente de lo expresado de manera explícita.
+   Ejemplos: muestra interés, refleja con precisión lo ya dicho y comunica al cliente que comprende su punto de vista. Puede reconocer que sus experiencias o preocupaciones son compartidas por otras personas.
+5. Muestra una comprensión profunda que alcanza tanto lo expresado como el significado que el cliente aún no ha formulado.
+   Ejemplos: se pone en su lugar, transmite una comprensión que va más allá de la narración literal, le invita a profundizar y ofrece numerosas reflexiones complejas acertadas.
+
+E.  
+  RECUENTO DE CONDUCTAS
+Los	
+  cuenta  
+  tiene  
+  por objeto  
+  captar  
+  comportamientos  
+  específicos  
+  sin  
+  tener en cuenta  
+  cómo  
+  encajan  
+  en la impresión general del uso que hace el profesional clínico de la MI.  
+  A diferencia de  
+  las valoraciones globales,	
+  los recuentos de comportamiento  
+  se determinarán, por lo general, como resultado de la categorización y de reglas de decisión, en lugar de intentar captar una impresión general.  
+  Los codificadores deben  
+  evitar  
+  basarse  
+  en la inferencia para determinar un recuento de comportamiento siempre que  
+  sea posible. 
+E.1.  
+  Análisis  
+  del discurso del entrevistador. El	
+  segmento de sesión  
+  puede  
+  dividirse	
+  dividirse  
+  en  
+  salvas, que se definen  
+  como  
+  segmentos ininterrumpidos  
+  del discurso del profesional clínico. Una  
+  salva comienza cuando el profesional clínico empieza  
+  a hablar  
+  y finaliza con el discurso del cliente  
+  (excepto  
+  los  
+  comentarios de facilitación	
+  como «sí,  
+  exacto,  
+  bien»).  
+  Es  
+  el  
+  equivalente  
+  a  
+  la  
+  toma de turno  
+  en  
+  una  
+  conversación.	
   
-Global	
-  scores	
-  are	
-  assignedon	
-  a	
-  five-..point	
-  Likert	
-  scale,	
-  withaminimum	
-  of“1”andamaximum	
-  of “5.”	
-  Thecoder	
-  assumesa	
-  defaultscore	
-  of“3”and	
-  movesup	
-  or	
-  down	
-  as	
-  indicated.	
-  A“3”mayalso reflectmixedpractice.	
-  A“5”isgenerallynotgivenwhenthereareprominentexamplesofpoor practiceinthesegment. 
-Cultivating Change Talk  
-Low  High  
-1  2  3  4  5  
-
-Clinicianshowsno	
-   Cliniciansporadically  Clinicianoften  Clinician  Clinicianshowsa	
-   
-explicitattentionto,  attendsto	
-  client  attendsto	
-  theclient’s  consistentlyattends	
-   markedand  
-orpreferencefor, languageinfavorof	
-   languageinfavorof	
-   totheclient’s  consistenteffortto  
-theclient’slanguage change–	
-  frequently change,butmisses	
-   languageabout increase	
-  the	
-  depth, 
-infavorof	
-  changing  missesopportunitiestoencouragechange someopportunitiestoencouragechange changeandmakes	
-  effortstoencourage	
-   strength,or momentum	
-  ofthe  
-talk  talk  it  client’slanguagein 
-favorof	
-  change  
-
-Thisscaleisintendedtomeasuretheextenttowhichtheclinicianactivelyencouragestheclient’s	
-  own	
-  language	
-  in	
-  favor	
-  ofthechange	
-  goal,andconfidenceformakingthatchange.To achieve	
-  higher	
-  ratings	
-  on	
-  theCultivatingChange	
-  Talkscale,	
-  the	
-  change	
-  goalmustbeobviousinthesessionandtheconversationmustbelargelyfocusedonchange,	
-  with	
-  the	
-  clinician	
-  activelycultivating	
-  change	
-  talkwhen	
-  possible.	
-  	
-  	
-  Low	
-  scores	
-  on	
-  this	
-  scale	
-  occur	
-  when	
-  the	
-  clinician	
-  is inattentive	
-  to	
-  the	
-  client’s	
-  language	
-  about	
-  change,	
-  either	
-  by	
-  failing	
-  to	
-  recognize	
-  and	
-  follow	
-  up	
-  on	
-  it,	
-  or	
-  by	
-  prioritizing	
-  other	
-  aspects	
-  of	
-  the	
-  interaction	
-  (such	
-  as	
-  history-..taking,assessmentornon.directivelistening).InteractionslowinCultivatingChangeTalkmaystillbehighlyempathicandclinically	
-  appropriate. 
-Care	
-  should	
-  be	
-  takennotto	
-  penalize	
-  clinicians	
-  ifclients	
-  donotoffer	
-  change	
-  talkor	
-  donot respond	
-  to	
-  efforts	
-  to	
-  evoke	
-  it. 
-Verbal Anchors 
-1.Clinicianshows	
-  no	
-  explicitattentionto,or	
-  preference	
-  for,the	
-  client’slanguage	
-  infavor	
-  of	
-  changing. 
-Examples: 
-• 
-Asksonlyforahistoryoftheproblem 
-
-• 
-Structurestheconversationtofocusonlyontheproblemstheclientisexperiencing 
-
-• 
-Showsno	
-  interest	
-  orconcern	
-  for	
-  client	
-  values,	
-  strengths,	
-  hopes	
-  or	
-  pastsuccesses 
-
-• 
-Provides	
-  education	
-  as	
-  only	
-  interaction	
-  with	
-  the	
-  client 
-
-• 
-Suppliesreasonsforchangeratherthanencouragingthem	
-  from	
-  theclient 
-
-• 
-Ignores	
-  change	
-  talk	
-  when	
-  it	
-  is	
-  offered 
-
-
-2.Cliniciansporadically	
-  attends	
-  to	
-  clientlanguage	
-  infavor	
-  ofchange	
-  –frequentlymisses opportunities	
-  to	
-  encourage	
-  change	
-  talk. 
-Examples: 
-• 
-Superficial	
-  attention	
-  to	
-  client	
-  language	
-  about	
-  thechange	
-  goal 
-
-• 
-Fails	
-  to	
-  askaboutpotentialbenefits	
-  ofchange 
-
-• 
-Lackofcuriosityorminimalinterestinclient’svalues,	
-  strengths	
-  and	
-  pastsuccesses 
-
-
-3.Clinicianoftenattendstotheclient’slanguageinfavorofchange,butmissessome opportunities	
-  to	
-  encourage	
-  change	
-  talk. 
-Examples: 
-• 
-Misses	
-  opportunitiesto	
-  encourage	
-  client	
-  language	
-  in	
-  favorofchange	
-  	
+E.1.a. Reglas de análisis sintáctico.  
+  Las «salvas» del terapeuta se componen de uno o varios  
+  enunciados del terapeuta.  
+  Un enunciado se define como un pensamiento completo o una unidad de pensamiento (Gottman,Markman y  
+  Notarius,  
+  1977;  
+  Weiss,  
+  Hops,  
+  y Patterson,  
+  1973). Los códigos de comportamiento  
+  se	
+  asignados a las  
+  expresiones verbales del terapeuta,  
+  aunque  
+  no  
+  todas las expresiones verbales  
+  recibirán  
+  un  
+  código de comportamiento  
+  (véase  
+  F. «Afirmaciones que no se codifican en el  
+  MITI»). 
+ 
+Cada  
+  expresión verbal puede recibir únicamente un código de comportamiento  
+  y	
+  cada  
+  intercambio  
+  obtiene  
+  cada  
+  código  
+  solo  
+  una vez.  
+  Por ejemplo, «Usted  
+  está  
+  preocupado  
+  por  
+  su  
+  consumo de alcohol»  
+  es un  
+  enunciado  
+  al que  
+  se le asigna un  
+  código.	
+  En cambio,  
+  «Usted  
+  está  
+  preocupado  
+  por  
+  su  
+  consumo de alcohol;  
+  ¿ha sido esto un problema  
+  antes?» se analiza en  
+  dos  
+  enunciados,  
+  a los que  
+  se les asigna  
+  un  
+  código  
+  distinto a cada uno.	
+  Así pues,  
+  en  
+  el  
+  transcurso  
+  de  
+  una  
+  respuesta  
+  relativamente  
+  larga,  
+  si  
+  un  
+  profesional sanitario  
+  reflexiona,  
+  plantea el tema,  
+  proporciona información  
+  y, a continuación,  
+  formula  
+  una  
+  pregunta,  
+  estas	
+  podrían  
+  corresponder  
+  cada uno  
+  a un  
+  código de  
+  comportamiento  
+  distinto.	
+  Del mismo modo, si  
+  un  
+  profesional sanitario  
+  ofrece «Enfatizar la autonomía» y  
+  una «Afirmación»  
+  en  
+  la misma ronda de intercambio, se asignarían ambos códigos.  
+  (**Tenga en cuenta  
+  que esta  
+  regla de análisis	
+  regla  
+  para las expresiones «conductas adherentes a la EM» y «conductas no adherentes a la EM» es
+  diferente  
+  de	
+  versiones  
+  anteriores  
+  del  
+  MITI). 
+ 
+Las reflexiones  
+  se  
+  tratan de forma diferente.  
+  Solo  
+  se  
+  asigna  
+  un  
+  código de reflexión  
+  por  
+  intercambio,  
+  independientemente  
+  de la combinación de reflexiones simples y complejas en ese turno.
+  Si  
+  alguna  
+  de  
+  las  
+  reflexiones  
+  es  
+  compleja, entonces se utiliza el código  
+  Reflexion compleja.
+  En caso contrario,	
+  el  
+  código de  
+  reflexión  
+  es  
+  «Reflexión simple»  
+  (Reflexion simple). Por ejemplo, si un terapeuta ofrece una reflexión simple, formula una pregunta cerrada y, a continuación, ofrece una reflexión compleja, la serie de intercambios recibiría dos códigos: «reflexión compleja» y «pregunta».	
   
-
-• 
-Maygiveequaltimeandattentiontosustaintalkandchangetalk,forexampleusingdecisionalbalanceaftermomentum	
-  forchangeisemerging 
-
-
-4.Clinicianconsistently	
-  attends	
-  to	
-  the	
-  client’slanguage	
-  aboutchange	
-  andmakeseffortsto encourage	
-  it. 
-Examples: 
-• 
-More	
-  often	
-  than	
-  not,	
-  acknowledges	
-  client	
-  reasons	
-  for	
-  change	
-  and	
-  explores	
-  when	
-  they	
-  are offered 
-
-• 
-Often	
-  responds	
-  to	
-  change	
-  talkwith	
-  reflections	
-  that	
-  do	
-  not	
-  encourage	
-  deeper	
-  exploration	
-  from	
-  theclient 
-
-• 
-Expressescuriosity	
-  when	
-  clients	
-  offer	
-  change	
-  talk 
-
-• 
-Mayexplore	
-  client’s	
-  values,	
-  strengths,	
-  hopes	
-  and	
-  past	
-  successes	
-  related	
-  to	
-  target	
-  goal 
-
-
-5.	
-  Clinician	
-  showsamarked and consistent 	
-  effort	
-  to	
-  increase	
-  the	
-  depth,strength,ormomentum	
-  of	
-  the	
-  client’slanguage	
-  infavor	
-  of	
-  change.	
-  
-Examples: 
-• 
-Over	
-  a	
-  series	
-  of	
-  exchanges,	
-  the	
-  clinician	
-  shapes	
-  the	
-  client’slanguage	
-  in	
-  favor	
-  of	
-  change 
-
-• 
-Uses	
-  structured	
-  therapeutic	
-  tasks	
-  as	
-  a	
-  way	
-  of	
-  eliciting	
-  and	
-  reinforcing	
-  change	
-  talk 
-
-• 
-Doesnotusuallymissopportunitiestoexploremoredeeply	
-  when	
-  clientoffers	
-  changetalk	
-  
-
-• 
-Strategically	
-  elicits	
-  change	
-  talk	
-  and	
-  consistently	
-  responds	
-  to	
-  it	
-  when	
-  offered 
-
-• 
-Rarelymissesopportunitiestobuildmomentum	
-  ofchangetalk 
-
-
-Softening 	
-  Sustain 	
-  Talk  
-Low  High  
-1  2  3  4  5  
-
-Clinicianconsistently Clinicianusually Cliniciangives Cliniciantypically Clinicianshowsa	
-   
-responds	
-  to	
-  the  chooses	
-  toexplore,  preferencetothe avoidsanemphasis markedand  
-client’slanguageina focuson,	
-  orrespond client’slanguagein onclientlanguage consistenteffortto  
-mannerthat  totheclient’s  favorof	
-  thestatus  favoringthestatus  decreasethedepth, 
-facilitatesthe  languageinfavorof	
-   quo,butmayshow quo.  strength,	
-  or  
-frequencyordepthof	
-   thestatusquo.  someinstances	
-  of  momentum	
-  ofthe  
-argumentsinfavorof shiftingthefocus	
-   clients	
-  languagein 
-thestatusquo.  away	
-  fromsustain  favorof	
-  thestatus  
-talk.  quo.  
-
-Thisscaleisintendedtomeasuretheextentthattheclinicianavoidsafocusonthereasons againstchangingorformaintainingthestatus	
-  quo.	
-  To	
-  achieve	
-  high	
-  scores,clinicians	
-  should	
-  avoidlingering	
-  in	
-  discussions	
-  concerning	
-  the	
-  difficulty	
-  orundesirabilityof	
-  change.	
-  Althoughtherapistswillsometimeschoosetoattendtosustaintalktobuildrapport,ingeneraltheyshould	
-  spend	
-  only	
-  asmuchtimeasneededtobringthediscussionintomorefavorableterritoryforbuildingmotivation.	
-  Highscoresmayalsobeachievedintheabsence	
-  of	
-  sustain	
-  talk	
-  during	
-  a session,ifthe	
-  clinician	
-  doesnotengage	
-  inbehaviors	
-  to	
-  evoke	
-  it.	
-  Lowscores	
-  in	
-  Softening	
-  Sustain	
-  Talkare	
-  appropriate	
-  when	
-  clinicians	
-  focus	
-  considerable	
-  attention	
-  tothe	
-  barriersof	
-  change,even	
-  when	
-  using	
-  MI-..consistenttechniques(e.g.,	
-  askingopenquestions,offersreflections,affirmations and	
-  otherMIAdherenttechniques)to	
-  evoke	
-  and	
-  reflect	
-  sustain	
-  talk	
-  throughout	
-  the	
-  session.	
-  
-1.	
-  Clinician	
-  consistentlyrespondstotheclient’slanguageinamannerthatfacilitatesthefrequencyordepthofargumentsinfavorofthestatusquo. 
-Examples: 
-• 
-Explicitlyasksforargumentsagainst	
-  change,	
-  queries	
-  difficulties 
-
-• 
-Activelyseeks	
-  elaboration	
-  when	
-  sustain	
-  talkis	
-  offeredthrough	
-  questions,	
-  reflections,or affirmations 
-
-• 
-Preferentialattention	
-  andreinforcementof	
-  sustain	
-  talk	
-  when	
-  it	
-  occursalongsidechange	
-  talk 
-
-• 
-Sustainedcuriosity	
-  and	
-  focus	
-  aboutreasons	
-  notchange 
-
-
-2.	
-  Usually	
-  chooses	
-  to	
-  explore,	
-  focus	
-  on,	
-  orrespond	
-  to	
-  client’sreasonstomaintainthestatusquo. 
-Examples: 
-• 
-Often	
-  deepens	
-  discussion	
-  ofbarriersor	
-  difficulties	
-  ofchangewhenclientmentionsthem 
-
-• 
-Asksaboutbarrierstochangeonmorethanoneoccasionduringtheinterview,eveniftheclient	
-  does	
-  not	
-  bring	
-  up 
-
-• 
-Often	
-  reflects	
-  benefits	
-  of	
-  the	
-  statusquo 
-
-
-3.	
-  Cliniciangivespreferencetotheclient’slanguageinfavorofthestatusquo,butmayshowsomeinstancesofshiftingthefocusawayfrom	
-  sustaintalk. 
-Examples: 
-• 
-Somemissedopportunitiestoshiftfocusawayfrom	
-  sustaintalk 
-
-• 
-Attendsto	
-  benefits	
-  of	
-  status	
-  quo	
-  even	
-  when	
-  client	
-  offers	
-  changetalk 
-
-
-4.	
-  Cliniciantypicallyavoidsanemphasisonclientlanguage	
-  favoring	
-  the	
-  status	
-  quo. 
-Examples: 
-• 
-Doesnot	
-  explicitly	
-  ask	
-  for	
-  reasons	
-  not	
-  to	
-  change 
-
-• 
-Minimalattention	
-  to	
-  sustain	
-  talk	
-  when	
-  it	
-  occurs 
-
-• 
-Doesnot	
-  seek	
-  elaboration	
-  of	
-  sustain	
-  talk 
-
-• 
-Lackofcuriosityandfocusonclient’sreasonstomaintainthestatusquo 
-
-• 
-Doesnot	
-  linger	
-  in	
-  discussions	
-  about	
-  barriers	
-  to	
-  change 
-
-
-5.	
-  Clinicianshows	
-  amarked and consistent 	
-  effort	
-  to	
-  decrease	
-  the	
-  depth,	
-  strength,ormomentum	
-  of	
-  the	
-  client’slanguage	
-  infavor	
-  ofthe	
-  status	
-  quo. 
-Examples: 
-• 
-uses	
-  structured	
-  therapeutic	
-  task(s)	
-  to	
-  shift	
-  the	
-  focusof	
-  sustain	
-  talk	
-  toward	
-  the	
-  target	
-  change	
-  goal 
-
-• 
-mayusedouble-..sidedreflections(endingwithareflectionofchangetalk)tomovetheconversationawayfrom	
-  sustaintalk 
-
-
-Partnership  
-Low  High  
-1  2  3  4  5  
-
-Clinicianactively Clinician  Clinician  Clinicianfosters  Clinicianactively 
-assumestheexpert  superficially  incorporates collaborationand  fostersand  
-rolefor	
-  the  responds	
-  to  client’s	
-   powersharingso encourages 
-majorityofthe opportunities	
-  to  contributions	
-  but  that	
-  client’s  powersharingin	
-   
-interactionwith theclient.  collaborate.  doesso	
-  ina lukewarmor	
-   contributions impactthe theinteractionin suchawaythat 
-Collaborationor  erraticfashion.	
-   sessioninways	
-   client’s	
-   
-partnership	
-  is  that	
-  they contributions	
-   
-absent.  otherwisewould	
-   substantially 
-not.  influencethe  
-natureofthe  
-session.  
-
-Thisscaleisintendedtomeasuretheextenttowhichtheclinicianconveysanunderstandingthatexpertiseandwisdom	
-  aboutchangeresidemostlywithintheclient.	
-  Clinicians	
-  high	
-  onthis	
-  scale	
-  behaveas	
-  if	
-  the	
-  interview	
-  is	
-  occurring	
-  between	
-  two	
-  equal	
-  partners,bothofwhom	
-  have knowledgethatmightbeusefulinsolvingthechangeunderconsideration. 	
-  	
-  Clinicians	
-  lowon	
-  the	
-  scaleassumetheexpertroleforamajorityoftheinteractionandhaveahighdegreeofinfluencein	
-  the	
-  nature	
-  of	
-  the	
-  interaction.	
-  
-Verbal Anchors 
-1.	
-  Clinicianactivelyassumestheexpertroleforthemajorityoftheinteractionwiththeclient.	
-  Collaborationor	
-  partnership	
-  is	
-  absent. 
-Examples: 
-• 
-Explicitlytakestheexpertrolebydefiningtheproblem,prescribingthegoals,orlayingout	
-  the	
-  plan	
-  of	
-  action 
-
-• 
-Clinicianactivelyforcesaparticularagendaforthemajorityoftheinteractionwiththeclient 
-
-• 
-Deniesorminimizesclientideas 
-
-• 
-Dominatesconversation 
-
-• 
-Argueswhenclientoffersalternativeapproach 
-
-• 
-Often	
-  exhibits	
-  the	
-  righting	
-  reflex 
-
-
-2.	
-  Cliniciansuperficially	
-  responds	
-  to	
-  opportunitiesto	
-  collaborate. 
-Examples: 
-• 
-Clinicianrarely	
-  surrenders	
-  the	
-  expert	
-  role	
-  
-
-• 
-Minimalorsuperficial	
-  querying	
-  of	
-  client	
-  input 
-
-• 
-Oftensacrificesopportunitiesformutualproblem	
-  solvinginfavorofsupplyingknowledge or	
-  expertise	
-  
-
-• 
-Minimalor	
-  superficialresponsestoclient’spotentialagendaitems,knowledge,idea,and /or	
-  concerns 
-
-• 
-Occasionallymaycorrect	
-  the	
-  client	
-  or	
-  refutes	
-  what	
-  the	
-  client	
-  has	
-  said 
-
-
-3.	
-  Clinicianincorporates	
-  client’scontributionsbutdoessoinalukewarm	
-  orerraticfashion.	
-  
-Examples: 
-• 
-Maytake	
-  advantage	
-  of	
-  opportunitiesto	
-  collaborate,	
-  but	
-  does	
-  not	
-  structure	
-  interaction	
-  to solicitthis 
-
-• 
-Missessomeopportunities	
-  to	
-  collaborate	
-  when	
-  initiated	
-  by	
-  the	
-  client 
-
-• 
-The	
-  righting	
-  reflex	
-  is	
-  largely	
-  absent 
-
-• 
-Sacrificessomeopportunitiesformutualproblem	
-  solvinginfavorofsupplyingknowledge or	
-  advice 
-
-• 
-Seemstobeinastand-..off	
-  with	
-  the	
-  client;	
-  not	
-  wrestling	
-  and	
-  notdancing 
-
-
-4.	
-  Clinicianfosters	
-  collaborationand	
-  power	
-  sharingso	
-  thatclient’scontributionsimpactthe sessioninways	
-  thatthey	
-  otherwise	
-  would	
-  not. 
-Examples: 
-• 
-Somestructuringofsessiontoensureclientinput 
-
-• 
-Searches	
-  foragreementonproblem	
-  definition,	
-  agendasetting,	
-  and	
-  goalsetting 
-
-• 
-Solicits	
-  client	
-  viewsinmorethana	
-  perfunctory	
-  fashion 
-
-• 
-Engagesclientinproblem	
-  solvingorbrainstorming 
-
-• 
-Doesnotattempttoeducateordirectifclient“pushes	
-  back”	
-  with	
-  sustain	
-  talk 
-
-• 
-Doesnotinsistonresolution	
-  unless	
-  client	
-  is	
-  ready 
-
-
-5.	
-  Clinicianactively	
-  fosters	
-  and	
-  encourages	
-  power	
-  sharinginthe	
-  interactioninsuch	
-  away	
-  that client’s	
-  contributions	
-  substantially	
-  influence	
-  the	
-  nature	
-  ofthe	
-  session. 
-Examples: 
-• 
-Genuinely	
-  negotiates	
-  the	
-  agenda	
-  and	
-  goals	
-  forthe	
-  session 
-
-• 
-Indicatescuriosity	
-  about	
-  client	
-  ideas	
-  through	
-  querying	
-  and	
-  listening 
-
-• 
-Facilitates	
-  clientevaluationof	
-  options	
-  and	
-  planning 
-
-• 
-Explicitly	
-  identifiesclientastheexpertanddecisionmaker 
-
-• 
-Tempersadvicegivingandexpertisedependingonclient	
-  input 
-
-• 
-Clinicianfavors	
-  discussionof	
-  client’sstrengths	
-  and	
-  resources	
-  rather	
-  than	
-  probing	
-  for	
-  deficits 
-
-
-Empathy  
-Low  High  
-1  2  3  4  5  
-
-Cliniciangiveslittle  Clinicianmakes  Clinicianisactively Clinicianmakes  Clinicianshows  
-orno	
-  attentionto	
-  theclient’s  sporadic	
-  efforts	
-  to explore	
-  the	
-  client’s  tryingtounderstandthe  activeandrepeatedeffortstounderstand  evidence	
-  ofdeepunderstandingof 
-perspective.	
-   perspective.	
-   client’sperspective, theclient’spoint	
-  of  client’spointofview, 
-Clinician’s  withmodest  view.Showsevidence	
-   notjustforwhathas  
-understandingmay success.  ofaccurate  been	
-  explicitlystated 
-beinaccurateormay understandingofthe butwhattheclient  
-detractfromthe  client’sworldview, meansbuthasnot  
-client’struemeaning.  althoughmostly	
-  limitedtoexplicit  yetsaid.  
-content.  
-
-Thisscalemeasurestheextenttowhichtheclinicianunderstandsormakesanefforttograsptheclient’s	
-  perspective	
-  andexperience(i.e.,howmuchtheclinicianattemptsto“try	
-  on”	
-  what	
-  the client	
-  feels	
-  or	
-  thinks).Empathyshouldnotbeconfusedwithsympathy,warmth,acceptance, genuineness,support,or	
-  client	
-  advocacy;	
-  these	
-  are	
-  independent	
-  of	
-  the	
-  Empathyrating. Reflectivelisteningisanimportantpartofthischaracteristic,	
-  butthis	
-  globalrating	
-  isintended	
-  to	
-  capture	
-  all efforts thattheclinicianmakestounderstandtheclient’sperspectiveandconveythat understanding	
-  to	
-  the	
-  client. 
-ClinicianshighontheEmpathyscaleshowevidenceofunderstandingtheclient’sworldview	
-  in	
-  a	
-  varietyofwaysincludingcomplexreflectionsthatseem	
-  toanticipatewhatclientsmeanbuthave not	
-  said,	
-  insightful	
-  questions	
-  based	
-  on	
-  previous	
-  listening	
-  and	
-  accurate	
-  appreciation	
-  forthe	
-  client’semotional	
-  state.	
-  	
-  Clinicians	
-  lowon	
-  the	
-  Empathy	
-  scale	
-  donotappear	
-  interested	
-  inthe client’s	
-  viewpoint. 
-Verbal Anchors 
-1.	
-  Cliniciangives	
-  little	
-  or	
-  no	
-  attention	
-  to	
-  the	
-  client’s	
-  perspective.	
-  
-Examples: 
-• 
-Askingonlyinformation-..seeking	
-  questions 
-
-• 
-Probingforfactualinformationwithnoattempttounderstand	
-  the	
-  client’s	
-  perspective 
-
-
-2.	
-  Clinicianmakessporadiceffortstoexploretheclient’sperspective.	
-  Clinician’sunderstanding	
-  maybeinaccurateormaydetractfrom	
-  theclient’struemeaning. 
-Examples: 
-• 
-Offers	
-  reflections	
-  butthey	
-  often	
-  misinterpret	
-  what	
-  the	
-  client	
-  had	
-  said 
-
-• 
-Displaysshallowattemptstounderstandtheclient 
-
-
-3.	
-  Clinicianisactivelytryingtounderstandtheclient’sperspective,withmodestsuccess. 
-Examples: 
-• 
-May	
-  offer	
-  a	
-  few	
-  accurate	
-  reflections,	
-  butmaymisstheclient’spoint 
-
-• 
-Makesanattempttograsptheclient’smeaningthroughoutthesession 
-
-
-4.	
-  Clinicianmakesactiveandrepeatedeffortstounderstandtheclient’spointofview.Shows	
-  evidence	
-  of	
-  accurate	
-  understanding	
-  oftheclient’s	
-  worldview,	
-  althoughmostlylimitedto	
-  explicit	
-  content. 
-Examples: 
-• 
-Conveys	
-  interest	
-  in	
-  the	
-  client’s	
-  perspective	
-  or	
-  situation 
-
-• 
-Offers	
-  accurate	
-  reflections	
-  ofwhatthe	
-  client has said already 
-
-• 
-Effectivelycommunicatesunderstanding	
-  ofthe	
-  client’sviewpoint 
-
-• 
-Expresses	
-  that	
-  the	
-  client’s	
-  concernsorexperiencesarenormalorsimilartoothers’ 
-
-
-5.	
-  Clinicianshows	
-  evidence	
-  ofdeepunderstandingof	
-  client’spointof	
-  view,notjustfor	
-  whathas	
-  beenexplicitlystatedbutwhattheclientmeansandhasnotsaid. 
-Examples: 
-• 
-Effectivelycommunicatesanunderstandingoftheclientbeyond what	
-  the	
-  client	
-  says	
-  in	
-  session 
-
-• 
-Showsgreat	
-  interest	
-  in	
-  client’s	
-  perspective	
-  orsituation 
-
-• 
-Attemptsto	
-  “put	
-  self	
-  in	
-  client’s	
-  shoes” 
-
-• 
-Often	
-  encourages	
-  client	
-  to	
-  elaborate,	
-  beyond	
-  what	
-  is	
-  necessarytomerelyfollowthestory 
-
-• 
-Usesmanyaccuratecomplexreflections 
-
-
-
-E.	
-  BEHAVIOR COUNTS 
-Behavior	
-  counts	
-  are	
-  intendedto	
-  capture	
-  specific	
-  behaviors	
-  without	
-  regardto	
-  how	
-  they	
-  fit	
-  into theoverallimpressionoftheclinician’suseofMI.	
-  Unlike	
-  global	
-  ratings,	
-  behavior	
-  counts	
-  will generallybedeterminedasaresultofcategorizationanddecisionrules,ratherthanattemptingtograspanoverallimpression.	
-  Codersshould	
-  avoid	
-  relying	
-  oninferencetodetermineabehavior countwhenever	
-  possible. 
-E.1.	
-  Parsing	
-  Interviewer Speech.The	
-  session	
-  segment	
-  can	
-  be	
-  broken	
-  down	
-  into	
-  volleys,which aredefined	
-  as	
-  uninterruptedsegments	
-  ofclinician	
-  speech.A	
-  volleybeginswhentheclincian begins	
-  speaking	
-  andisterminatedbyclientspeech	
-  (other	
-  than	
-  facilitive	
-  commentssuchas “yeah,	
-  right,	
-  good”).	
-  It	
-  is	
-  the	
-  equivalent	
-  of	
-  turn-..taking	
-  in	
-  a	
-  conversation.	
-  
-E.1.a. Parsing	
-  Rules.Clinicianvolleysarecomprisedofasingleormultipleclinician	
-  utterances.	
-  Anutteranceisdefinedasacompletethoughtorathoughtunit(Gottman,Markman,&	
-  Notarius,	
-  1977;	
-  Weiss,	
-  Hops,	
-  &Patterson,	
-  1973).Behavior	
-  codes	
-  are	
-  assignedtoclinician	
-  utterances,	
-  although	
-  not	
-  allutteranceswill	
-  receive	
-  a	
-  behavior	
-  code	
-  (see	
-  F.StatementsthatAreNotCodedin the	
-  MITI).	
-  
-Each	
-  utterancemayreceiveonlyonebehaviorcode	
-  and	
-  each	
-  volley	
-  earns	
-  each	
-  code	
-  only	
-  once.	
-  Forexample,“You	
-  are	
-  worried	
-  about	
-  your	
-  drinking”	
-  isan	
-  utterance	
-  that	
-  isassignedone	
-  code.	
-  Whereas,	
-  “You	
-  are	
-  worried	
-  about	
-  your	
-  drinking;	
-  hasthisbeenaproblem	
-  before?”isparsedinto	
-  two	
-  utterances,	
-  that	
-  eachreceive	
-  a	
-  separate	
-  code.	
-  Thus,	
-  in	
-  the	
-  course	
-  of	
-  a	
-  relatively	
-  long	
-  reply,	
-  if	
-  a	
-  clinician	
-  reflects,	
-  confronts,	
-  givesinformation,	
-  then	
-  asks	
-  a	
-  question,	
-  these	
-  could	
-  each	
-  qualify	
-  for a	
-  distinct	
-  behavior	
-  code.	
-  Similarly,if	
-  a	
-  clinician	
-  offersEmphasizingAutonomyand	
-  anAffirm	
-  in	
-  thesamevolley,bothcodeswouldbegiven.	
-  (**Note	
-  thatthis	
-  parsing	
-  rule	
-  forMI-..Adherentand MINon-..Adherentutterancesis	
-  different	
-  than	
-  previous	
-  versions	
-  of	
-  the	
-  MITI).	
-  
-Reflections	
-  are	
-  handleddifferently.	
-  There	
-  is	
-  only	
-  one	
-  reflection	
-  code	
-  given	
-  per	
-  volley,	
-  regardless	
-  ofthecombinationofsimpleandcomplexreflectionsinthatvolley.	
-  If	
-  any	
-  of	
-  the	
-  reflections	
-  are	
-  complex,thentheComplexReflection	
-  (CR)	
-  code	
-  is	
-  used.	
-  Otherwise,	
-  the	
-  reflection	
-  code	
-  is	
-  Simple Reflection	
-  (SR).Forinstance,ifaclinicianoffersasimplereflection,asksaclosedquestion,andthenoffersacomplexreflection,thevolleywouldreceivetwocodes:complexreflectionandquestion.	
-  
-Finally,for	
-  questions,	
-  only	
-  oneper	
-  volley	
-  is	
-  coded	
-  with	
-  the	
-  MITI	
-  4.0.	
-  Ifmultiplequestionsareofferedwithinthesamevolley,theclinicianwillonlyreceiveasingleQuestion	
-  behavior	
-  code. 
-Themaximum	
-  possible	
-  numberofcodespervolleyis8.	
-  Only	
-  one	
-  of	
-  each	
-  of	
-  the	
-  following	
-  codes maybeassignedpervolley: 
-GivingInformation(GI)
-Persuade	
-  (Persuadeor	
-  Persuade	
-  with) 
-Question(Q)
-ReflectionSimple(SR)orComplex	
-  (CR) 
-Affirm(AF)
-Seeking	
-  Collaboration	
-  (Seek)
-EmphasizingAutonomy(Emphasize) Confront(Confront) 
-DECISION RULE:If	
-  the	
-  coderisnotsure	
-  whether	
-  to	
-  parse	
-  ornot,	
-  the	
-  defaultshould	
-  be	
-  to	
-  decide	
-  in	
-  favor	
-  offewer parses. 
-
-E.2.	
-  Parsing	
-  Examples: 
+Por último, en el caso de  
+  las preguntas,  
+  solo  
+  una por  
+  turno	
+  se  
+  codifica  
+  con  
+  el  
+  MITI  
+  4.0.  
+  Si se formulan varias preguntas en la misma ronda, el clínico solo recibirá un único código de comportamiento de «Pregunta»  
+  . 
+El número máximo  
+  posible  
+  de códigos por ronda es 8.	
+  Solo  
+  uno  
+  de  
+  cada  
+  uno  
+  de  
+  los  
+  siguientes  
+  códigos puede asignarse por ronda: 
+Proporcionar información (Dar informacion)
+Persuadir  
+  (Persuadir o  
+  Persuadir con permiso) 
+Pregunta (Preguntas)
+Reflexión simple (Reflexion simple) o compleja  
+  (Reflexion compleja) 
+Afirmar (Afirmar)
+Búsqueda de  
+  colaboración  
+  (Buscar colaboracion)
+Énfasis en la autonomía (Enfatizar la autonomia) Confrontar(Confrontar) 
+REGLA DE DECISIÓN: Si  
+  el  
+  codificador no está seguro	
+  si  
+  debe  
+  analizar  
+  o no,  
+  la  
+  opción por defecto debería  
+  ser  
+  decidir  
+  a  
+  favor  
+  de un menor número de análisis. 
+
+E.2.  
+  Ejemplos de  
+  análisis: 
 E.2.a.	
-  Considerthefollowinginterviewerstatement: 
-Well,letmeaskyouthis:sinceyou’vebeenforcedtocomehereandsinceyou’refeeling like	
-  everyone’s	
-  kind	
-  of	
-  pecking	
-  on	
-  you	
-  like	
-  a	
-  crow—there’s	
-  a	
-  bunch	
-  of	
-  crows	
-  flying	
-  around	
-  pecking	
-  on	
-  you	
-  about	
-  this	
-  thing	
-  about	
-  your	
-  drinking—what	
-  would	
-  you	
-  liketo	
-  do withthetimeyouspendhere?	
-  What	
-  wouldbe	
-  helpful	
-  for	
-  you? 
-Thisstatementisparsedinthefollowingway: 
-Utterance	
-  One: Well,letmeaskyouthis:sinceyou’vebeenforcedtocomehereandsince you’re	
-  feeling	
-  like	
-  everyone’s	
-  kind	
-  of	
-  pecking	
-  on	
-  you	
-  like	
-  a	
-  crow—there’sabunch	
-  of crows	
-  flying	
-  around	
-  pecking	
-  on	
-  you	
-  about	
-  this	
-  thing	
-  with	
-  your	
-  drinking—(Complex Reflection) 
-Utterance	
-  Two:Whatwouldyouliketodowiththetimeyouspendhere?	
-  What	
-  wouldbe helpful	
-  for	
-  you?	
-  (Seek) 
-E.2.b.	
-  	
-  What	
-  about	
-  this	
-  interviewerstatement? 
-What	
-  you	
-  say	
-  is	
-  absolutely	
-  true,	
-  that	
-  it	
-  is	
-  up	
-  to	
-  you.	
-  Noonemakesthatchoiceforyou.Evenifyourwifewantedtodecideforyou,oryouremployerwantedtodecideforyou,orI	
-  wanted	
-  to	
-  decide	
-  foryou;	
-  nobody	
-  can.	
-  Itreallyiscompletelyyour	
-  own	
-  choice—howyoulive	
-  your	
-  life,	
-  what	
-  you	
-  do	
-  about	
-  drugs,	
-  where	
-  you’re	
-  headed—so	
-  thatis	
-  yours.	
-  AndwhatI hear	
-  you	
-  struggling	
-  with	
-  is,	
-  “what	
-  do	
-  I	
-  want?	
-  Isittimeformetochangethings?Isthis drug	
-  testawake-..up	
-  call?” 
-We’ve	
-  parsed	
-  it	
-  like	
-  this: 
-Utterance	
-  One:	
-  What	
-  you	
-  say	
-  is	
-  absolutely	
-  true,	
-  that	
-  it	
-  is	
-  up	
-  to	
-  you.	
-  Noonemakesthat choiceforyou.Evenifyourwifewantedtodecideforyou,oryouremployerwantedtodecideforyou,	
-  orIwanted	
-  to	
-  decideforyou;	
-  nobody	
-  can.	
-  Itreallyiscompletely	
-  your	
-  own	
-  choice—how	
-  you	
-  live	
-  your	
-  life,	
-  what	
-  you	
-  do	
-  about	
-  drugs,	
-  where	
-  you’re	
-  headed—so	
-  thatis	
-  yours.	
-  (EmphasizingAutonomy) 
-Utterance	
-  Two:AndwhatIhearyoustrugglingwithis,“whatdoIwant?	
-  Isittimeforme to	
-  change	
-  things?	
-  Is	
-  this	
-  drug	
-  test	
-  a	
-  wake-..up	
-  call?”(ComplexReflection) 
-E.2.c.	
-  Whataboutthisinterviewerstatement? 
-15 To	
-  answer	
-  your	
-  question,itisrecommendedthatpeopleeatatleast5servingsoffruit and	
-  vegetables	
-  each	
-  day.	
-  Ofcourse,youaretheonlyonewhocandeterminewhat	
-  works foryouinthisregard.Howmanymoreadaywouldthatbe?Imean,canyoudoit? We’ve	
-  parsed	
-  it	
-  like	
-  this: 
-UtteranceOne:Toansweryourquestion,itisrecommendedthatpeopleeatatleast5servingsoffruitand	
-  vegetables	
-  each	
-  day.	
-  (Giving	
-  Information) UtteranceTwo:Ofcourse,youaretheonlyonewhocandeterminewhatworksforyouin
-this	
-  regard.	
-  (EmphasizingAutonomy) UtteranceThree: Howmanymoreadaywouldthatbe?Imean,canyoudoit?(Question) 
-E.2.d.	
-  What	
-  about	
-  thisinterviewerstatement? You	
-  sound	
-  exhausted.	
-  I	
-  know	
-  that	
-  I	
-  was	
-  when	
-  I	
-  hadto	
-  deal	
-  with	
-  that	
-  problem.	
-  You	
-  want	
-  to	
-  find	
-  resolution	
-  and	
-  you	
-  areworking	
-  really	
-  hard	
-  forit! 
-We’ve	
-  parsed	
-  it	
-  like	
-  this: Utterance	
-  One:	
-  You	
-  sound	
-  exhausted.	
-  (Reflection,	
-  could	
-  be	
-  simpleorcomplex) Utterance	
-  Two:	
-  I	
-  know	
-  that	
-  I	
-  was	
-  when	
-  I	
-  had	
-  to	
-  deal	
-  with	
-  that	
-  problem.	
-  (Self-..disclosure,	
+  Considere la siguiente afirmación del entrevistador: 
+«Bien, permítame preguntarle lo siguiente: dado que se ha visto obligado a venir aquí y dado que tiene la sensación de que  
+  todo el mundo  
+  le está  
+  pico  
+  pico  
+  como  
+  un  
+  cuervo… hayhay  
+  un  
+  montón  
+  de  
+  cuervos	
+  volando  
+  por  
+  todos lados  
+  picoteándole  
+  sobre  
+  este  
+  asunto  
+  de  
+  su  
+  consumo de alcohol—¿qué  
+  le  
+  gustaría  
+  hacer  
+  con el tiempo que pasa aquí?  
+  ¿Qué  
+  le resultaría  
+  útil  
+  a	
+  usted? 
+Esta afirmación se analiza de la siguiente manera: 
+Enunciado  
+  Uno: Bueno, déjeme preguntarle esto: dado que se ha visto obligado a venir aquí y dado que  
+  siente  
+  que  
+  todo el mundo  
+  le está  
+  como  
+  picoteando  
+  como  
+  si  
+  fuera  
+  un	
+  cuervo — hay un montón  
+  de cuervos  
+  volando  
+  por ahí  
+  picoteándole	
+  sobre  
+  usted  
+  por  
+  este  
+  asunto  
+  de  
+  su  
+  consumo de alcohol—(Reflexión compleja) 
+Enunciado  
+  Dos: ¿Qué le gustaría hacer con el tiempo que pasa aquí?  
+  ¿Qué  
+  le resultaría útil  
+  a  
+  usted?	
+  (Buscar colaboracion) 
+E.2.b. 
+ 
+ ¿Qué  
+  opina  
+  de  
+  esta  
+  afirmación del entrevistador? 
+Lo que  
+  usted  
+  dice  
+  es	
+  absolutamente  
+  cierto,  
+  que  
+  depende  
+  de  
+  usted.  
+  Nadie toma esa decisión por usted. Ni siquiera si su esposa quisiera decidir por usted, o si su empleador quisiera decidir por usted, o si yo  
+  quisiera  
+  decidir	
+  por usted;  
+  nadie  
+  puede hacerlo.  
+  Realmente es una elección totalmente  
+  suya:  
+  cómo vive  
+  su	
+  vida,  
+  qué  
+  hace  
+  usted  
+  con respecto a  
+  las drogas,  
+  hacia dónde  
+  se dirige… así que  
+  eso es  
+  suyo.  
+  Y lo que percibo  
+  es que  
+  usted  
+  está  
+  luchando  
+  con  
+  la pregunta:  
+  «¿Qué  
+  quiero  
+  yo?	
+  ¿Ha llegado el momento de que cambie las cosas? ¿Es esta prueba de drogas  
+  una llamada de atención?» 
+Lo hemos  
+  analizado  
+  así: 
+Afirmación  
+  n.º 1:  
+  Lo  
+  que  
+  usted  
+  dice  
+  es  
+  absolutamente  
+  cierto,  
+  que  
+  depende	
+  depende  
+  de  
+  usted.  
+  Nadie toma esa decisión por usted. Ni siquiera si su esposa quisiera decidir por usted, o si su jefe quisiera decidir por usted,  
+  o si yo quisiera	
+  decidir  
+  por usted;  
+  nadie  
+  puede hacerlo.  
+  Realmente es una  
+  decisión  
+  totalmente  
+  suya: cómo  
+  usted  
+  vive  
+  su  
+  vida,  
+  qué  
+  hace  
+  usted  
+  con respecto a  
+  las drogas,  
+  hacia dónde  
+  se dirige	
+  se dirige—así que  
+  eso es  
+  suyo.  
+  (Énfasis en la autonomía) 
+Declaración  
+  dos: «Y lo que percibo que le está costando es: “¿Qué es lo que quiero?  
+  ¿Es hora de que yo  
+  cambie  
+  las cosas?  
+  ¿Es  
+  esta  
+  prueba de drogas	
+  una  
+  llamada de  
+  atención?» (Reflexión compleja) 
+E.2.c.  
+  ¿Qué opina de esta afirmación del entrevistador? 
+15 Para  
+  responder  
+  a su  
+  pregunta, se recomienda que las personas consuman al menos cinco raciones de fruta y  
+  verduras  
+  cada  
+  día.	
+  Por supuesto, usted es el único que puede determinar qué  
+  le conviene en este sentido. ¿Cuántas más al día supondría eso? Quiero decir, ¿es capaz de hacerlo? Lo hemos	
+  analizado  
+  esto  
+  de la  
+  siguiente manera: 
+Enunciado uno: Para responder a su pregunta, se recomienda que las personas consuman al menos cinco raciones de fruta y  
+  verduras  
+  cada  
+  día.  
+  (Proporcionar	
+  información) Enunciado uno: Por supuesto, usted es el único que puede determinar qué le conviene en
+este  
+  aspecto.  
+  (Haciendo hincapié en la autonomía) Enunciado dos: ¿Cuántas más al día supondría eso? Es decir, ¿puede hacerlo? (Pregunta) 
+E.2.d.  
+  ¿Qué  
+  opina  
+  de  
+  esta afirmación del entrevistador? Usted	
+  parece  
+  agotado.  
+  Yo  
+  sé  
+  que  
+  yo  
+  lo estaba  
+  cuando  
+  tuve  
+  que  
+  enfrentarme  
+  a  
+  ese  
+  problema.  
+  Usted  
+  quiere  
+  encontrar  
+  una	
+  solución  
+  y  
+  está  
+  trabajando  
+  muy  
+  duro  
+  para conseguirla! 
+Lo hemos  
+  analizado  
+  así:  
+  Enunciado  
+  uno:  
+  Parece  
+  que  
+  está agotado.  
+  (Reflexión,	
+  podría  
+  ser  
+  simple o compleja) Enunciado  
+  dos:  
+  Sé  
+  que  
+  yo  
+  estaba  
+  así  
+  cuando  
+  tuve  
+  que  
+  enfrentarme  
+  a  
+  ese  
+  problema.  
+  (Revelación personal,	
   
-not	
-  coded) UtteranceThree:	
-  Youwantto	
-  findresolution	
-  and	
-  youare	
-  workingreally	
-  hard	
-  forit!	
-  (Affirm) 
-E.3. When to Parse.	
-  Clientstatementssuch	
-  as	
-  “yeah”or	
-  “right”thatdo	
-  notinterruptthe	
-  interviewersequenceareconsideredfacilitativestatements,and	
-  shouldnot	
-  interruptthe	
-  interviewer	
-  volley	
-  when	
-  coding.	
-  However,thevolleymightbeparsedif	
-  the	
-  client’sfacilitative	
-  statement	
-  servesas	
-  an	
-  answertothe	
-  clinician’sdirectquestionor	
-  reflection.Remember,the defaultis	
-  to	
-  choosefewer	
-  parses. 
-Forexample,iftheclinician	
-  says: 
-LetmeseeifI’vegotthisstraight.	
-  You’re	
-  not	
-  happy	
-  about	
-  being	
-  here	
-  today	
-  but	
-  you	
-  are willing	
-  toconsidermakingafewchanges.	
-  You	
-  realize	
-  your	
-  drinking	
-  has	
-  been	
-  causing	
-  you	
-  someproblemsandyouthinkitmightbetimetomakeachange. 
-If	
-  the	
-  client	
-  responds	
-  “yeah”	
-  throughout	
-  the	
-  previous	
-  utterance	
-  as	
-  a	
-  way	
-  ofconveyingacknowledgmentof	
-  the	
-  therapist,	
-  the	
-  utterance	
-  should	
-  not	
-  be	
-  parsed	
-  by	
-  the	
-  client’s	
-  interruption.	
-  Comparethattothisclinicianexample: 
-Youarereallyworriedaboutyourdrinkingandreadytomakesomechanges.	
-  Doyouthinkit’stimetotalkabouttreatment? 
-Here,	
-  if	
-  the	
-  client	
-  responds	
-  with	
-  “Yeah”inagreementthatitistimefortreatment,theclient statementwouldinterrupttheutteranceandanewvolleywouldbeginwiththeclinician’snext utterance.	
-  
-Whenattemptingto“keepup”withfastmovingclinician/clientinteractions	
-  that	
-  contain	
-  multipleinstancesoffacilitativespeech,thecodersisadvisedtorememberthedecisionruletoparsefewer,ratherthanmore,utterances. 
-E.4.Behavior	
-  Codes 
+sin  
+  codificar) Enunciado tres:  
+  ¡Usted quiere  
+  encontrar una solución  
+  y  
+  está  
+  esforzándose mucho  
+  por ello!  
+  (Afirmación) 
+E.3. Cuándo analizar.  
+  Las afirmaciones del cliente tales  
+  como  
+  «sí» o  
+  «exacto» que	
+  no interrumpen la  
+  secuencia del entrevistador se consideran afirmaciones facilitadoras, y  
+  no deben  
+  interrumpir el  
+  turno de palabra  
+  del entrevistador  
+  a la hora  
+  de codificar.  
+  Sin embargo, el turno de palabra podría analizarse si  
+  la  
+  afirmación facilitadora del cliente	
+  sirva como  
+  una  
+  respuesta a la  
+  pregunta directa o a la  
+  reflexión del terapeuta. Recuerde que la norma por defecto es  
+  optar por  
+  un menor número de  
+  divisiones. 
+Por ejemplo, si el terapeuta  
+  dice: 
+A ver si lo he entendido bien.  
+  Usted  
+  no está	
+  contento  
+  con  
+  estar  
+  aquí  
+  hoy,  
+  pero  
+  está  
+  dispuesto  
+  a plantearse realizar algunos cambios.  
+  Se  
+  da cuenta  
+  de que  
+  su  
+  consumo de alcohol  
+  le ha  
+  estado  
+  causando  
+  algunos	
+  algunos problemas y cree que quizá sea el momento de cambiar. 
+Si  
+  el  
+  cliente  
+  responde  
+  «sí»  
+  a lo largo de  
+  la  
+  frase  
+  anterior  
+  como  
+  una  
+  forma  
+  de expresar su reconocimiento de	
+  al  
+  terapeuta,  
+  la  
+  frase  
+  no  
+  debe  
+  ser  
+  interpretada  
+  por  
+  la  
+  interrupción  
+  del  
+  cliente.	
+  Compárese esto con el siguiente ejemplo clínico: 
+Está realmente preocupado por su consumo de alcohol y dispuesto a introducir algunos cambios.  
+  ¿Cree que es el momento de hablar sobre el tratamiento? 
+En este caso,  
+  si  
+  el  
+  cliente  
+  responde  
+  con  
+  «Sí» en señal de acuerdo con que es hora de recibir tratamiento, la afirmación del cliente interrumpiría el enunciado y comenzaría una nueva ronda con el siguiente enunciado del profesional clínico. 
+ 
+Al intentar «seguir el ritmo» de interacciones rápidas entre el profesional clínico y el cliente  
+  que  
+  contengan  
+  múltiples instancias de discurso facilitador, se recomienda a los codificadores que recuerden la regla de decisión de analizar menos,que más. 
+E.4. Códigos de comportamiento  
+  
 
 E.4.a.	
-  Giving	
-  Information 
-Thiscategoryisusedwhentheinterviewergivesinformation,educates,providesfeedback,or expresses	
-  a	
-  professional	
-  opinion	
-  withoutpersuading,	
-  advising,	
-  or	
-  warning.	
-  Typically,	
-  the	
-  tone	
-  of	
-  theinformationisneutral,	
-  and	
-  the	
-  language	
-  used	
-  to	
-  convey	
-  generalinformationdoesnotimply that	
-  itisspecificallyrelevanttotheclientorthattheclientmustactonit.	
-  Nosubcodes	
-  are	
-  assigned	
-  forGivingInformation.	
-  
-Forexample: 
-From	
-  myprofessionalexperience,Ithinkthatgoingtocardiacrehabisthebestchoice	
-  for	
-  mostpeopleinyoursituation. 
-Theguidelinesstatethatwomenshouldnotdrinkmorethansevendrinksperweek. 
-E.4.a.1.	
-  Structuring statements are	
-  not coded as Giving Information.Theseincludestatementsthat indicate	
-  what	
-  is	
-  going	
-  to	
-  happen	
-  during	
-  the	
-  session,	
-  instructions	
-  for	
-  an	
-  exercise	
-  during	
-  the	
-  session,set-..upofanotherappointment,	
-  or	
-  discussion	
-  about	
-  thenumberandtimingofsessions foraresearch	
-  protocol. 
-Examplesofstructuringstatements: 
-I	
-  would	
-  like	
-  for	
-  you	
-  to	
-  take	
-  a	
-  look	
-  at	
-  this	
-  list	
-  of	
-  strengths	
-  and	
-  picktwoor	
-  three	
-  that	
-  apply
-to	
-  you. 
-Nowperhapswe’lltakealookatyourtreatmentplanandseewhatneedschanging. 
-Weonlyhavetwomoresessionsafterthisonesoweshouldplanforthat. 
-E.4.a.2.	
-  Differentiating Giving Information from other Behavior counts. 
-Givinginformationshouldnotbeconfusedwithpersuading,	
-  confronting,	
-  or	
-  persuading	
-  with	
-  permission. 
-From	
-  myprofessionalexperience,Ithinkthatgoingtocardiacrehabisthebestchoicefor	
-  you.	
-  (Persuade) From	
-  myprofessionalexperience,Ithinkthatgoingtocardiacrehabwouldbethebest thing	
-  for	
-  you.	
-  What	
-  do	
-  you	
-  think	
-  about	
-  this	
-  as	
-  an	
-  option?	
-  (Persuadewithpermission;	
-  Seek) 
-Youindicatedduringtheassessmentthatyoutypicallydrinkabout18	
-  standard	
-  drinks	
-  per	
-  week.	
-  This	
-  far	
-  exceeds	
-  social	
-  drinking.	
-  (Confront) 
-Well,	
-  you	
-  are	
-  only	
-  eating	
-  two	
-  fruits	
-  per	
-  day	
-  according	
-  to	
-  this	
-  chart,	
-  even	
-  though	
-  you	
-  said you	
-  are	
-  eating	
-  five.	
-  It	
-  can	
-  be	
-  easy	
-  to	
-  deceive	
-  yourself.	
-  (Confront) 
-It	
-  workedforme,anditwillworkforyouifyougiveitatry.	
-  WeneedtofindtherightAA	
-  meetingforyou.	
-  You	
-  just	
-  didn’t	
-  find	
-  a	
-  good	
-  one.	
-  (Persuade) 
-Iwouldrecommendthatyoualwayswearabikehelmet.	
-  It	
-  will	
-  really	
-  protect	
-  you	
-  inthe event	
-  of	
-  a	
-  crash.	
-  (Persuade) 
-Todaywe’regoingtotalkaboutsomethingsthathaveworkedforothers.	
-  (Not	
-  coded– structuringstatement) 
-Thechoiceisyours,butinmyopinion,stayingintreatmentwouldbeagood	
-  thing	
-  for	
-  you.(EmphasizeAutonomy;PersuadewithPermission) 
-Continuingtodrinkattheselevelscanreallyharm	
-  yourliver.(Persuade) 
+  Proporcionar  
+  información 
+Esta categoría se utiliza cuando el entrevistador proporciona información, educa, ofrece comentarios o expresa  
+  una  
+  opinión  
+  profesional  
+  sin persuadir,  
+  aconsejar  
+  ni  
+  advertir.  
+  Por lo general,  
+  el  
+  tono  
+  de  
+  la información es neutro,  
+  y	
+  el  
+  lenguaje  
+  utilizado  
+  para  
+  transmitir  
+  información general no implica que  
+  sea específicamente relevante para el cliente ni que este deba actuar en consecuencia.  
+  No se asignan  
+  subcódigos  
+  al	
+  para la «Provisión de información». 
+ 
+Por ejemplo: 
+Según  
+  mi experiencia profesional, considero que acudir a rehabilitación cardíaca es la mejor opción  
+  para  
+  la mayoría de las personas en su situación. 
+Las directrices establecen que las mujeres no deben consumir más de siete bebidas alcohólicas a la semana. 
+E.4.a.1.  
+  Las afirmaciones estructurantes  
+  no se codifican como «Proporcionar información». Entre ellas se incluyen las afirmaciones que indican  
+  lo que  
+  va  
+  a  
+  ocurrir  
+  durante  
+  la  
+  sesión,  
+  las instrucciones  
+  para	
+  un  
+  ejercicio  
+  durante  
+  la  
+  sesión, la hora de inicio de otra cita,  
+  o  
+  el debate  
+  sobre  
+  el número y el horario de las sesiones para un protocolo de investigación.  
+Ejemplos de enunciados estructurantes:de otra cita,  
+  o  
+  una  
+  conversación  
+  sobre  
+  el número y la periodicidad de las sesiones para un protocolo de investigación  
+  . 
+Ejemplos de enunciados estructurantes: 
+Me  
+  gustaría  
+  que  
+  usted  
+  echara  
+  un  
+  vistazo  
+  a  
+  esta  
+  lista	
+  de  
+  puntos fuertes  
+  y  
+  seleccione dos o  
+  tres  
+  que  
+  se apliquen
+a  
+  usted. 
+Ahora, tal vez echemos un vistazo a su plan de tratamiento y veamos qué hay que cambiar. 
+Solo nos quedan dos sesiones más después de esta, así que deberíamos planificarlo. 
+E.4.a.2.  
+  Diferenciar entre «proporcionar información» y otros comportamientos es importante. 
+Proporcionar información no debe confundirse con persuadir,  
+  confrontar,  
+  o  
+  persuadir  
+  con  
+  permiso. 
+Según  
+  mi experiencia profesional, considero que acudir a rehabilitación cardíaca es la mejor opción para  
+  usted.	
+  (Persuadir) Según  
+  mi experiencia profesional, creo que acudir a rehabilitación cardíaca sería lo mejor  
+  para  
+  usted.  
+  ¿Qué  
+  opina	
+  le  
+  parece  
+  esta  
+  opción  
+  como  
+  una  
+  posibilidad?  
+  (Persuadir con permiso;  
+  Buscar colaboracion) 
+Usted indicó durante la evaluación que suele tomar unas 18  
+  unidades  
+  estándar	
+  a la  
+  semana.  
+  Esto  
+  supera con creces  
+  el  
+  consumo social  
+  de alcohol.  
+  (Confrontar) 
+Bueno,  
+  usted  
+  solo	
+  consume  
+  dos  
+  frutas  
+  al  
+  día  
+  según  
+  esta  
+  tabla,  
+  aunque  
+  usted  
+  dijera que  
+  está  
+  consumiendo  
+  cinco.  
+  Es  
+  fácil  
+  engañarse  
+  a  
+  uno  
+  mismo.  
+  (Confrontar) 
+A mí  
+  me  
+  funcionó,  
+  y  
+  le  
+  funcionará  
+  a  
+  usted  
+  si  
+  lo  
+  prueba.  
+  (Confrontar)	
+  engañarse  
+  a uno mismo.  
+  (Confrontar) 
+A  
+  mí me funcionó, y a usted también le funcionará si lo prueba.  
+  Tenemos que encontrar la reunión de AA  
+  adecuada para usted.  
+  Usted	
+  simplemente  
+  no  
+  ha  
+  encontrado  
+  una  
+  adecuada.  
+  (Persuadir) 
+Le recomendaría que llevara siempre casco de bicicleta.  
+  Le  
+  protegerá  
+  de verdad  
+  en  
+  caso	
+  en caso  
+  de  
+  un  
+  accidente.  
+  (Persuadir) 
+Hoy vamos a hablar de cosas que han funcionado para otras personas.  
+  (Sin  
+  codificar: frase de estructuración) 
+La decisión es suya, pero, en mi opinión, continuar con el tratamiento sería algo  
+  bueno  
+  para	
+  usted. (Enfatizar la autonomia; Persuadir con permiso)
+Seguir bebiendo a este nivel puede perjudicar gravemente  
+  su hígado. (Persuadir) 
 
-E.4.b.	
-  Persuade 
-Theclinicianmakesovertattemptstochangetheclient’sopinions,attitudes,orbehaviorusingtoolssuchaslogic,compellingarguments,self-..disclosure,	
-  orfacts	
-  (and	
-  the	
-  explicitlinking	
-  of	
-  thesetoolswithanovertmessagetochange). Persuasionisalso	
-  coded	
-  if	
-  the	
-  clinician	
-  gives biasedinformation,advice,suggestions,tips,opinions,orsolutionstoproblemswithout an	
-  explicitstatementorstrongcontextualcueemphasizingtheclient’sautonomyinreceivingthe recommendation. 
-Notethatifthetherapistisgivinginformationinaneutralmanner,withoutanexplicitfocusoninfluencingorconvincingtheclient,theGivingInformationcodeshouldbeused. 
-DecisionRule:	
-  If	
-  the	
-  codercannotdecide	
-  betweenthe	
-  Persuasionand	
-  theGivingInformation code,theGivingInformationcodeshouldbeused. Thisdecisionruleisintendedtoseta relatively	
-  high	
-  bar	
-  forthe	
-  Persuasioncode. 
-Youcan’tgetfivefruitsandvegetablesinyourdieteverydayunlessyouputsomefruitin your	
-  breakfast.(Persuade) 
-IusedtobeoverweightbutIdecidedtotakemylifeintomyownhands.Youwouldbebetteroffifyoudidthesamething.(Persuade) 
-You	
-  just	
-  don’t	
-  know	
-  how	
-  good	
-  your	
-  life	
-  can	
-  be	
-  if	
-  you	
-  quit	
-  drinking	
-  altogether.	
-  (Persuade) Well,	
-  your	
-  own	
-  father	
-  was	
-  a	
-  heavy	
-  drinker	
-  so	
-  it’s	
-  very	
-  likely	
-  you	
-  are	
-  too.	
-  (Persuade)	
-  
-Well,weknowthatsonsofalcoholicscarryanincreasedriskofproblem	
-  drinking.(GivingInformation) 
-Ihavesomeinformationaboutyourriskofproblem	
-  drinkingandIwonder	
-  if	
-  I	
-  can	
-  share	
-  it with	
-  you.(Seek) 
-Allofthesethingsaddedtogethertellmethatyouwillhavealotoftroublemanagingyourbloodsugarlevelswithoutsomemedicationtohelp.Iwouldn’ttellyouthisunlessIreally thought	
-  it	
-  was	
-  the	
-  best	
-  thing	
-  for	
-  you.	
-  My	
-  job	
-  is	
-  to	
-  help	
-  you	
-  feel	
-  better,	
-  and	
-  I	
-  take	
-  thatveryseriously.	
-  (Persuade) 
-Ifyouuseacondom	
-  everytimeyouhavesex,thenyouneverhavetoworryaboutwhetheryoumighthavecontractedasexuallytransmittedinfection.Wouldn’tthatbe great?	
-  (Persuade) 
-Weusedtothinkthathavingkidsindaycarewasnotgoodforthem,butnowtheevidenceindicatesthatitactuallyhelpsthem	
-  havebettersocialskillsthankidswhoneverattend. (GivingInformation) 
-With	
-  everything	
-  going	
-  on	
-  in	
-  your	
-  life	
-  right	
-  now,	
-  how	
-  could	
-  it	
-  hurt	
-  to	
-  have	
-  your	
-  kidsin	
-  daycare	
-  acouple	
-  ofdays	
-  aweek?(Persuade) 
+E.4.b.  
+  Persuadir 
+El profesional sanitario realiza intentos evidentes por cambiar las opiniones, actitudes o el comportamiento del cliente utilizando herramientascomo la lógica, los argumentos convincentes, la revelación de información personal,  
+  o los hechos  
+  (y  
+  la  
+  vinculación explícita  
+  de  
+  estas herramientas con un mensaje evidente de cambio). La persuasión también  
+  se codifica  
+  si  
+  el  
+  profesional clínico  
+  proporciona información sesgada, consejos,sugerencias, consejos, opiniones o soluciones a problemas sin una  
+  declaración explícita o una señal contextual clara que haga hincapié en la autonomía del cliente a la hora de recibir la recomendación. 
+Téngase en cuenta que, si el terapeuta proporciona información de manera neutral, sin un enfoque explícito en influir o convencer al cliente, debe utilizarse el código «Proporcionar información». 
+Regla de decisión:	
+  Si  
+  el  
+  codificador no puede decidir	
+  entre el  
+  código «Persuasión» y  
+  el código «Proporcionar información», deberá utilizarse el código «Proporcionar información». Esta regla de decisión tiene por objeto establecer un  
+  umbral relativamente  
+  alto  
+  para el  
+  código «Persuasión». 
+No puede incluir cinco piezas de fruta y verdura en su dieta cada día a menos que incorpore algo de fruta en su  
+  desayuno.(Persuadir) 
+Solía tener sobrepeso, pero decidí tomar las riendas de mi vida. Le iría mejor si hiciera lo mismo. (Persuadir) 
+Usted  
+  simplemente  
+  no  
+  sabe  
+  lo  
+  buena	
+  puede  
+  ser  
+  su  
+  vida  
+  si  
+  deja  
+  de  
+  beber  
+  por  
+  completo.  
+  (Persuadir) Bueno,  
+  su  
+  propio  
+  padre  
+  era  
+  un  
+  gran  
+  bebedor	
+  , así que  
+  es  
+  muy  
+  probable  
+  que  
+  usted  
+  también  
+  lo sea.  
+  (Persuadir) 
+ 
+Bueno, sabemos que los hijos de alcohólicos corren un mayor riesgo de sufrir  
+  problemas con la bebida. (Proporcionar información) 
+Tengo cierta información sobre su riesgo de  
+  consumo problemático de alcohol y me pregunto  
+  si  
+  puedo  
+  compartirla  
+  con  
+  usted. (Buscar colaboracion) 
+Todas estas cosas, sumadas, me indican que tendrá muchas dificultades para controlar sus niveles de azúcar en sangre sin la ayuda de algún medicamento. No ledecirle esto a menos que realmente pensara  
+  que  
+  era  
+  lo  
+  mejor  
+  para  
+  usted.  
+  Mi  
+  trabajo  
+  consiste  
+  en  
+  ayudarle  
+  a  
+  sentirse  
+  mejor,  
+  y  
+  me  
+  tomo  
+  eso muy en serio.	
+  (Persuadir) 
+Si utiliza un preservativo  
+  cada vez que mantenga relaciones sexuales, nunca tendrá que preocuparse por si pudiera haber contraído una infección de transmisión sexual. ¿No sería estupendo?	
+  (Persuadir) 
+Antes se pensaba que llevar a los niños a la guardería no era bueno para ellos, pero ahora las pruebas indican que, de hecho, les ayuda a  
+  desarrollar mejores habilidades sociales que los niños que nunca acuden a ella. (Proporcionar información) 
+Con  
+  todo lo  
+  que está  
+  sucediendo  
+  en  
+  su	
+  vida  
+  en este  
+  momento,  
+  ¿cómo  
+  podría  
+  perjudicarle  
+  que  
+  sus  
+  hijos  
+  asistan  
+  a la guardería  
+  un par  
+  de días  
+  a la semana? (Persuadir) 
 
-E.4.c.	
-  Persuade	
-  with Permission 
-PersuadewithPermissionisassignedwhentheinterviewerincludesanemphasisoncollaborationorautonomysupportwhilepersuading. Theconditionofpermissionmaybe present	
-  when	
-  
+E.4.c.  
+  Persuadir con permiso 
+La categoría «Persuadir con permiso» se asigna cuando el entrevistador hace hincapié en la colaboración o en el apoyo a la autonomía al tiempo que persuade. La condición de permiso puede estar presente  
+  cuando 
+ 
 1. 
-The	
-  client	
-  asks	
-  directly	
-  for	
-  the	
-  clinician’s	
-  opinion	
-  on	
-  what	
-  to	
-  do	
-  or	
-  how	
-  to	
-  proceed.
+El  
+  cliente  
+  pide  
+  directamente  
+  la  
+  opinión  
+  del  
+  profesional  
+  sobre  
+  qué  
+  hacer  
+  o  
+  cómo  
+  proceder	
+  proceder.
 
 2. 
-Theclinicianaskstheclientdirectlyforpermissiontoprovideadvice,makesuggestions,giveopinion,offerfeedback,expressconcerns,makingrecommendations,ordiscussaparticulartopic.
+El profesional pide directamente al cliente permiso para ofrecerle asesoramiento, hacer sugerencias, dar su opinión, ofrecer comentarios, expresar inquietudes, formular recomendaciones o debatir un tema concreto.
 
 3. 
-Theclinicianusesautonomysupportivelanguage	
-  to	
-  preface	
-  or	
-  qualify	
-  the	
-  advice	
-  such	
-  thattheclientmaychosetodiscount,ignore,orpersonallyevaluatethatadvice. 
+El profesional utiliza un lenguaje que fomenta la autonomía  
+  para  
+  introducir  
+  o  
+  matizar	
+  el  
+  consejo  
+  de tal  
+  manera que el cliente pueda optar por restarle importancia, ignorarlo o evaluarlo personalmente. 
 
 
-Thecliniciancouldseekageneralsenseofpermission(Howaboutwestarttodaytalkingaboutyourprobationrequirements?)orpermissionspecifictoatopic,condition,oractionitem	
-  (Ifitis alrightwithyou,I’llsharesomestrategiesthathavebeenusedbyotherstokeeptheirblood sugar	
-  incheck.).	
-  
-Permissionmaybeobtainedbefore,duringorafterpersuasionisused,butmust	
-  occur	
-  close	
-  to	
-  persuasionintime.IfPersuadewithPermissionisaccompaniedbyanexplicitSeekingCollaborationorEmphasizingAutonomy,boththePersuadewithPermissionandtheSeekingCollaborationor/EmphasizingAutonomycodeshouldbeassigned. 
-Ifaclinicianhasaskedformoregeneralpermission,itdoesnotneedtoberepeatedforeverystatementorsuggestion. Thereisa“conditionofpermission”thatmaylastforseveralminutes. 
-Iftheclinicianchangesthetopic,becomesmoredirective,	
-  starts	
-  adding	
-  significant	
-  content	
-  (becomestheexpert),orstartsprescribingaplanwithoutagainaskingpermission,itispossiblethat	
-  the	
-  clinician	
-  would	
-  then	
-  receive	
-  a	
-  Persuade	
-  code.	
+El profesional sanitario podría solicitar un permiso de carácter general («¿Qué le parece si hoy empezamos hablando de los requisitos de su libertad condicional?») o un permiso específico sobre un tema, una afección o una medida concreta  
+  («Si le parece bien, le daréalgunas estrategias que han utilizado otras personas para mantener bajo control su nivel de azúcar en sangre  
+  ). 
+ 
+El permiso puede obtenerse antes, durante o después de que se utilice la persuasión, pero debe  
+  tener lugar  
+  cerca  
+  en el tiempo  
+  de la persuasión.Si «Persuadir con permiso» va acompañado de una «Búsqueda de colaboración» o un «Énfasis en la autonomía» explícitos, deben asignarse tanto el código de «Persuadir con permiso» como el de «Búsqueda de colaboración» o «Énfasis en la autonomía». 
+Si un profesional sanitario ha solicitado un permiso más general, no es necesario repetirlo para cada afirmación o sugerencia. Existe una «condición de permiso» que puede prolongarse durante varios minutos. 
+Si el profesional sanitario cambia de tema, se vuelve más directivo,  
+  empieza a  
+  añadir  
+  contenido  
+  significativo	
+  (se erige en experto) o empieza a prescribir un plan sin volver a solicitar permiso, es posible que  
+  el  
+  profesional sanitario  
+  reciba  
+  entonces  
+  un  
+  código  
+  Persuadir.  	
   	
   	
   
-Notethatiftheinterviewerisprovidinginformationoradviceinaneutralmanner,theGivingInformationcodeshouldbeusedinstead. Ifthe	
-  coderis	
-  uncertain,	
-  the	
-  GI	
-  code	
-  should	
-  be	
-  preferred. 
-Well,yourfatherwasaproblem	
-  drinkersoyoudefinitelyhaveanincreasedrisk accordingtothenumbers. Buteveryone	
-  isunique. Whatare	
-  your	
-  ownthoughts	
-  about that? (PersuadewithPermission;Seek) 
-Forsomeofmyclients,daycarecanturnouttobeareallifesaverespeciallywhenlifegetsasdemandingasyoursisrightnow. ButIknowyou’vementionedyourconcerns	
-  about that,somaybeitisnotforyounomatterwhat. (PersuadewithPermission;Seek) 
-Ihavesomeideasaboutgettingyourkidstohelpmore. Igotmyownchildtocleanhis room	
-  byusingastarchart. Hegotastarforeverydayhecleanedhisroom	
-  andafterhe earnedsevenstars,hegottochoosethemovieforSaturdaynight. (Persuade) 
-Moving to Insulin 
-YourA1Clevelhasbeenover12thelast3timeswe’vecheckedit. Ingeneral,thisputs 
-peopleatriskforcomplications(GivingInformation) 
-LookingatyourA1Clevel,itisapparentthatyou’vebeenhavingsometroublecontrolling your	
-  blood	
-  sugar	
-  levels,	
-  despite	
-  your	
-  best	
-  efforts.	
+Tenga en cuenta que, si el entrevistador proporciona información o asesoramiento de manera neutral, se debe utilizar en su lugar el código «Proporcionar información». Si el  
+  codificador tiene  
+  dudas,  
+  se  
+  debe  
+  dar  
+  preferencia  
+  al  
+  código  
+  Dar informacion	
+  debería  
+  ser  
+  el  
+  preferido. 
+Bueno, su padre era un  
+  bebedor problemático, por lo que, según las cifras, usted tiene sin duda un riesgo elevado. Pero cada persona  
+  es única. ¿Qué  
+  opina  
+  usted  
+  al respecto? (Persuadir con permiso; Buscar colaboracion) 
+Para algunos de mis, la guardería puede resultar un auténtico salvavidas, sobre todo cuando la vida se vuelve tan exigente como la suya en este momento. Pero sé que ha mencionado sus preocupaciones	
+  al respecto, así que quizá no sea lo adecuado para usted en ningún caso. (Persuadir con permiso;Buscar colaboracion) 
+Tengo algunas ideas para que sus hijos le echen más una mano. Conseguí que mi propio hijo limpiara su habitación  
+  utilizando una tabla de estrellas. Obtenía una estrella por cada día que limpiaba su habitación  
+  y, tras ganar siete estrellas, pudo elegiruna película para el sábado por la noche. (Persuadir) 
+Pasarse a la insulina 
+Su nivel de A1C ha superado el 12 las últimas tres veces que lo hemos comprobado. En general, esto pone 
+a las personas en riesgo de sufrir complicaciones (Proporcionar información) 
+Al analizar su nivel de A1C, resulta evidente que ha tenido algunas dificultades para controlar sus  
+  niveles de  
+  glucosa  
+  en sangre,  
+  a pesar de  
+  sus  
+  mejores  
+  esfuerzos. 
+ 
+ Mi  
+  mejor  
+  consejo  
+  en	
+  este  
+  momento  
+  es  
+  que  
+  usted  
+  cambie  
+  a la insulina inyectable y deje de tomar la medicación oral.  
+  Pero no sé si  
+  eso es  
+  algo que esté dispuesto a considerar. Me gustaría conocer su opinión. (Persuadir con permiso; Buscar colaboracion) 
+Médico: He revisado los resultados de sus análisis y me pregunto si podría compartir algunas ideas
+sobre cómo podría mejorar su  
+  control  
+  de  
+  sus  
+  niveles  
+  de  
+  glucemia.  
+  (Buscar colaboracion) 
+Paciente: Por supuesto,tengo curiosidad por saber qué opina. 
+Profesional sanitario: Al observar su nivel de A1C, resulta evidente que ha tenido algunas dificultades para controlar  
+  sus  
+  niveles de  
+  glucosa  
+  en sangre,  
+  a pesar de  
+  sus  
+  mejores  
+  esfuerzos. 
+ 
+ Mi  
+  mejor  
+  consejo  
+  en	
+  este  
+  momento es que cambie a la insulina inyectable y deje la medicación oral. Pero no sé si es algo que esté dispuesto a considerar. Me gustaría conocer su opinión. (Persuadir con permiso;Buscar colaboracion) 
+Autorrevelación sobre la crianza de los hijos 
+Profesional sanitario: Bueno, tengo una historia sobre mi propio hijo que podría encajar aquí. Meme pregunto si le interesaría conocer mis experiencias. (Buscar colaboracion) 
+Cliente: Cualquier cosa que pueda ayudar. 
+Médico: Conseguí que mi hijo limpiara su habitación  
+  utilizando una tabla de estrellas. 
+ 
+ Él	
+  recibía una  
+  estrella  
+  por  
+  cada día que limpiaba su habitación  
+  y, tras conseguir siete estrellas, podía elegir la película del sábado por la noche. (Persuadir con permiso) 
+Dejar de fumar 
+Profesional sanitario: Me pregunto si le parecería bien que le proporcionara  
+  alguna información  
+  sobre  
+  formas de 
+dejar de fumar. (Buscar colaboracion) 
+Cliente: Sí. 
+Profesional sanitario: He tenido buenos resultados con clientes que han utilizado el chicle de nicotina. (Persuadir con permiso) 
+E.4.c.1 Regla de decisión  
+  para Persuadir  
+  y Persuadir con permiso 
+Regla de decisión: Cuando tanto «Persuadir» como «Persuadir con permiso» aparezcan en la misma expresión, el codificador deberá asignar únicamente el código de «Persuadir con permiso». Esto puede dar lugar a que algunas afirmaciones de persuasión queden sin codificar en los diálogos.	
   	
-  My	
-  best	
-  advice	
-  at	
-  this	
-  point	
-  is	
-  for	
-  you	
-  is	
-  toswitchtoinjectableinsulinandgiveuptheoralmedication.	
-  ButIdon’tknowif	
-  thatis	
-  somethingyouarewillingtoconsider. I’dwelcomeyourthoughts. (Persuadewith Permission;Seek) 
-Clinician:I’vereviewedyourlabresultsandIwonderifImightsharesomethoughts
-abouthowyoucanimproveyour	
-  control	
-  of	
-  your	
-  blood	
-  sugar	
-  levels.	
-  (Seek) 
-Client:Sure,I’mcuriouswhatyouthink. 
-Clinician:LookingatyourA1Clevel,itisapparentthatyou’vebeenhavingsometrouble controlling	
-  your	
-  blood	
-  sugar	
-  levels,	
-  despite	
-  your	
-  best	
-  efforts.	
-  	
-  My	
-  best	
-  advice	
-  at	
-  this	
-  pointisforyouistoswitchtoinjectableinsulinandgiveuptheoralmedication. ButIdon’t knowifthatissomethingyouarewillingtoconsider. I’dwelcomeyourthoughts. (PersuadewithPermission;Seek) 
-Parenting Self Disclosure 
-Clinician:Well,Ihaveastoryaboutmyownchildthatmightfitinhere. Iwonderifyou’d beinterestedinhearingaboutmyexperiences. (Seek) 
-Client:Anythingthatwouldhelp. 
-Clinician:Igotmyownchildtocleanhisroom	
-  byusingastarchart.	
-  	
-  He	
-  gota	
-  star	
-  for	
-  everydayhecleanedhisroom	
-  andafterheearnedsevenstars,hegottochoosethemovie forSaturdaynight. (PersuadewithPermission) 
-Smoking Cessation 
-Clinician: IwonderifitwouldbeokifIprovidesomeinformationwith	
-  you	
-  about	
-  waysto 
-quitsmoking?(Seek) 
-Client:Yes. 
-Clinician:I’vehadgoodluckwithclientsusingthenicotinegum. (Persuadewith 
-Permission) 
-E.4.c.1 Decision Rule	
-  for Persuade	
-  and Persuade	
-  with Permission 
-DecisionRule: WhenbothPersuadeANDPersuadewithPermissionoccurinthesameutterance,thecodershouldonlyassignthePersuadewithPermissioncode. Thismayresultinuncoded Persuasionstatementsintheexchanges.	
-  	
-  To	
-  the	
-  extent	
-  that	
-  the	
-  coder	
-  judges	
-  that	
-  these	
-  uncoded persuasionstatementsimpingeonthecollaborationbetweenthepair,thisshouldbecapturedonthe	
-  Partnership	
-  global	
-  rating. 
+  En la  
+  medida  
+  en que  
+  el  
+  codificador  
+  considere  
+  que  
+  estas  
+  afirmaciones de persuasión sin codificar afectan a la colaboración entre la pareja, esto deberá reflejarse en la  
+  calificación global de  
+  colaboración	
+  . 
 
-E.4.d.	
-  Questions 
-Allquestionsfrom	
-  clinicians(open,closed,evocative,fact-..finding,	
-  etc.)	
-  receivethe	
-  Questioncode but	
-  only	
-  one	
-  question	
-  per	
-  volley	
-  is	
-  coded.	
+E.4.d.  
+  Preguntas 
+Todas las preguntas formuladas por  
+  los profesionales clínicos (abiertas, cerradas, evocativas, de recabación de datos,  
+  etc.)  
+  reciben el  
+  código de pregunta, pero  
+  solo  
+  una  
+  pregunta  
+  por  
+  turno de diálogo  
+  se  
+  codifica.	
   	
   	
-  Thus,	
-  if	
-  a	
-  clinician	
-  asked	
-  four	
-  separate	
-  questions	
-  in	
-  a	
-  single	
-  volley,	
-  only	
-  onequestion	
-  would	
-  be	
-  tallied.	
-  Closedand	
-  open	
-  questionsare	
-  not	
-  differentiated	
-  in	
-  the	
-  MITI	
-  4.0.	
-  Instead,	
-  coders	
-  attend	
-  to	
-  the	
-  nature	
-  ofthe	
-  clinician’squestions	
-  withtheglobalratingsinmind.	
-  Forexample,many	
-  fact-..finding	
-  questions	
-  within	
-  an	
-  interview might resultinalower	
-  ratingonthe	
-  Partnership	
-  global	
-  and	
-  reduce	
-  opportunities	
-  to	
-  SidestepSustain	
-  Talk.	
-  
+  Por lo tanto,  
+  si  
+  un  
+  profesional clínico  
+  formulara  
+  cuatro  
+  preguntas  
+  distintas  
+  en  
+  una  
+  única  
+  serie de preguntas,  
+  solo	
+  una pregunta  
+  se  
+  contaría.  
+  Las preguntas cerradas y  
+  abiertas  
+  no se  
+  diferencian  
+  en  
+  el  
+  MITI  
+  4.0.  
+  En su lugar,  
+  los codificadores  
+  prestan atención  
+  a  
+  la	
+  naturaleza  
+  de las  
+  preguntas del profesional clínico  
+  teniendo en cuenta las valoraciones globales.  
+  Por ejemplo, muchas  
+  preguntas de recabación de datos	
+    
+  dentro de  
+  una  
+  entrevista podrían dar lugar a una  
+  puntuación más baja  
+  en la  
+  categoría global de  
+  «Colaboración»  
+  y  
+  reducir  
+  las oportunidades  
+  de  
+  atenuar el lenguaje de mantenimiento. 
+ 
 
-E.4.e.Reflections 
-Thiscategoryismeanttocapturereflectivelisteningstatementsmadebytheclinicianin response	
-  to clientstatements.	
-  Reflectionsmayintroducenewmeaningormaterial,buttheyessentiallycaptureandreturntoclientssomething	
-  about	
-  what	
-  they	
-  have	
-  just	
-  said.	
-  Reflections	
-  maybeeitherSimpleorComplex.	
+E.4.e. Reflexiones 
+Esta categoría tiene por objeto recoger las afirmaciones de escucha reflexiva realizadas por el clínicoen respuesta  
+  a las afirmaciones del cliente.  
+  Las reflexiones pueden aportar un nuevo significado o contenido, pero, en esencia, recogen y devuelven al cliente algo  
+  sobre  
+  lo que  
+  este  
+  acaba de  
+  decir.  
+  Las reflexiones  
+  pueden ser simples o complejas.	
   
-E.4.e.1. Simple	
-  Reflection 
-Simplereflectionstypicallyconveyunderstandingorfacilitateclient–clinician	
-  exchanges.	
-  These	
-  reflectionsaddlittleornomeaning(oremphasis)towhatclientshavesaid.	
-  Simplereflectionsmaymarkveryimportantorintenseclientemotions,butdonotgofarbeyondtheclient’s originalstatement.	
-  Cliniciansummariesofseveralclientstatementsmaybecodedassimple reflections	
-  if 	
-  thecliniciandoesnotusethesummarytoaddanadditionalpointordirection.	
-  
-E.4.e.2.Complex Reflection 
-Complexreflectionstypicallyaddsubstantialmeaningoremphasistowhattheclienthassaid.	
-  These	
-  reflections	
-  serve	
-  the	
-  purpose	
-  of	
-  conveying	
-  a	
-  deeperormorecomplexpictureofwhatthe client	
-  has	
-  said.	
-  Sometimestheclinicianmaychoosetoemphasizeaparticularpartofwhattheclienthassaidtomakeapointortaketheconversationinadifferentdirection.	
-  Cliniciansmay add	
-  subtle	
-  or	
-  very	
-  obviouscontenttotheclient’swords,ortheymaycombinestatementsfrom	
-  theclienttoform	
-  summariesthataredirectional	
-  in	
-  nature.	
-  
-Speeding Tickets 
-Client:Thisisherthirdspeedingticketinthreemonths.	
-  Our	
-  insurance	
-  is	
-  going	
-  togothrough	
-  the	
-  roof.	
-  I	
-  could	
-  just	
-  kill	
-  her.	
-  Can’tsheseeweneedthatmoneyforotherthings? 
-Interviewer:You’refurious	
-  aboutthis.	
-  (Simple	
-  Reflection) or Interviewer:Thisisthe	
-  laststrawfor	
-  you.	
-  (Complex	
-  Reflection) 
-Controlling Blood Sugar 
-Interviewer:Whathaveyoualreadybeentoldaboutmanagingyourbloodsugarlevels? (Question) 
-Client:Areyoukidding?	
-  I’vehadtheclasses,I’vehadthevideos,I’vehadthehomenurse visits.	
-  I	
-  have	
-  all	
-  kindsof	
-  advice	
-  about	
-  how	
-  to	
-  get	
-  better	
-  at	
-  this,	
-  but	
-  I	
-  just	
-  don’t	
-  do	
-  it.	
-  I	
-  don’t	
-  know	
-  why.	
-  MaybeIjusthaveadeathwishorsomething,youknow? 
-Interviewer:Youare	
-  pretty	
-  discouraged	
-  aboutthis.	
-  (Simple	
-  Reflection) or Interviewer:Youdon’tknowwhy	
-  	
-  you’re	
-  sabotaging	
-  yourself.	
-  (Complex	
-  Reflection) 
-Mother’s Independence 
-Client:Mymotherisdrivingmecrazy.	
-  Shesaysshewantstoremainindependent,butshecallsmefourtimesadaywithtrivialquestions.	
-  ThenshegetsmadwhenIgiveheradvice. 
-Interviewer:Thingsareverystressfulwithyourmother.(Simple	
-  Reflection) 
-or Interviewer:You’rehavingahardtimefiguringoutwhatyourmotherreallywants.	
-  (Complex	
-  Reflection) 
-or Interviewer:Areyouhavingahardtimefiguringoutwhatyourmotherreallywants?	
-  (Question) 
-or Interviewer:Whatdoyouthinkyourmotherreally	
-  wants?	
-  (Question) 
-Smoking 
-Client: I’msotiredofbeingtoldwhattodo.	
-  Nooneunderstands	
-  howdifficultthis	
-  isfor	
-  me. 
-Interviewer:Is	
-  thisoverwhelming	
-  you?	
-  (Question) or Interviewer:You	
-  are	
-  angry	
-  and	
-  frustrated.	
-  (ComplexReflection) or Interviewer:It’s	
-  hard	
-  for	
-  people	
-  around	
-  you	
-  to	
-  get	
-  it.(ComplexReflection) 
-DECISION RULE:When	
-  acoder	
-  cannotdistinguish	
-  between	
-  asimpleandcomplexreflection (including	
-  forsummaries),	
-  thedefaultistocodeaSimpleReflection..	
-  
-E.4.e.3.	
-  Series of Reflections 
-When	
-  a	
-  clinician	
-  offers	
-  a	
-  series	
-  ofsimpleandcomplexreflectionsin the	
-  same	
-  volley,only	
-  one	
-  ComplexReflectionshould	
-  be	
-  coded.	
-  Reflections	
-  often	
-  occur	
-  in	
-  sequence,and	
-  over-..parsing	
-  can	
-  leadto	
-  difficulties	
-  in	
-  obtaining	
-  reliabilityor	
-  takeawayfrom	
-  theintentofthevolley.	
-  Therefore,	
-  if	
-  a	
-  clinician	
-  offersaSimpleReflection,	
-  followed	
-  by	
-  anEmphasizing	
-  Autonomystatement,andthen aComplexReflection,	
-  only	
-  the	
-  codes	
-  ofComplexReflectionandEmphasizewouldbe	
-  given.	
-  
-Diet Failure 
-Client:Ikeepfailing	
-  inthis	
-  diet.	
-  I	
-  do	
-  okayforawhile,butthenIfindmyselfeatinganentirepanofbrownies,andruiningallmyprogress.	
-  Doyouknowhowmanycalories there	
-  are	
-  in	
-  a	
-  pan	
-  of	
-  brownies?	
-  Nevermindtheicecream	
-  Ieatwiththem.	
-  Inever	
-  realized	
-  it	
-  would	
-  be	
-  so	
-  hard. 
-Clinician:It’stwo	
-  steps	
-  forward	
-  and	
-  then	
-  onestepback.	
-  Thatkind	
-  ofprogress	
-  justdoesn’t seem	
-  enough.	
-  Andwhat’shardisthatsomethingthatissonormalforyou,likeapanof brownies,	
-  is	
-  so	
-  terrible	
-  for	
-  your	
-  weight.	
-  Ifyouknewthiswouldbesohard,youmightnot have	
-  even	
-  tried	
-  to	
-  lose	
-  weight.(ComplexReflection) 
-Client:No,Ihave	
-  to	
-  dothis.	
-  Even	
-  if	
-  I	
-  have	
-  to	
-  accept	
-  that	
-  I	
-  will	
-  never	
-  eat	
-  another	
-  brownie	
-  therestofmydamnlife,Istillhavetostopkillingmyselfwithmyweight. 
-Clinician: Youwanttoloseweightsomuchthatyouwouldevengiveupbrowniesif	
-  youreally	
-  had	
-  to.	
-  (ComplexReflection,addedvalue	
-  forCultivatingChange	
-  Talk) 
-or 
-Clinician:Actually,youdon’thavetogiveupanyfoodforever.	
-  Research	
-  shows	
-  that	
-  when	
-  youtrytorestrictyourselffrom	
-  foodsyoulove,youwilljusteatmoreofthem.Thebest goal	
-  istoeatthem	
-  inmoderation.	
-  (Persuade) 
-E.4.e.4. Reflection and Question in Sequence 
-Sometimestheinterviewerbeginswith	
-  a	
-  reflection,	
-  but	
-  adds	
-  a	
-  question	
-  to	
-  “check”	
-  the	
-  reliability	
-  of	
-  the	
-  reflection.	
-  Bothelementsshouldbecoded. 
-Client: 	
-  I	
-  just	
-  can’t	
-  keep	
-  using	
-  like	
-  this.	
-  
-Clinician:You’re	
-  certain	
-  you	
-  don’t	
-  ever	
-  want	
-  to	
-  use	
-  heroin	
-  again.	
-  Is	
-  that	
-  right?	
-  (Complex 
-Reflection,	
-  Question) 
-Client:MybosssaidI’monprobationnow.Noovertime,nobonuses.Nothing. 
-Clinician:Yourbosssaidyoucan’tworkovertimeanymore	
-  because	
-  ofthis	
-  incident.	
-  What	
-  
-doyoumakeofthat?(SimpleReflection,	
-  Question) 
-E.4.e.5 Structuring Statements posing as reflections 
-Sometimestheinterviewerwillaskaquestion,butwillprecedethequestionwithinformationdesignedto	
-  cue	
-  the	
-  listener	
-  aboutthe	
-  contextfor	
-  it.	
-  Essentially	
-  this	
-  functions	
-  as	
-  a	
-  way	
-  of	
-  saying; “Rememberthat	
-  other	
-  thing	
-  you	
-  said?	
-  Well,	
-  now	
-  I	
-  want	
-  to	
-  ask	
-  you	
-  this	
-  about	
-  it”.	
-  These	
-  types	
-  of	
-  structuringstatementsthatoccurpriortoquestionsshouldnot be	
-  codedas	
-  separate	
-  reflections.	
-  Insteadtheyshouldbeconsideredstructuringstatementstoprovidecontext	
-  for	
-  a	
-  question	
-  and therefore	
-  not	
-  coded. 	
-  	
-  The	
-  intent	
-  ofthis	
-  rule	
-  is	
-  to	
-  avoid	
-  giving	
-  credit	
-  for	
-  reflections	
-  when	
-  the	
-  interviewerismerelycueingtheclientaboutthetopic. 
-Iftheinterviewermakesacleardistinctionorstopbetweenthe“setup”statementandthe question,aseparatereflectionmaybecoded.	
-  Forthis	
-  to	
-  be	
-  the	
-  case,the	
-  clientshould	
-  have	
-  an opportunitytorespondinsomewaybeforethequestionoccurs. 
-Interviewer:Youwere	
-  describing	
-  thatyouhaven’treturned	
-  to	
-  thatstore	
-  where	
-  you	
-  stole	
-  
-the	
-  candy.	
-  Doyoufeelyouare	
-  avoidingit?(Question) or 
-Interviewer:Youhaven’treturned	
-  to	
-  the	
-  store	
-  whereyoustolethecandy.(Simple 
-Reflection) 
-Client:Right. 
-Interviewer:Doyoufeelyouare	
-  avoiding	
-  it?(Question) 
-When	
-  the	
-  coderdeterminesthatthepurposeofthereflectionistoprovideafoundationoracue foraquestion,	
-  it	
-  should	
-  not	
-  be	
-  coded. 
+E.4.e.1.  
+  Reflexión simple 
+Las reflexiones simples suelen transmitir comprensión o facilitar los intercambios entre el cliente y el profesional clínico  
+  .  
+  Estas  
+  reflexiones añaden poco o ningún significado (o énfasis) a lo que el cliente ha dicho.  
+  Las reflexiones simples pueden señalar emociones muy importantes o intensas del cliente, pero no van más allá de ladeclaración original del cliente.  
+  Los resúmenes que el terapeuta haga de varias declaraciones del cliente pueden codificarse como reflexiones simples  
+  si 
+ el terapeuta no utiliza dicho resumen para añadir un punto o una orientación adicionales. 
+ 
+E.4.e.2. Reflexión compleja 
+Las reflexiones complejas suelen añadir un significado sustancial o un énfasis a lo que ha dicho el cliente.  
+  Estas  
+  reflexiones  
+  sirven  
+  para  
+  transmitir	
+  una  
+  imagen más profunda o más compleja de lo que el cliente  
+  ha  
+  dicho.  
+  En ocasiones, el terapeuta puede optar por hacer hincapié en una parte concreta de lo que el cliente ha dicho para destacar un punto o llevar la conversación en una dirección diferente.  
+  Los terapeutas pueden añadir  
+  contenido sutil	
+  o  
+  muy  
+  evidentes a las palabras del cliente, o bien pueden combinar afirmaciones de  
+  este para elaborar  
+  resúmenes de carácter orientativo  
+  en  
+  su esencia. 
+ 
+Multas por exceso de velocidad 
+Cliente: Esta es su tercera multa por exceso de velocidad en tres meses.	
+  Nuestro  
+  seguro  
+  se  
+  va  
+  a  
+  disparar  
+  por  
+  las  
+  nubes.  
+  Me  
+  dan  
+  ganas  
+  de  
+  matarla.  
+  ¿Es que no ve que necesitamos ese dinero para otras cosas? 
+Entrevistador: Está furioso  
+  por esto.  
+  (Reflexión simple	
+  ) o Entrevistador: Esto es  
+  la gota que colma el vaso  
+  para usted.  
+  (Reflexión compleja)  
+ 
+Control de la glucemia  
+Entrevistador: ¿Qué le han explicado ya sobre cómo controlar sus niveles de glucemia? (Pregunta)  
+Cliente: ¿Bromea?  
+  He asistido a las clases, he visto los vídeos, hehe recibido las visitas de la enfermera a domicilio.  
+  Tengo  
+  todo  
+  tipo de  
+  consejos  
+  sobre  
+  cómo  
+  mejorar  
+  en  
+  esto,  
+  pero  
+  simplemente  
+  no  
+  lo  
+  hago.  
+  No  
+  sé	
+  sé  
+  por qué.  
+  Quizá simplemente tenga un deseo de morir o algo así, ¿sabe? 
+Entrevistador: Está	
+  bastante  
+  desanimado  
+  con respecto a esto.  
+  (Reflexión  
+  simple) o Entrevistador: No sabe por qué 
+ 
+ se está  
+  saboteando  
+  a sí mismo.  
+  (Reflexión  
+  compleja) 
+La independencia de su madre 
+Cliente: Mi madre me está volviendo loca.  
+  Dice que quiere seguir siendo independiente, pero me llama cuatro veces al día con preguntas sin importancia.  
+  Luego se enfada cuando le doy consejos. 
+Entrevistador: La situación con su madre es muy estresante. (Reflexión simple  
+  ) 
+o Entrevistador:Le está costando mucho averiguar qué es lo que realmente quiere su madre.  
+  (Reflexión compleja  
+  ) 
+o Entrevistador: ¿Le está costando mucho averiguar qué es lo que realmente quiere su madre?  
+  (Pregunta) 
+o Entrevistador: ¿Qué cree usted que realmente  
+  quiere su madre?  
+  (Pregunta) 
+Fumar 
+Cliente: Estoy tan cansado de que me digan lo que tengo que hacer.  
+  Nadie entiende  
+  lo difícil que  
+  es esto  
+  para  
+  mí. 
+Entrevistador: ¿Le  
+  resulta esto abrumador?  
+  (Pregunta) o Entrevistador: Usted  
+  está  
+  enfadado  
+  y  
+  frustrado.	
+  (Reflexión compleja) o Entrevistador: Es  
+  difícil  
+  para  
+  las personas  
+  que le rodean  
+  entenderlo.  
+  (Reflexión compleja)  
+REGLA DE DECISIÓN: Cuando  
+  un codificador  
+  no puede distinguir  
+  entre	
+  una reflexión simple y una compleja (incluidos  
+  los resúmenes),  
+  lo habitual es codificarla como una reflexión simple. 
+ 
+E.4.e.3.  
+  Serie de reflexiones 
+Cuando  
+  un	
+  clínico  
+  ofrece  
+  una  
+  serie  
+  de reflexiones simples y complejas en la  
+  misma  
+  intercambio, solo  
+  una  
+  reflexión compleja debe  
+  ser  
+  codificada.  
+  Las reflexiones	
+  suelen  
+  presentarse  
+  en  
+  secuencia, y  
+  un análisis excesivo  
+  puede  
+  dar lugar a  
+  dificultades  
+  a la hora de  
+  obtener  
+  fiabilidad o  
+  restar importancia a	
+  la intención de la serie de intervenciones.  
+  Por lo tanto,  
+  si  
+  un  
+  profesional clínico  
+  ofrece una «reflexión simple»,  
+  seguida  
+  de  
+  una afirmación que «enfatiza  
+  la autonomía», y luego una «reflexión compleja»,  
+  solo  
+  los  
+  códigos  
+  de «reflexión compleja» y «enfatizar» se	
+  se asignarían. 
+ 
+Fracaso en la dieta 
+Cliente: Sigo fracasando  
+  en esta  
+  dieta.  
+  Me  
+  va  
+  bien durante un tiempo, pero luego me encuentro comiéndome una bandeja entera de brownies y echando por tierra todo mi progreso.  
+  ¿Sabe cuántas calorías hay  
+  en  
+  una	
+  bandeja  
+  de  
+  brownies?  
+  Por no hablar del helado  
+  que me como con ellos.  
+  Nunca  
+  me había  
+  dado cuenta  
+  de que  
+  sería  
+  tan  
+  difícil. 
+Terapeuta: Son dos  
+  pasos  
+  hacia  
+  adelante  
+  y  
+  luego  
+  un paso hacia atrás.  
+  Ese tipo  
+  de progreso  
+  simplemente no parece  
+  suficiente.  
+  Y lo difícil es que algo que para usted es tan normal, como una bandeja de brownies,  
+  es  
+  tan	
+  terrible  
+  para  
+  su  
+  peso.  
+  Si hubiera sabido que esto iba a ser tan difícil, quizá ni siquiera  
+  habría  
+  intentado  
+  adelgazar.  
+  (Reflexión compleja)	
+  adelgazar  
+  (Reflexión compleja) 
+Cliente: No, tengo  
+  que  
+  hacerlo.  
+  Incluso  
+  si  
+  tengo  
+  que  
+  aceptar  
+  que  
+  nunca  
+  volveré  
+  a	
+  volveré a  
+  comer  
+  otro  
+  brownie  
+  en lo que queda de mi maldita vida, sigo teniendo que dejar de matarme con mi peso. 
+Terapeuta: Desea tanto perder peso que incluso renunciaría a los brownies si  
+  realmente  
+  tuviera  
+  que hacerlo.  
+  (Reflexión compleja, valor añadido  
+  para el lenguaje de cambio)
+o 
+Profesional sanitario: En realidad, no tiene por qué renunciar a ningún alimento para siempre.  
+  Las investigaciones  
+  demuestran  
+  que  
+  cuando  
+  intenta privarse de  
+  los alimentos que le gustan, acaba comiendo más de ellos. El mejor objetivo	
+  es comerlos  
+  con moderación.  
+  (Persuadir) 
+E.4.e.4. Reflexión y pregunta en secuencia 
+A veces, el entrevistador comienza con  
+  una  
+  reflexión,  
+  pero  
+  añade  
+  una	
+  pregunta  
+  para  
+  «comprobar»  
+  la  
+  fiabilidad  
+  de  
+  la  
+  reflexión.  
+  Ambos elementos deben codificarse. 
+Cliente: 
+ Yo  
+  simplemente  
+  no  
+  puedo  
+  seguir  
+  consumiendo  
+  así. 
+ 
+Profesional sanitario: ¿Está  
+  seguro	
+  de que  
+  no  
+  quiere  
+  volver  
+  a  
+  consumir  
+  heroína  
+  nunca más.  
+  ¿Es  
+  eso  
+  correcto?  
+  (Reflexión compleja,  
+  Pregunta) 
+Cliente:Mi jefe me ha dicho que ahora estoy en periodo de prueba. Ni horas extras, ni bonificaciones. Nada. 
+Profesional sanitario: Su jefe le ha dicho que ya no puede hacer horas extras  
+  debido  
+  a este  
+  incidente.  
+  ¿Qué 
+ 
+opina usted al respecto? (Reflexión sencilla,  
+  pregunta) 
+E.4.e.5 Estructuración de afirmaciones que se plantean como reflexiones 
+En ocasiones, el entrevistador formulará una pregunta, pero la precederá con información destinada a  
+  dar una pista  
+  al  
+  oyente  
+  sobre el  
+  contexto de  
+  la misma.  
+  En esencia,  
+  esto  
+  funciona  
+  como  
+  una  
+  forma  
+  de  
+  decir: «¿Recuerda esa  
+  otra  
+  cosa	
+  que  
+  dijo?  
+  Pues bien,  
+  ahora  
+  quiero  
+  preguntarle  
+  esto  
+  al  
+  respecto».  
+  Este  
+  tipo  
+  de  
+  enunciados estructurantes que preceden a las preguntas no deben  
+  codificarse como	
+  reflexiones  
+  separadas.  
+  En su lugar, deben considerarse enunciados estructurantes que proporcionan contexto  
+  para  
+  una  
+  pregunta  
+  y, por lo tanto,  
+  no  
+  deben codificarse. 
+ 
+ La  
+  intención  
+  de esta  
+  regla  
+  es  
+  evitar	
+  evitar  
+  otorgar  
+  crédito  
+  a  
+  las reflexiones	
+  cuando  
+  el  
+  entrevistador se limita a dar pistas al cliente sobre el tema. 
+Si el entrevistador establece una distinción clara o una pausa entre la frase de «preparación» y la pregunta, se podrá codificar una reflexión por separado.  
+  Para que esto  
+  sea  
+  así,  
+  el  
+  cliente debería  
+  tener  
+  la oportunidadde responder de alguna manera antes de que se formule la pregunta. 
+Entrevistador: Usted estaba  
+  describiendo  
+  que no ha vuelto  
+  a  
+  esa tienda  
+  donde  
+  usted  
+  robó 
+ 
+el	
+  caramelo.  
+  ¿Siente que la está  
+  evitando? (Pregunta) o 
+Entrevistador: No ha vuelto  
+  a  
+  la  
+  tienda  
+  donde robó el caramelo. (Reflexión sencilla 
+) 
+Cliente: Correcto. 
+Entrevistador: ¿Siente que la está  
+  evitando? (Pregunta) 
+Cuando  
+  el  
+  codificador determine que el propósito de la reflexión es sentar las bases o dar pie a una pregunta,  
+  esta  
+  no  
+  debe  
+  ser  
+  codificada. 
 
-E.4.f.	
-  	
-  MI-.Adherent	
-  (MIA)	
-  Behaviors 
-It	
-  is	
-  importanttonotethatoftenexamplesofgoodMIpracticewillnotearnanMIA	
-  code.	
-  One commonmistakefornovicecoders(andexpertpractitionersofMI)istospotexampleofgoodMIpracticethattheytryto“fit”intooneoftheMIA	
-  codes.	
-  TakecaretoassignonlytheMIA	
-  codes thatareavailablehere,andonlywhentheexample“ringsthebell”asaclearexampleofthecode.	
+E.4.f. 
+ 
+ Comportamientos  
+  conformes a la  
+  MI (MIA)  
+  Es  
+  importantetener en cuenta que, a menudo, los ejemplos de buenas prácticas de MI no obtendrán un código MIA  
+  .  
+  Un error habitual entre los codificadores noveles (y los profesionales expertos en MI) es identificar ejemplos de buenas prácticas de MI que intentan «encajar» en uno de los códigos MIA  
+  .  
+  Procure asignar únicamente los códigos MIA	
+  códigos MIA que están disponibles aquí, y solo cuando el ejemplo «encaje a la perfección» como un ejemplo claro del código.	
   
-Whenindoubt,orwhenyouareworkingtoohardtomaketheexamplefit,	
-  select	
-  another	
-  code	
-  instead.	
-  Rememberthatadjustingaglobalratingcanhelpcompensateforelementsofexcellent MI	
-  practicethat	
-  are	
-  not	
-  easily	
-  capturedwitha	
-  behavior	
-  count.	
-  **UnlikepreviousversionsoftheMITI,eachsubtypeofMIAdherent(MIA)behaviorisnowcoded	
-  and	
-  tallied	
-  separately.	
+En caso de duda, o cuando le resulte demasiado complicado hacer que el ejemplo encaje,  
+  seleccione  
+  otro  
+  código  
+  en su lugar.  
+  Recuerde que ajustar una puntuación global puede ayudar a compensar aquellos elementos de una práctica excelente de la MI  
+  que  
+  no  
+  se  
+  pueden  
+  captar fácilmente  
+  mediante un  
+  recuento  
+  de comportamientos.	
+  **A diferencia de versiones anteriores del MITI, cada subtipo de comportamiento adherente a la MIA (MIA) se codifica ahora  
+  y  
+  se contabiliza  
+  por separado.	
   
-E.4.f.1 What happens when a statement might fit more	
-  than one	
-  MIA Category? 
-“Trump” (origin 1580’s) 
-verb: to surpass or beat 
-noun: playing card of a suit that ranks above	
-  the	
-  others 
-Mostofthetime,coders	
-  willbe	
-  able	
-  to	
-  assignaMIA	
-  code	
-  with	
-  certainty.	
-  Sometimes,though, coders	
-  will	
-  encounter	
-  single	
-  utterances	
-  that	
-  could	
-  fit	
-  intomorethanoneMIA	
-  category.	
-  Aswith all	
-  other	
-  MITI	
-  codes,	
-  uncertainty	
-  aboutMIA	
-  is	
-  resolved	
-  by	
-  usinga	
-  decisionrules.	
-  These	
-  are	
-  sometimescalledtrumpingrules,	
-  because	
-  they	
-  tell	
-  therater	
-  which	
-  codes	
-  shouldprevailwhen	
-  the	
-  decision	
-  isunclear.	
-  
-ThefollowinghierarchyshouldbeusedtodeterminewhichcodeshouldbeassignedforMIA	
-  (seeFigure	
-  1).	
-  If	
-  the	
-  coderisunsure	
-  whichcodeismoreappropriate,	
-  the	
-  lower	
-  code	
-  should	
-  be	
-  used	
-  (i.e.,	
-  it	
-  should	
-  be	
-  the	
-  default).	
-  Forexample,	
-  if	
-  thecoder	
-  is	
-  uncertain	
-  whether	
-  to	
-  assignEmphasize Autonomy	
-  orSeek,	
-  theSeekcode	
-  should	
-  be	
-  used.	
-  Lower	
-  codesonthepyramidaregivenwhen the	
-  coder is uncertain.To	
-  assign	
-  the	
-  highest	
-  code	
-  onthepyramid,thecodershouldhavea reasonable	
-  degree	
-  ofconfidencethatthecodeisatrueexampleofthatcategory.	
-  When	
-  there	
-  is less	
-  certainty,	
-  the	
-  coder	
-  defaults	
-  to	
-  the	
-  lower	
-  codes. Theintentofthistrumpingpyramidisto “protect”	
-  codes	
-  havinghighimportanceinmotivationalinterviewingfrom	
-  beingassignedtoo easily. Affirmations,forexample,arerelatively“inexpensive”fortheinterviewer,whereasemphasizingautonomyisbothmorechallengingtoachieveandhasgreatertheoreticalinterest.	
-  	
-  ThereforethebarisintentionallysethigherfortheEmphasizeAutonomycode. 
+E.4.f.1 ¿Qué ocurre cuando una afirmación podría encajar en más  
+  de una  
+  categoría de MIA? 
+«Trump» (origen: década de 1580) 
+verbo: superar o vencer 
+sustantivo: carta de un palo que tiene mayor valor que  
+  las  
+  demás 
+En la mayoría de los casos, los codificadores	
+  podrán  
+  asignar  
+  un  
+  código MIA  
+  con  
+  certeza.  
+  Sin embargo, en ocasiones, los codificadores  
+  se  
+  encontrarán  
+  con  
+  enunciados  
+  que  
+  podrían  
+  encajar	
+  en más de una categoría MIA  
+  .  
+  Al igual que con todos los  
+  demás  
+  códigos MITI  
+  ,  
+  la incertidumbre  
+  sobre MIA  
+  se  
+  resuelve  
+  mediante  
+  el uso de  
+  unas reglas de decisión.  
+  Estas  
+  se  
+  denominan a veces «reglas de prevalencia»,  
+  porque	
+  indican  
+  al  
+  evaluador  
+  qué  
+  códigos  
+  deben prevalecer cuando  
+  la  
+  decisión  
+  no está clara. 
+ 
+Debe utilizarse la siguiente jerarquía para determinar qué código debe asignarse para MIA  
+  (véase la figura  
+  1).  
+  Si  
+  el  
+  codificadorno está seguro  
+  de qué código es más adecuado,  
+  debería  
+  utilizarse  
+  el  
+  código  
+  de menor nivel  
+  (es decir,  
+  debería  
+  ser  
+  el	
+  por defecto).  
+  Por ejemplo,  
+  si  
+  el codificador  
+  tiene  
+  dudas  
+  sobre  
+  si  
+  asignar «Enfatizar la autonomía»  
+  o «Buscar»,  
+  debería  
+  utilizarse  
+  el  
+  código «Buscar».	
+  Los  
+  códigos inferiores de la pirámide se asignan cuando el  
+  codificador tiene dudas. Para  
+  asignar  
+  el  
+  código  
+  más alto  
+  de la pirámide, el codificador debe tener un  
+  grado	
+  de confianza en que el código sea un ejemplo fiel de esa categoría.  
+  Cuando  
+  hay  
+  menos  
+  certeza,  
+  el  
+  codificador  
+  opta por defecto	
+  a  
+  los  
+  códigos  
+  más bajos. La intención de esta pirámide de prioridad es «proteger»  
+  los códigos  
+  que revisten gran importancia en la entrevista motivacional para	
+  que se les asigne con demasiada facilidad. Las afirmaciones, por ejemplo, son relativamente «poco costosas» para el entrevistador, mientras que hacer hincapié en la autonomía resulta más difícil de lograr y tiene un mayor interés teórico. 
+ 
+ Por lo tanto, el listón se ha fijado intencionadamente más alto para el código «Hacer hincapié en la autonomía». 
 
-E.4.f.1.a.	
-  What if the	
-  coder is not sure	
-  whether the	
-  code	
-  should be	
-  a MIA or some	
-  other code	
-  (such as	
-  a Question or a Reflection)? 
-When	
-  in	
-  doubt,	
-  the	
-  coder	
-  shouldnot codeMIA.Thus,ifastatementcould	
-  becodedasMIA	
-  or	
-  someothercode,MIA	
-  shouldbeassignedonlyiffalls	
-  clearly	
-  within	
-  that	
-  category.	
-  When	
-  uncertain,	
-  the	
-  coder	
-  selects	
-  the	
-  other	
-  code.	
+E.4.f.1.a.  
+  ¿Qué ocurre si el	
+  codificador no está seguro  
+  de si el  
+  código  
+  debe ser  
+  un MIA o algún  
+  otro código  
+  (como, por ejemplo,  
+  una «Pregunta» o una «Reflexión»)? 
+En caso de  
+  duda,  
+  el  
+  codificador  
+  no debe codificar como MIA. Por lo tanto, si una afirmación pudiera  
+  codificarse como MIA  
+  o	
+  otro código, solo se le asignará «MIA»  
+  si entra  
+  claramente  
+  dentro  
+  de  
+  esa  
+  categoría.  
+  En caso  
+  de incertidumbre,  
+  el  
+  codificador  
+  seleccionará  
+  el  
+  otro  
+  código.	
   
-E.4.f.2. Affirm (AF) 
-Anaffirmation(AF)isaclinicianutterancethataccentuatessomethingpositiveabouttheclient.	
-  To	
-  be	
-  considered	
-  an	
-  Affirm,theutterancemustbeaboutclient’sstrengths,efforts,intentions,or worth.Theutterancemustbe	
-  giveninagenuinemannerandreflectsomethinggenuineabout	
-  the	
-  client.	
-  It	
-  does	
-  not	
-  have	
-  to	
-  be	
-  focused	
-  on	
-  the	
-  change	
-  goal	
-  andcould	
-  reflect	
-  a	
-  “prizing”	
-  ofthe	
-  clientforaspecifictrait,behavior,accomplishment,skill,orstrength.	
-  Affirmsareoftencomplex reflections,	
-  and	
-  when	
-  this	
-  occurs,	
-  the	
-  Affirm	
-  code	
-  should	
-  be	
-  preferred.	
-  
-Affirmshouldnotbecodedautomaticallyforthe	
-  clinician’sagreeing	
-  with,	
-  approval	
-  of,	
-  cheerleading	
-  for,	
-  or	
-  non-..specific	
-  praising	
-  ofthe	
-  client.	
-  Theymustbeexplicitly	
-  linkedto	
-  client	
-  behaviors	
-  or	
-  specific	
-  characteristics.	
-  	
-  Theutterancemustseem	
-  genuineandnotmerely facilitative. 
-**NotethatthisdefinitionofAffirm	
-  ismorestringentthanthatboth	
-  what	
-  isusedin	
-  
-Motivational Interviewing (Miller	
-  &Rollnick,	
-  2013)	
-  andin	
-  previous	
-  versions	
-  of	
-  the	
-  MITI.	
-  
-Specifically,statementsofsupport(“It’salways	
-  hard	
-  when	
-  you	
-  are	
-  getting	
-  started”)	
-  are 
-nolonger	
-  coded	
-  in	
-  the	
+E.4.f.2. Afirmación (Afirmar) 
+Una afirmación (Afirmar) es un enunciado del profesional clínico que destaca algo positivo sobre el cliente.  
+  Para  
+  que	
+  considerada  
+  una  
+  afirmación, la expresión debe referirse a los puntos fuertes, los esfuerzos, las intenciones o el valor del cliente. La expresión debe  
+  pronunciarse de manera sincera y reflejar algo genuino sobre  
+  el  
+  cliente.  
+  No  
+  tiene  
+  por qué  
+  centrarse  
+  en  
+  el  
+  objetivo  
+  de  
+  cambio  
+  y podría  
+  reflejar  
+  una  
+  «valoración»  
+  del  
+  cliente  
+  por un rasgo específico.	
+  en  
+  el  
+  objetivo  
+  de cambio  
+  y podría  
+  reflejar  
+  un  
+  «reconocimiento»  
+  del  
+  cliente por un rasgo, comportamiento, logro, habilidad o punto fuerte específicos.  
+  Las afirmaciones suelen ser reflexiones complejas,  
+  y  
+  cuando  
+  esto	
+  ocurre,  
+  el  
+  código de  
+  afirmación  
+  debería  
+  ser  
+  el preferido. 
+ 
+Las afirmaciones no deben codificarse automáticamente por el  
+  hecho de que el profesional  
+  esté de acuerdo  
+  con,  
+  apruebe  
+  o  
+  anime  
+  al cliente,	
+  o  
+  el  
+  elogio  
+  no específico  
+  del  
+  cliente.  
+  Deben estar explícitamente  
+  vinculadas a  
+  los comportamientos  
+  del cliente  
+  o a  
+  características específicas	
+  . 
+ 
+ La expresión debe parecer  
+  sincera y no meramente facilitadora. 
+**Téngase en cuenta que esta definición de «afirmación»  
+  es más rigurosa que la que	
+  la que  
+  se utiliza en 
+ 
+la Entrevista Motivacional (Miller  
+  y Rollnick,  
+  2013)  
+  y en  
+  versiones  
+  anteriores  
+  del	
+  el  
+  MITI. 
+ 
+Concretamente, las afirmaciones de apoyo («Siempre es  
+  difícil  
+  cuando  
+  uno  
+  está  
+  empezando»)  
+  ya 
+no se  
+  codifican  
+  en  
+  el	
   MITI. 
-26 IfthecoderisnotcertainwhetherthestatementisspecificorstrongenoughtomerittheAffirm	
-  code,it should not be	
-  assigned.9.9 
-You came up with a lot of great ideas on how to reduce your drinking. Great jobbrainstormingtoday.	
-  (Affirm) It’simportanttoyoutobeagoodparent,justlikeyourfolkswereforyou.(Affirm) Iam	
-  reallyproudofyou.(Notcoded;notspecific). You	
-  have been	
-  able to avoid sweets throughout	
-  the holiday	
-  and you’re proud of your 
-accomplishment.	
-  It	
-  haspaid	
-  off!	
-  (Affirm;trumpsReflection) 
-You	
-  are the kind of person	
-  who takes her responsibilities	
-  seriously,	
-  wanting	
-  to	
-  do	
-  the	
-  rightthing.	
-  (Affirm) Withtheparkingproblemsandtheraincomingdown,ithasn’tbeeneasytogethere. I 
-appreciatethatyoucontinuetocome.(Affirm)	
-  Iknowit’sreallyhardtostopsmoking.(Support;	
-  not	
-  coded)	
-  	
-  You	
-  did	
-  great!	
-  (Notcoded) Wayto	
-  go!	
-  (Notcoded) You’ve been	
-  working	
-  so hard at	
-  being	
-  a	
-  good parent.	
-  I’m	
-  so impressed with your 
-willingnessto	
-  stay	
-  in	
-  there	
-  even	
-  when	
-  the	
-  going	
-  gets	
-  tough!	
-  (Affirm) 
-Given what you have told me about your previous success with losing weight, I am	
-  confident	
-  that	
-  you	
-  will	
-  be	
-  successful	
-  again	
-  when	
-  you	
-  are	
-  ready.	
-  (Affirm) You’re	
-  feeling	
-  pretty	
-  discouraged	
-  about	
-  the	
-  fast	
-  foods.	
-  You	
-  had	
-  hopedto	
-  not	
-  hit	
-  the	
-  drive 
-thru	
-  at	
-  all	
-  this	
-  past	
-  two	
-  weeks.	
-  Itstrikesmethoughthat,	
-  even	
-  if	
-  you	
-  went	
-  for	
-  fast	
-  food twiceduringthattime,thatisconsiderably	
-  lessthanwhen	
-  you	
-  were	
-  going	
-  every	
-  day.	
-  Thatseemslikeabigchange!(Affirm) 
-E.4.f.2.a. Three	
-  strikes rule	
-  for Affirmations 
-Clinicians	
-  canoveruse	
-  affirmationsby	
-  repeating	
-  them	
-  manytimesduringtheconversation.Ingeneral,thefirsttwoorthreetimes,thestatementmaybecredibleandcodedasanAffirmifthe	
-  coderis	
-  confident	
-  that	
-  the	
-  utterance	
-  still	
-  clearly	
-  falls	
-  into	
-  the	
-  Affirmcategory.Afterthat,theyare typically	
-  not	
-  coded. 
-E.4.f.3 Seeking Collaboration 
-This	
-  code	
-  is	
-  assigned	
-  when	
-  a	
-  clinician	
-  explicitlyattemptstosharepoweroracknowledgethe expertise	
-  of	
-  the	
-  client.	
-  	
-  It	
-  can	
-  occur	
-  when	
-  the	
-  cliniciangenuinely	
-  seeks	
-  consensus	
-  with	
-  the	
-  client regardingtasks,goals	
-  ordirections	
-  ofthe	
-  session.	
-  Seeking	
-  collaboration	
-  maybeassignedwhen 
-the	
-  clinician	
-  askswhattheclientthinksaboutinformationprovided.Whenpermissiontogiveinformationoradviceissought,SeekingCollaboration	
-  is	
-  typically	
-  assigned. When	
-  a	
-  clinician	
-  asks	
-  about	
-  the	
-  client’s	
-  knowledge	
-  or	
-  understanding	
-  of	
-  a	
-  particular	
-  topic,	
-  this	
-  is 
-coded	
-  as	
-  a	
-  Question.	
-  	
-  It	
-  is	
-  not	
-  considered	
-  to	
-  be	
-  Seeking	
-  Collaboration. 
-Ihavesomeinformationabouthowtoreduceyour	
-  riskof	
-  coloncancer	
-  and	
-  Iwonder	
-  ifI mightdiscuss	
-  itwith	
-  you.	
-  (Seeking	
-  Collaboration)	
-  What	
-  have	
-  you	
-  already	
-  been	
-  told	
-  about	
-  drinking	
-  during	
-  pregnancy?	
-  (Question) Woulditbealrightifwespendsomediscussingthestandardsforconsumingalcohol
-during	
-  pregnancy	
-  (Seeking	
-  Collaboration)	
-  Thismaynotbetherightthingforyou,butsomeofmyclientshavehadgoodlucksetting
-thealarm	
-  ontheirwristwatchtohelpthem	
-  remembertochecktheirbloodsugarstwo hours	
-  after	
-  lunch.	
-  (Seeking	
-  Collaboration,considerPersuadewithPermission)	
-  HowcanI	
-  help	
-  you	
-  with	
-  this?	
-  (Seeking	
-  Collaboration) Would	
-  it	
-  beall	
-  rightifwespentsometimetalkingaboutsmoking?Iknowyoudidn’tcome 
-here	
-  to	
-  talk	
-  about	
-  that.	
-  (Seeking	
-  Collaboration) I	
-  have	
-  your	
-  assessment	
-  results.	
-  Areyouinterested	
-  in	
-  going	
-  over	
-  those?	
-  (SeekingCollaboration) 
-E.4.f.3.aNote:	
-  Elicit–Provide–Elicit	
-  (E–P–E)	
-  exchangesmayor may	
-  not bean	
-  exampleof seeking	
-  collaboration.	
-  Eachitem	
-  istypicallycodedseparately. 
-Elicit-.Provide-.Elicit without Seeking Collaboration 
-Clinician:	
-  What	
-  do	
-  you	
-  already	
-  know	
-  about	
-  drinking	
-  during	
-  pregnancy (Question)? Client:	
-  Iknowit’sbetter	
-  ifIdon’tdrink. Clinician:	
-  Yes.	
-  It’srecommendedthatwomenabstainfrom	
-  alcoholduringpregnancy.	
-  (GI) 
-Elicit-.Provide-.Elicit with Seek Collaboration 
-Clinician:	
-  What	
-  do	
-  you	
-  already	
-  know	
-  about	
-  drinking	
-  during	
-  pregnancy (Question)? Client:	
-  Iknowit’sbetter	
-  ifIdon’tdrink. Clinician:	
-  Whatdoyoumakeofthisinformation?Howdoesitfitin	
-  with	
-  your	
-  approach	
-  to	
+26 Si el codificador no está seguro de si la afirmación es lo suficientemente específica o contundente como para merecer el código «Afirmación»  
+  , no debe  
+  asignarse. 9.9 
+Se le han ocurrido muchas ideas estupendas sobre cómo reducir su consumo de alcohol. Excelente trabajo en la lluvia de ideas de hoy.  
+  (Afirmación) Para usted es importante ser un buen padre, igual que lo fueron sus padreslo fueron con usted. (Afirmativo) Estoy  
+  realmente orgulloso de usted. (Sin codificar; no específico). Usted  
+  ha sido  
+  capaz de evitar los dulces durante  
+  todas las vacaciones  
+  y está orgullosa de su 
+logro.	
+  ¡Ha  
+  merecido  
+  la pena!  
+  (Afirmación; prevalece sobre la reflexión) 
+Usted  
+  es el tipo de persona  
+  que se toma sus responsabilidades  
+  en serio,  
+  deseando  
+  hacer  
+  lo	
+  cosa correcta.  
+  (Afirmación) Con los problemas de aparcamiento y la lluvia que cae, no ha sido fácil llegar hasta aquí. 
+Le agradezco que siga viniendo. (Afirmación)  
+  Sé que es muy difícil dejar de fumar. (Apoyo;  
+  sin  
+  codificar) 
+ 
+ ¡Lo	
+  lo ha  
+  hecho  
+  genial!  
+  (Sin codificar) ¡Así se  
+  hace!  
+  (Sin codificar) Ha estado  
+  esforzándose  
+  muchísimo por	
+  ser  
+  un  
+  buen padre.  
+  Estoy  
+  muy impresionado con su 
+voluntad de  
+  seguir  
+  adelante  
+  a pesar de  
+  que  
+  las  
+  cosas	
+  se  
+  ponen  
+  difíciles!  
+  (Afirmación) 
+Teniendo en cuenta lo que me ha contado sobre su éxito anterior a la hora de perder peso, estoy  
+  seguro  
+  de que  
+  usted  
+  volverá  
+  a  
+  tener  
+  éxito  
+  de nuevo  
+  cuando  
+  esté  
+  listo.	
+  (Afirmación) Se  
+  siente  
+  bastante  
+  desanimado  
+  por  
+  lo  
+  relativo a  
+  la  
+  comida rápida.  
+  Usted  
+  había  
+  esperado  
+  no  
+  tener que  
+  acudir  
+  al  
+  drive-thru  
+  en  
+  absoluto  
+  durante  
+  estas	
+  últimas  
+  dos  
+  semanas.  
+  Sin embargo, me llama la atención que,  
+  aunque  
+  haya  
+  ido  
+  a  
+  un  
+  restaurante de comida rápida dos veces durante ese tiempo, eso es considerablemente  
+  menos que cuando  
+  usted  
+  iba	
+  iba  
+  todos  
+  los días.  
+  ¡Eso parece un gran cambio! (Afirmación) 
+E.4.f.2.a. La  
+  regla de los tres  
+  intentos  
+  para las afirmaciones 
+Los profesionales clínicos  
+  pueden abusar  
+  de las afirmaciones al	
+  repetirlas  
+  muchas veces  
+  durante la conversación. En general, las dos o tres primeras veces, la afirmación puede resultar creíble y codificarse como «Afirmación» si el  
+  codificador está  
+  seguro  
+  de que  
+  la  
+  expresión  
+  sigue  
+  encajando  
+  claramente  
+  en  
+  la  
+  categoría de «Afirmación».A partir de ahí, por lo general  
+  no  
+  se codifican. 
+E.4.f.3 Búsqueda de colaboración 
+Este  
+  código  
+  se  
+  asigna  
+  cuando  
+  un  
+  profesional clínico  
+  intenta explícitamente compartir el poder o reconocer la experiencia  
+  del  
+  cliente. 
+ 
+ Esto  
+  puede  
+  ocurrir  
+  cuando	
+  el  
+  profesional sanitario busca sinceramente  
+  alcanzar un consenso  
+  con  
+  el  
+  cliente en relación con las tareas, los objetivos  
+  o la orientación  
+  de la  
+  sesión.  
+  La búsqueda de  
+  colaboración  
+  puede asignarse cuando 
+el  
+  profesional sanitario  
+  pregunta al cliente qué opina sobre la información facilitada. Cuando se solicita permiso parainformación o consejos, «Búsqueda de colaboración»  
+  es  
+  normalmente	
+  . Cuando  
+  un  
+  profesional clínico  
+  pregunta  
+  sobre  
+  el  
+  conocimiento  
+  o  
+  la  
+  comprensión  
+  que  
+  tiene  
+  el cliente  
+  de  
+  un  
+  tema  
+  concreto,  
+  esto  
+  se 
+codifica  
+  como	
+  una  
+  pregunta. 
+ 
+ No  
+  se  
+  considera  
+  que  
+  se trate  
+  de  
+  una  
+  búsqueda  
+  de colaboración. 
+Tengo  
+  alguna  
+  información  
+  sobre  
+  cómo  
+  reducir  
+  su  
+  riesgo  
+  de  
+  cáncer  
+  de  
+  colon  
+  y  
+  me  
+  pregunto  
+  si  
+  podría  
+  comentarlo  
+  con	
+  usted.  
+  (Búsqueda de  
+  colaboración)  
+  ¿Qué  
+  le han  
+  dicho  
+  ya  
+  sobre	
+  el consumo de alcohol  
+  durante  
+  el embarazo?  
+  (Pregunta) ¿Le parecería bien que dedicáramos un rato a hablar de las recomendaciones sobre el consumo de alcohol
+durante  
+  el embarazo  
+  (Buscando  
+  colaboración)	
+  Quizá esto no sea lo más adecuado para usted, pero a algunos de mis clientes les ha funcionado muy bien
+poner la alarma  
+  en su reloj de pulsera para ayudarles a  
+  recordar que deben comprobar su nivel de azúcar en sangre dos horas  
+  después  
+  de la comida.  
+  (Buscando  
+  colaboración; considere la posibilidad de «Persuadir con permiso»)	
+  ¿Cómo puedo  
+  ayudarle  
+  con  
+  esto?  
+  (Buscando  
+  colaboración) ¿Le  
+  parecería  
+  bien  
+  si dedicáramos un rato a hablar sobre el tabaquismo? Sé que no ha venido 
+aquí  
+  para  
+  hablar  
+  de	
+  eso.  
+  (Buscando  
+  colaboración) Tengo  
+  los  
+  resultados  
+  de su  
+  evaluación.  
+  ¿Le  
+  interesa  
+  revisarlos?  
+  (Buscando colaboración) 
+E.4.f.3.a Nota:  
+  Sacar a relucir – Proporcionar – Sacar a relucir	
+  (E–P–E)  
+  Los intercambios pueden ser o no  
+  un  
+  ejemplo de búsqueda  
+  de colaboración.  
+  Cada elemento  
+  se codifica normalmente por separado. 
+Sacar a relucir – Proporcionar – Sacar a relucir sin buscar colaboración 
+Profesional sanitario:  
+  ¿Qué  
+  sabe  
+  usted	
+  sabe  
+  ya  
+  sobre  
+  el consumo de  
+  alcohol  
+  durante  
+  el embarazo (Pregunta)? Paciente:  
+  Sé que es mejor  
+  no beber. Profesional sanitario:  
+  Sí.  
+  Se recomienda que las mujeres se abstengan de  
+  consumir alcohol durante el embarazo.	
+  (Dar informacion) 
+Sacar a relucir-Proporcionar-Sacar a relucir con Buscar colaboracion Colaboración 
+Profesional sanitario:  
+  ¿Qué  
+  sabe  
+  usted  
+  ya  
+  sobre  
+  el consumo  
+  de alcohol  
+  durante  
+  el embarazo (Pregunta)? Paciente:	
+  Sé que es mejor  
+  que no beba. Profesional sanitario:  
+  ¿Qué opina de esta información? ¿Cómo encaja  
+  con  
+  su  
+  enfoque  
+  respecto al 
+ 
+consumo de alcohol?	
+  (Buscando  
+  colaboración) 
+En  
+  contraste  
+  con: 
+Profesional sanitario: ¿Qué  
+  sabe ya  
+  sobre las posibles  
+  formas de dejar de fumar? (Pregunta) 
+Cliente: Sé que se supone que el parche es lo más eficaz  
+  para  
+  dejar de fumar.	
+  ¿Durante cuánto tiempo  
+  puedo  
+  utilizar  
+  el  
+  parche?  
+  ¿Se  
+  supone  
+  que  
+  solo	
+  se supone  
+  que  
+  se  
+  utilice  
+  durante  
+  una  
+  semana  
+  o dos? 
+Profesional sanitario: El parche es una forma de dejar de fumar. Es un método eficaz y, por lo general, se utiliza durante unos cuatro a seis meses (Dar informacion). 
+E.4.f.4. Hacer hincapié en la autonomía	
+  (Enfatizar la autonomia) 
+Estas  
+  son  
+  expresiones  
+  que  
+  centran  
+  claramente  
+  la  
+  responsabilidad  
+  en  
+  el  
+  cliente  
+  a la hora de tomar decisiones y  
+  realizar acciones	
+  relacionadas  
+  con  
+  el cambio.  
+  Destacan  
+  el sentido de control de los clientes, la libertad	
+  de elección, la autonomía personal o la capacidad u obligación de decidir sobre sus  
+  actitudes  
+  y  
+  acciones.  
+  Estas  
+  no son  
+  afirmaciones que hagan hincapié específicamente en la sensación  
+  de autoeficacia,  
+  confianza,	
+  o  
+  capacidad  
+  para  
+  llevar a cabo  
+  una acción concreta. 
+Sí,  
+  tiene  
+  razón.	
+  Nadie puede  
+  obligarle  
+  a  
+  dejar  
+  de beber.  
+  (Haciendo hincapié en la autonomía) 
+ 
+Usted es  
+  quien  
+  mejor  
+  se conoce  
+  a sí mismo  
+  en este  
+  asunto.  
+  ¿Qué  
+  cree  
+  usted	
+  cree  
+  que  
+  debería  
+  formar  
+  parte  
+  de  
+  este  
+  plan de tratamiento? (Haciendo hincapié en la autonomía) 
+ 
+La cantidad de fruta y verdura que elija comer depende realmente de usted. (Haciendo hincapié en la autonomía) 
+ 
+Esta  
+  es  
+  realmente  
+  su  
+  vida  
+  y	
+  su  
+  camino. Usted  
+  es  
+  el  
+  único  
+  que  
+  puede  
+  decidir  
+  qué  
+  dirección  
+  va  
+  a  
+  tomar.  
+  ¿Hacia  
+  dónde  
+  cree	
+  cree  
+  que  
+  le  
+  gustaría  
+  ir  
+  desde  
+  aquí con su ejercicio?  
+  (Haciendo hincapié en la autonomía) 
+Usted  
+  se encuentra  
+  en  
+  una  
+  situación  
+  difícil.  
+  Estar  
+  en  
+  la cárcel  
+  le hace	
+  la sensación  
+  de  
+  que  
+  no  
+  tiene  
+  control  
+  sobre  
+  su vida.  
+  Y se le está pidiendo que considere participar en un programa de tratamiento  
+  que podría devolverle algo de control si decidiera hacerlo.  
+  Usted  
+  no  
+  está  
+  seguro  
+  de  
+  qué  
+  elegir	
+  en  
+  este  
+  momento.  
+  (Haciendo hincapié en la autonomía) 
+Esto  
+  es  
+  tanto  
+  una  
+  oportunidad  
+  como  
+  un  
+  reto,  
+  tal y como  
+  usted  
+  lo  
+  ve.  
+  Usted  
+  está	
+  sopesando  
+  las  
+  opciones y  
+  tratando de  
+  averiguar  
+  qué  
+  le  
+  funcionará  
+  mejor  
+  a  
+  usted.  
+  (Énfasis en la autonomía) 
+Dejar de beber Cliente: Estoy bastante seguro de que puedo dejar de beber para siempre. Terapeuta: ¿Se siente seguro de que puede	
+  dejar de beber  
+  porque  
+  ya lo ha  
+  hecho antes. 
+ 
+(Reflexión;  
+  valor añadido para fomentar el lenguaje de cambio) Profesional sanitario: Tiene
+  una elección  
+  ante  
+  usted y  
+  está bastante  
+  seguro	
+  qué  
+  camino  
+  desea  
+  tomar  
+  (Énfasis en la autonomía) 
+Profesional sanitario: Se siente bastante  
+  seguro  
+  acerca de qué  
+  camino  
+  desea  
+  tomar (Reflexión;  
+  Valor añadido para «Fomento del lenguaje de cambio»
+  ) Profesional sanitario: Está usted listo  
+  para  
+  dejarlo (Reflexión;  
+  valor añadido para  
+  el lenguaje de cambio
+  ) 
+Comprobación de los niveles de azúcar en sangre 
+Cliente: No estoy preparado para comprobar mi nivel de azúcar en sangre todos los días, pero podría hacerlo una vez a la semana más o menos. Profesional sanitario:  
+  Al  
+  final,  
+  depende  
+  realmente  
+  de  
+  usted con qué frecuencia 	
+  se 
+ compruebe 
+ su 
+ nivel de 
+ azúcar en sangre. 
+(Énfasis en la autonomía) 
+Profesional sanitario: Un  
+  cambio  
+  que está considerando  
+  es realizar la comprobación  
+  semanalmente. (Reflexión simple; valor añadido  
+  para fomentar el lenguaje de cambio) Profesional sanitario:
+  Es	
+  realmente  
+  difícil  
+  conseguir  
+  hacerse esa prueba  
+  todos  
+  los días  
+  (Reflexión compleja;  
+  menor puntuación por atenuación del lenguaje de mantenimiento) 
+Prueba del VIH 
+Cliente: La semana pasada hablé con la enfermera de asesoramiento sobre una prueba casera.  
+  Me dijo que podía comprar una	
+  en  
+  la  
+  farmacia y  
+  obtener  
+  los  
+  resultados  
+  al  
+  instante	
+  . Profesional sanitario: Ya ha dado algunos pasos para encontrar la respuesta que necesita. (Reflexión; 
+ 
+valor añadido para fomentar el lenguaje de cambio) 
+Profesional sanitario: Ahora tiene que tomar la decisión sobre cuál  
+  es la mejor  
+  opción para usted. (Énfasis en la autonomía) Profesional sanitario: 
+Usted  
+  tiene  
+  sentimientos  
+  contradictorios  
+  respecto a  
+  averiguarlo  
+  (Reflexión compleja) Profesional sanitario: Dispongo de cierta información sobre los kits de pruebas caseras.  
+  Me pregunto si  
+  podría compartirla	
   
-drinking?	
-  (Seeking	
-  Collaboration) 
-In	
-  contrast	
-  to: 
-Clinician:Whatdo	
-  youalready	
-  knowaboutpossible	
-  waysofquittingsmoking?(Question) 
-Client:Iknowthatthepatchissupposedtobethemosteffective	
-  for	
-  quitting.	
-  Howlong	
-  can	
-  I	
-  be	
-  on	
-  the	
-  patch?	
-  Is	
-  it	
-  only	
-  supposed	
-  to	
-  be	
-  used	
-  for	
-  a	
-  week	
-  ortwo? 
-Clinician:Thepatchisonewaytoquitsmoking.Itisaneffectivemethodandistypicallyusedforaboutfourtosixmonths(GI). 
-E.4.f.4. Emphasizing Autonomy	
-  (Emphasize) 
-These	
-  are	
-  utterances	
-  that	
-  clearly	
-  focus	
-  the	
-  responsibility	
-  with	
-  the	
-  client	
-  fordecisionsaboutand	
-  actions	
-  pertaining	
-  to	
-  change.	
-  They	
-  highlight	
-  clients’senseofcontrol,freedom	
-  ofchoice,personal autonomy,orabilityorobligationtodecideabouttheir	
-  attitudes	
-  and	
-  actions.	
-  These	
-  are	
-  not statementsthatspecificallyemphasizetheclient’ssense	
-  ofself-..efficacy,	
-  confidence,	
-  or	
-  ability	
-  to	
-  perform	
-  aspecificaction. 
-Yes,	
-  you’re	
-  right.	
-  Noonecan	
-  force	
-  you	
-  stop	
-  drinking.	
-  (EmphasizingAutonomy)	
-  
-You’rethe	
-  one	
-  who	
-  knows	
-  yourself	
-  best	
-  here.	
-  What	
-  do	
-  you	
-  think	
-  ought	
-  to	
-  be	
-  on	
-  this	
-  treatmentplan?(EmphasizingAutonomy)	
-  
-Thenumberoffruitsandvegetablesyouchoosetoeatisreallyuptoyou.(EmphasizingAutonomy)	
-  
-This	
-  is	
-  really	
-  your	
-  life	
-  and	
-  your	
-  path.You	
-  are	
-  the	
-  only	
-  one	
-  who	
-  can	
-  decide	
-  which	
-  direction	
-  you	
-  will	
-  go.	
-  Where	
-  do	
-  you	
-  think	
-  you	
-  would	
-  like	
-  to	
-  gofrom	
-  herewithyourexercise?	
-  (EmphasizingAutonomy) 
-You	
-  are	
-  in	
-  a	
-  tough	
-  spot.	
-  Being	
-  in	
-  jail	
-  leaves	
-  you	
-  feeling	
-  like	
-  you	
-  haveno	
-  control	
-  over	
-  your life.	
-  Andyouarebeingaskedtoconsiderengaginginatreatmentprogram	
-  thatmightgive yousomecontrolbackifyoudecidetodothat.	
-  You	
-  are	
-  not	
-  sure	
-  what	
-  to	
-  choose	
-  at	
-  this	
-  point.	
-  (EmphasizingAutonomy) 
-This	
-  is	
-  both	
-  an	
-  opportunity	
-  and	
-  a	
-  challenge	
-  as	
-  you	
-  see	
-  it.	
-  You	
-  are	
-  weighing	
-  the	
-  options and	
-  figuring	
-  out	
-  what	
-  will	
-  work	
-  best	
-  for	
-  you.	
-  (EmphasizingAutonomy) 
-Quit drinking Client:I’mprettysureIcanquitdrinkingforgood. Clinician:Youfeelconfidentyoucan	
-  quitdrinking	
-  because	
-  youhave	
-  doneitbefore.	
-  
-(Reflection;	
-  AddedvalueforCultivatingChange	
-  Talk) Clinician:There’s	
-  achoice	
-  infrontof	
-  youand	
-  youfeelpretty	
-  sure	
-  which	
-  way	
-  youwantto	
-  go	
-  (EmphasizingAutonomy) 
-Clinician:Youfeelpretty	
-  sure	
-  aboutwhich	
-  way	
-  youwantto	
-  go(Reflection;	
-  Addedvalue forCultivatingChange	
-  Talk) Clinician:You’reready	
-  to	
-  stop(Reflection;	
-  Addedvaluefor	
-  CultivatingChange	
-  Talk) 
-Checking Blood Sugar Levels 
-Client: I’mnotreadytocheckmybloodsugareveryday,butIcoulddoitonceaweekor so. Clinician:	
-  In	
-  the	
-  end,	
-  it’s	
-  really	
-  up to	
-  you how often 	
-  you 	
-  check 	
-  your 	
-  blood 	
-  sugar. 
-(EmphasizingAutonomy) 
-Clinician:One	
-  change	
-  you’reconsidering	
-  ischecking	
-  weekly.(SimpleReflection;Added value	
-  forCultivatingChange	
-  Talk) Clinician:	
-  It’s	
-  really	
-  hard	
-  to	
-  get that test in	
-  every	
-  day	
-  (Complex Reflection;	
-  Decreased	
-  
-value	
-  forSoftening	
-  Sustain	
-  Talk) 
-HIV test 
-Client: LastweekItalkedtotheAdviceNurseaboutahometest.	
-  ShesaidIcouldbuyone	
-  at	
-  the	
-  drugstoreand	
-  get	
-  the	
-  results	
-  back	
-  right	
-  away. Clinician: You have already taken some steps to find the answer you need. (Reflection;	
-  
-Addedvaluefor	
-  Cultivating	
-  Change	
-  Talk) 
-Clinician: Now you have to make the decision about what	
-  is the best	
-  choice for you. (EmphasizingAutonomy) Clinician: 	
-  You	
-  feel	
-  two	
-  ways	
-  about	
-  finding	
-  out	
-  (ComplexReflection) Clinician:Ihavesomeinformationaboutthehometestingkits.	
-  IwonderifI	
-  couldshareit	
-  
-with	
-  you.	
-  (Seeking	
-  Collaboration) Clinician:Yahoo!	
-  Youmadeittoyourgoal!(Affirm) Clinician: You’ve	
-  got	
-  whatit	
-  takes.	
-  (Affirm) 
+con  
+  usted.  
+  (Búsqueda de  
+  colaboración) Profesional sanitario: ¡Vaya!  
+  ¡Se lo ha marcado como objetivo! (Afirmación) Profesional sanitario: Ha  
+  conseguido	
+  lo que  
+  hace falta.  
+  (Afirmación) 
 
-E.4.g.	
-  MI 	
-  Non-.Adherent	
-  (MINA)	
-  Behaviors 
-ThereareonlytwoMINA	
-  codes:PersuadeandConfront. 
-E.4.g	
-  1. Persuade	
-  (see	
-  Section E.4.b.) 
-E.4.g.2.	
-  	
-  Confront.	
+E.4.g.  
+  MI 
+ No-adherente  
+  (MINA)  
+  Comportamientos 
+Solo hay dos códigos MINA:  
+  «Persuadir» y «Confrontar». 
+E.4.g  
+  1. Persuadir  
+  (véase	
+  la sección E.4.b.) 
+E.4.g.2. 
+ 
+ Confrontar.	
   
-Thiscodeisusedwhentheclinicianconfrontstheclientbydirectlyandunambiguouslydisagreeing,arguing,correcting,shaming,blaming,criticizing,labeling,warning,	
-  moralizing, ridiculing,or	
-  questioningthe	
-  client’shonesty.Such	
-  interactions	
-  willhave	
-  the	
-  quality	
-  of	
-  uneven	
-  powersharing,accompaniedbydisapprovalornegativity.Includedhereareinstanceswheretheinterviewer	
-  uses	
-  a	
-  question	
-  or	
-  even	
-  a	
-  reflection,	
-  but	
-  the	
-  voice	
-  tone	
-  clearly	
-  indicates	
-  a confrontation.	
-  
-Restatingnegativeinformation	
-  already	
-  known	
-  or	
-  disclosed	
-  by	
-  the	
-  client	
-  can	
-  be	
-  either	
-  aConfront or	
-  a	
-  Reflection.	
-  Most	
-  Confronts	
-  can	
-  be	
-  correctly	
-  categorized	
-  by	
-  careful	
-  attention	
-  to	
-  voice	
-  tone	
-  and	
-  context. 
-DecisionRule:Intherelativelyunusualcircumstancewherethecoderisnotcertainwhethertocode	
-  an	
-  utterance	
-  as	
-  a	
-  Confrontation	
-  or	
-  Reflection,	
-  no code	
-  should be	
-  assigned. 
-YouweretakingAntabusebutyoudrankanyway?(Confront) 
-You	
-  think	
-  that	
-  isany	
-  way	
-  to	
-  treat	
-  people	
-  you	
-  love?	
-  (Confront) 
-Yes,youareanalcoholic.Youmightnotthinkso,butyouare.(Confront) 
-Waitaminute.ItsaysrightherethatyourA1Cis12.I’msorry,butthereisnowayyou could	
-  have	
-  been	
-  controlling	
-  your	
-  carbohydrates	
-  like	
-  you	
-  said	
-  if	
-  it’s	
-  that	
-  high.	
-  (Confront) 
-Think	
-  of	
-  your	
-  kids,	
-  for	
-  crying	
-  out	
-  loud.	
-  (Confront) 
-You	
-  haveno	
-  concerns	
-  whatsoever	
-  about	
-  your	
-  drinking?	
-  (Confront;Question	
-  code	
-  not	
-  assigned	
-  since	
-  Confront	
-  trumpsQuestion) 
-Mostpeoplewhodrinkasmuchasyoudocannoteverdrinknormallyagain.(Confront) 
-IhaveaconcernaboutyourplantodrinkmoderatelyandIwonderifIcanshareitwith you.	
-  (Seeking	
-  Collaboration) 
-Discipliningyourchildwithpunishmentisaslipperyslope.Itseemsalrightinthe	
-  beginning	
-  but	
-  then	
-  one	
-  thing	
-  leadsto	
-  another.	
-  (Confront) 
-Rememberyousaidthatyourcholesterollevelwasathreattoyourlife.Ifyoucan’tget your	
-  diet	
-  under	
-  control,	
-  you	
-  are	
-  risking	
-  a	
-  stroke	
-  or	
-  a	
-  heart	
-  attack.	
-  (Confront) 
-Well,	
-  kids	
-  who	
-  are	
-  not	
-  supervised	
-  closely	
-  by	
-  their	
-  parents	
-  are	
-  athigher	
-  riskfor	
-  substance	
-  abuse.	
-  I	
-  wonder	
-  what	
-  you	
-  think	
-  about	
-  your	
-  own	
-  parenting	
-  skills	
-  in	
-  that	
-  regard.	
-  (Probably	
-  Confront—listen	
-  for	
-  tone) 
-If	
-  you	
-  choose	
-  to	
-  continue	
-  to	
-  drink,	
-  there’s	
-  nothing	
-  we	
-  can	
-  do	
-  to	
-  helpyou.	
-  (Probably	
-  Confront—listen	
-  for	
-  tone).	
-  
-Whencliniciansuseconfrontationtoemphasizeaclientstrength,virtueorpositiveachievement,theAffirm	
-  codeshouldbeconsidered. AConfrontisnotmandatorywhentheclinicianisclearly attemptingtoaffirm	
-  orsupporttheclient. 
-Terrible	
-  Mother Client: I’materriblemother. Clinician:Noyouare	
-  not.Youarehavingsometroubles,butyouarestillagreatmother. 
-(Affirm) 
-Cholesterol Improvement 
-Client: Iimprovedthismonth.Iateatleastthreeservingsoffruitsorvegetablesevery single	
-  day. 
-Clinician:Yes,	
-  butyour	
-  cholesterollevelis	
-  stillway	
-  too	
-  high.(Confront) or 
-Clinician: You’vemadesomerealprogressinyoureatinghabits.Whatdoyoumakeof	
-  that intermsofyourlonger-..term	
-  healthgoals?(Affirm;Seeking	
-  Collaboration) 
-E.4.g.3. Decision rules for MINA 
-Persuasionandconfrontationsometimesoverlapandcanfitinmorethanonecategory.	
-  When	
-  this	
-  happens,	
-  the	
-  following	
-  hierarchy	
-  should	
-  be	
-  used	
-  (see	
-  Figure	
-  2): 
+Este código se utiliza cuando el profesional se enfrenta al cliente mostrándose en desacuerdo de forma directa e inequívoca, discutiendo, corrigiendo, avergonzando, culpando, criticando, etiquetando, advirtiendo,  
+  moralizando, ridiculizando o  
+  cuestionando la  
+  honestidad del cliente. Dichas	
+  interacciones  
+  tendrán  
+  el  
+  carácter  
+  de  
+  una  
+  distribución desigual del poder, acompañada de desaprobación o negatividad. Se incluyen aquí los casos en los que el entrevistador  
+  utiliza  
+  una  
+  pregunta  
+  o  
+  incluso  
+  una  
+  reflexión,  
+  pero  
+  el	
+  tono de voz  
+  indica claramente  
+  una confrontación. 
+ 
+Reiterar información negativa  
+  ya  
+  conocida  
+  o  
+  revelada  
+  por  
+  el  
+  cliente  
+  puede  
+  ser  
+  una «Confrontación» o  
+  una  
+  «Reflexión».  
+  La mayoría de las	
+  confrontaciones  
+  pueden  
+  clasificarse  
+  correctamente	
+  clasificadas  
+  mediante  
+  una  
+  atención  
+  minuciosa  
+  al  
+  tono  
+  de  
+  voz  
+  y  
+  al  
+  contexto. 
+Regla de decisión: En la circunstancia relativamente poco habitual en la que el codificador no esté seguro de si debe codificar  
+  una  
+  expresión  
+  como  
+  una  
+  confrontación  
+  o	
+  una «Reflexión»,  
+  no se debe  
+  asignar  
+  ningún código. 
+¿Estaba tomando Antabuse, pero bebió de todos modos? (Confrontar) 
+¿Cree  
+  usted  
+  que  
+  esa es  
+  forma  
+  de  
+  tratar  
+  a  
+  las personas	
+  a las que  
+  quiere?  
+  (Confrontar) 
+Sí, usted es alcohólico. Puede que no lo crea, pero lo es. (Confrontar) 
+Espere un momento. Aquí mismo pone que su A1C es de 12. Lo siento, pero es imposible que haya  
+  podido  
+  controlar	
+  sus  
+  hidratos de carbono  
+  como  
+  usted	
+  dijo  
+  si  
+  está  
+  tan  
+  alto.  
+  (Confrontar) 
+Piense  
+  en  
+  sus  
+  hijos,  
+  por  
+  el  
+  amor  
+  de Dios.  
+  (Confrontar) 
+¿No  
+  le  
+  preocupa	
+  en absoluto  
+  sobre  
+  su  
+  consumo de alcohol?  
+  (Confrontar; Código de pregunta  
+  no  
+  asignado  
+  puesto que  
+  Confrontar  
+  prevalece sobre la pregunta) 
+La mayoría de las personas que beben tanto como usted nunca podrán volver a beber con normalidad. (Confrontar) 
+Meme preocupa que tenga la intención de beber con moderación y me pregunto si podría compartirlo con usted.  
+  (Buscando  
+  colaboración) 
+Castigar a su hijo es una pendiente resbaladiza. Al principio  
+  parece  
+  bien,  
+  pero  
+  luego  
+  una  
+  cosa  
+  lleva a  
+  otra.	
+  (Confrontar) 
+Recuerde que dijo que su nivel de colesterol suponía una amenaza para su vida. Si no consigue  
+  controlar  
+  su  
+  dieta,  
+  usted  
+  corre  
+  el riesgo  
+  de sufrir  
+  un  
+  ictus  
+  o  
+  un	
+  ataque  
+  cardíaco.  
+  (Confrontar) 
+Bueno,  
+  los niños  
+  que  
+  no  
+  están  
+  bajo  
+  una  
+  estricta  
+  supervisión  
+  por parte  
+  de  
+  sus  
+  padres  
+  corren  
+  un mayor  
+  riesgo  
+  de  
+  abuso  
+  de sustancias.	
+  Me  
+  pregunto  
+  qué  
+  opina  
+  usted  
+  sobre  
+  sus  
+  propias  
+  habilidades  
+  como  
+  padre  
+  en  
+  ese  
+  aspecto.  
+  (Probablemente  
+  Confrontar—preste  
+  atención  
+  al	
+  el tono) 
+Si  
+  usted  
+  decide  
+  seguir  
+  bebiendo,  
+  no hay  
+  nada  
+  que  
+  podamos  
+  hacer  
+  para  
+  ayudarle.  
+  (Probablemente  
+  Confrontar—preste atención	
+  el  
+  tono). 
+ 
+Cuando los profesionales sanitarios utilizan la confrontación para destacar una fortaleza, una virtud o un logro positivo del cliente, debe tenerse en cuenta el código «Afirmar»
+ . La confrontación no es obligatoria cuando el profesional sanitario está intentando claramente afirmar  
+  o apoyar al cliente. 
+«Madre terrible»  
+  Cliente: Soy una madre terrible. Profesional sanitario: No,lo es  
+  . Está teniendo algunos problemas, pero sigue siendo una madre estupenda. 
+(Afirmación) 
+Mejora del colesterol 
+Cliente: He mejorado este mes. Como al menos tres raciones de fruta o verdura todos los  
+  días. 
+Profesional sanitario: Sí,  
+  pero su  
+  nivel de colesterol sigue  
+  siendo demasiado	
+  demasiado  
+  alto. (Confrontar) o 
+Profesional sanitario: Ha logrado algunos avances en sus hábitos alimenticios. ¿Qué opina  
+  al respecto en relación con sus objetivos de salud a largo plazo?  
+  (Afirmación; búsqueda de  
+  colaboración) 
+E.4.g.3. Reglas de decisión para MINA 
+La persuasión y la confrontación a veces se solapan y pueden encajar en más de una categoría.  
+  Cuando  
+  esto  
+  ocurre,	
+  debe  
+  utilizarse  
+  la  
+  siguiente  
+  jerarquía  
+  (véase  
+  la  
+  Figura  
+  2): 
 
 
 
-Figure 2:	
-  Decision 	
-  rules 	
-  for 	
-  MINA 	
-  codes 
+Figura 2:  
+  Reglas de decisión 
+ para 
+ los 
+ códigos MINA 
 F.	
-  STATEMENTS	
-  THAT	
-  ARE 	
-  NOT	
-  CODED 	
-  IN	
-  THE 	
-  MITI 
-The	
-  MITI	
-  is	
-  not	
-  an	
-  exhaustive	
-  coding	
-  system	
-  becausesomeutterancesmaynotreceivea behavior	
-  code.	
-  
-ExamplesofutterancesthatarenotcodedintheMITI. 
-Structurestatements: “Nowwe’lltalkabouttheformsfrom	
-  lastweek.” 
-Greetings: “HiJoe.Thanksforcomingintoday.” 
-Facilitativestatements: “Okay,	
-  all	
-  right.Good.” 
-Previous	
-  session	
-  content: “Lastweekyoumentionedyouwerereally
-tired.” 
-Incompletethoughts: “Youmentioned….”(clientinterrupts) 
-Off-..topicmaterial: “It’s	
-  a	
-  bit	
-  cold	
-  in	
-  here.” 
+  AFIRMACIONES  
+  QUE  
+  NO 
+ ESTÁN  
+  CODIFICADAS 
+ EN  
+  EL 
+ MITI 
+El  
+  MITI  
+  no  
+  es  
+  un  
+  sistema de codificación  
+  exhaustivo	
+    
+  ya que algunas expresiones pueden no recibir un código de comportamiento  
+  . 
+ 
+Ejemplos de expresiones que no están codificadas en el MITI. 
+Expresiones estructurales: «Ahora hablaremos de los formularios de  
+  la semana pasada». 
+Saludos: «Hola, Joe. Gracias por venir hoy». 
+Enunciados facilitadores: «De acuerdo,  
+  muy  
+  bien. Perfecto». 
+Contenido de la  
+  sesión  
+  anterior: «La semana pasada mencionó que estaba realmente
+cansado». 
+Pensamientos incompletos: «Usted mencionó…» (el cliente interrumpe) 
+Tema fuera de lugar: «Hace  
+  un  
+  poco  
+  de frío  
+  aquí	
+  aquí». 
 
-G.	
-  CHOOSING	
-  THE 	
-  LENGTH AND	
-  TYPE 	
-  OF	
-  THE 	
-  CODED 	
-  SEGMENT 
-ThedevelopmentoftheMITIwasdoneusing20-..minutesegmentsofpsychotherapy	
-  tapes.	
-  It	
-  maybepossibletousetheMITIforlongeraudiosegments(e.g.,	
-  the	
-  entire	
-  session).	
-  We	
-  only cautionthatourattempttoincreasethelengthofthecodingsegmentwas	
-  associatedwith(1)	
-  problemswithsustainedcoderattention,(2)difficultyformingglobaljudgmentswithincreaseddata,	
-  and	
-  (3)logisticaldifficultiesinobtaininguninterruptedworktimeinabusysetting.	
-  
-Similarly,mostofourinitialdatahavebeen	
-  gathered	
-  usingaudio	
-  recordingsrather	
-  thanvideo.	
-  TheMITIcanbeusedtocodevideo,butshouldnotbealteredtogathervisualinformation.	
-  
+G.  
+  ELECCIÓN  
+  DE LA 
+ DURACIÓN Y  
+  EL TIPO 
+ DE  
+  EL 
+ SEGMENTO CODIFICADO 	
+  SEGMENTO 
+El desarrollo del MITI se llevó a cabo utilizando segmentos de 20 minutos de grabaciones de psicoterapia  
+  .  
+  Es  
+  posible utilizar el MITI para segmentos de audio más largos (p. ej.,  
+  la  
+  sesión  
+  completa).  
+  Solo  
+  le advertimos de que nuestro intento de aumentar la duracióndel segmento de codificación se  
+  asoció con: (1)  
+  problemas para mantener la atención de los codificadores, (2) dificultades para formular juicios globales con un mayor volumen de datos,  
+  y  
+  (3) dificultades logísticas para disponer de tiempo de trabajo ininterrumpido en un entorno ajetreado. 
+ 
+Del mismo modo, la mayor parte de nuestros datos iniciales se han  
+  recogido	
+  mediante grabaciones de audio  
+  en lugar de  
+  vídeo.  
+  El MITI puede utilizarse para codificar vídeo, pero no debe modificarse para recopilar información visual. 
+ 
 
-H. SUMMARY	
-  SCORES 
-BecausecriticalindicesofMIfunctioningareimperfectlycapturedbyfrequencycounts,	
-  we	
-  have	
-  foundthatmanyapplicationsofcodingarebetterservedwithsummaryscorescomputedfrom	
-  code	
-  frequencies,ratherthantheindividualscoresthemselves.	
-  Forexample,theratioofreflectionstoquestionsprovidesaconcisemeasureofanimportant	
-  MI	
-  process.	
-  Below	
-  isa	
-  partiallistofsummaryscoresthatserveasoutcomemeasuresfordeterminingcompetenceinMI,aswellasformulasforcalculatingthem. 
+H. RESUMEN  
+  PUNTUACIONES 
+Dado que los recuentos de frecuencia no captan de forma perfecta los índices críticos del funcionamiento del MITI,  
+  hemos  
+  constatado	
+  constatado que muchas aplicaciones de la codificación se benefician más de las puntuaciones resumidas calculadas a partir de	
+  las frecuencias de los códigos,  
+  en lugar de las puntuaciones individuales en sí mismas.  
+  Por ejemplo, la proporción de reflexiones respecto a las preguntas proporciona una medida concisa de un importante  
+  proceso de la MI.  
+  A continuación  
+  se presenta una  
+  lista parcial de puntuaciones resumidas que sirven como medidas de resultado para determinar la competencia en la MI, así como fórmulas paracalcularlas. 
 • 
-TechnicalGlobal	
-  (Technical) =(CultivatingChange	
-  Talk+	
-  Softening	
-  Sustain	
-  Talk)/2 
+Técnica Global  
+  (Técnica) = (Fomento del lenguaje de cambio + Atenuación del lenguaje de mantenimiento) / 2
 
 • 
-Relational	
-  Global	
-  (Relational) =(Partnership+Empathy)/2 
+Relacional	
+  Global  
+  (Relacional) = (Colaboración + Empatía) / 2 
 
 • 
-(%	
-  CR)	
-  
+(%  
+  Reflexion compleja) 
+ 
 
-=CR/(SR	
-  +	
-  CR) 
-
-• 
-Reflection-..to-..Question	
-  Ratio	
-  (R:Q) =Totalreflections/(Total	
-  Questions) 
+= Reflexion compleja / (Reflexion simple  
+  +  
+  Reflexion compleja) 
 
 • 
-TotalMI-..Adherent =SeekingCollaboration+Affirm	
-  +EmphasizingAutonomy 
+Relación entre reflexiones y preguntas  
+  (R:Preguntas) =Total de reflexiones/(Total  
+  de preguntas) 
 
 • 
-Total	
-  MI	
-  Non-..Adherent =Confront+	
-  Persuade 
+Total de conductas adherentes a la EM = Buscar colaboracion + Afirmar + Enfatizar la autonomia
+
+• 
+Total de conductas no adherentes a la EM = Confrontar + Persuadir
 
 
-Notethattheseformulaswillyieldsummaryscoresthatarenotcomparabletopreviousversionsof	
-  the	
-  MITI. 
+Tenga en cuenta que estas fórmulas proporcionarán puntuaciones resumidas que no son comparables con versiones anteriores del	
+  el  
+  MITI. 
 
-I.	
-  CLINICIAN	
-  BASIC	
-  COMPETENCE AND	
-  PROFICIENCYTHRESHOLDS 
-Below	
-  aresuggested	
-  MITI	
-  basiccompetenceandproficiency	
-  thresholds	
-  for	
-  clinicians.	
-  Please	
-  note	
-  that	
-  these	
-  are	
-  basedupon	
-  expert opinion,andcurrentlylacknormativeorothervalidity datato	
-  supportthem.	
-  Until	
-  those	
-  databecomeavailable,	
-  these	
-  thresholds	
-  should	
-  be	
-  used	
-  in	
-  conjunction	
-  with	
-  other	
-  datatoarriveatanassessmentofclinicianbasiccompetenceand proficiency	
-  in	
-  using	
-  MI. 
-Fair  Good	
-   
-Relational  3.5  4  
-Technical  3  4  
-%CR  40%  50%  
-R:Q  1:1  2:1  
-Total	
-  MIA  . . 
-Total	
-  MINA  . . 
+I.  
+  UMBRALES DE  
+  COMPETENCIA BÁSICA  
+  Y  
+  MAESTRÍA DEL PROFESIONAL CLÍNICO 
+A continuación  
+  se sugieren	
+  umbrales  
+  de competencia básica y dominio  
+  del MITI  
+  para  
+  los profesionales clínicos.  
+  Tenga  
+  en cuenta  
+  que  
+  estos  
+  se  
+  basan en  
+  la opinión de expertos y, actualmente, carecen de datos normativos u otros datos de validez que  
+  los respalden.  
+  Hasta que	
+  dichos  
+  datos estén disponibles,  
+  estos  
+  umbrales  
+  deberían  
+  utilizarse  
+  en  
+  combinación  
+  con  
+  otros  
+  datos para llegar a una evaluación de la competencia básica y el nivel de dominio del profesional clínico  
+  en	
+  el uso  
+  de la  
+  MI. 
+Aceptable  Bueno 
+ 
+Relacional  3,5  4  
+Técnico  3  4  
+%Reflexion compleja  40 %  50 %  
+R:Preguntas  1:1  2:1  
+Total  
+  MIA  . . 
+Total  
+  MINA  . . 
 
-List	
-  of	
-  MITI Codes  
-GLOBALRATINGS  
-CultivatingChange	
-  Talk Softening	
-  Sustain	
-  Talk	
-  Partnership	
-  	
-  Empathy  (Cultivate) (Sidestep) (Partner) (Empathy)  
-BEHAVIORCOUNTS  
-GivingInformation Persuade PersuadewithPermission Question SimpleReflection ComplexReflection Affirm Seeking	
-  Collaboration EmphasizingAutonomy Confront  (GI)(Persuasion) (Persuasion	
-  with) (Q) (SR)(CR)(AF) (Seek) (Emphasize) (Confront)  
+Lista	
+  de  
+  códigos MITI  
+VALORACIONES GLOBALES
+Fomento del lenguaje de cambio, atenuación del lenguaje de mantenimiento, colaboración y empatía.
 
+RECUENTO DE CONDUCTAS
+- Dar informacion
+- Persuadir
+- Persuadir con permiso
+- Preguntas
+- Reflexion simple
+- Reflexion compleja
+- Afirmar
+- Buscar colaboracion
+- Enfatizar la autonomia
+- Confrontar
 
-Appendix A: Questions	
-  about Whether the MITI is	
-  Appropriate for Your Intervention 
-Motivational	
-  interviewing	
-  can	
-  often	
-  be	
-  usedto	
-  address	
-  broader	
-  life	
-  changesand	
-  situations	
-  that	
-  donotinvolve	
-  aspecific	
-  change	
-  goal,	
-  buttheMITIwillbeoflimitedvalueforinterventionsof this	
-  type.	
-  Formoreabstractchanges,	
-  it	
-  is	
-  difficult	
-  for	
-  coders	
-  to	
-  reliably	
-  evaluate	
-  clientlanguage	
-  about	
-  change	
-  and—moreimportantly—whether	
-  the	
-  interviewer	
-  is	
-  appropriately	
-  evoking	
-  and respondingto	
-  it.	
+Apéndice A: Preguntas  
+  sobre si el MITI es  
+  apropiadopara su intervención 
+La  
+  entrevista motivacional  
+  puede  
+  a menudo  
+  utilizarse  
+  para  
+  abordar  
+  cambios  
+  más amplios  
+  en la vida  
+  y  
+  situaciones  
+  que  
+  no implican	
+  un objetivo de cambio específico,  
+  pero la MITI tendrá un valor limitado para intervenciones de este  
+  tipo.  
+  En el caso de cambios más abstractos,	
+  resulta  
+  difícil  
+  para  
+  los  
+  codificadores  
+  evaluar  
+  de forma fiable  
+  el lenguaje del cliente  
+  en relación con  
+  el cambio  
+  y —lo que es más importante— si  
+  el  
+  entrevistador	
+  está  
+  evocando  
+  y respondiendo a  
+  ello de forma adecuada. 
+ 
+Sin este elemento crítico de evocación de la MI, el MITI es una herramienta limitada para evaluar la  
+  capacidad de un profesional clínico  
+  para  
+  aplicar	
+  la MI.  
+  También podrían obtenerse puntuaciones bajas en una serie de áreas importantes, incluso  
+  aunque  
+  el  
+  profesional clínico  
+  opte adecuadamente  
+  por  
+  no  
+  influir  
+  en  
+  el lenguaje del cliente  
+  en  
+  ninguna  
+  dirección concreta.	
+  Del mismo modo, cuando la entrevista se centra exclusivamente en los procesos de  
+  captación  
+  o  
+  focalización,  
+  el  
+  MITI  
+  reflejará  
+  puntuaciones  
+  más bajas  
+  debido a que falta el elemento de evocación propio de la MI.  
+  El MITI resulta más adecuado	
+  cuando  
+  se  
+  pretende  
+  utilizar  
+  toda  
+  la  
+  gama  
+  de  
+  habilidades  
+  de  
+  MI  
+  en  
+  una  
+  entrevista. 
+El MITI tiene un valor limitado en las siguientes situaciones: 
+- El  
+  objetivo  
+  de cambio  
+  no  
+  puede  
+  especificarse  
+  como  
+  un  
+  comportamiento  
+  (por ejemplo, tomar una decisión) 
+- El clínico	
+  no desea  
+  influir  
+  en  
+  el  
+  cliente para que se oriente  
+  hacia  
+  ningún  
+  objetivo concreto  
+  (equilibrio) 
+-El profesional utiliza intencionadamente  
+  solo  
+  habilidades de  
+  interacción	
+  o  
+  de focalización  
+  en la participación 
+J.1 ¿Qué ocurre si hay más de un objetivo de cambio? 
+En ocasiones sucede que las intervenciones tienen más de un objetivo de cambio  
+  (p. ej., (1)	
+  el cumplimiento de la medicación y (2)  
+  encontrar una vivienda  
+  adecuada).  
+  Siempre que ambos objetivos de cambio den lugar a comportamientos por parte  
+  del cliente  
+  (en lugar de  
+  a  
+  acontecimientos internos)  
+  se  
+  puede  
+  utilizar  
+  el MITI.	
   
-WithoutthiscriticalevokingelementofMI,theMITIisanimpoverishedtoolforevaluatinga	
-  clinician’s	
-  ability	
-  to	
-  deliver	
-  MI.	
-  Lowscoresmightalsobeearnedinanumberofimportantareas, even	
-  though	
-  the	
-  clinician	
-  appropriately	
-  chooses	
-  not	
-  to	
-  influence	
-  client	
-  language	
-  in	
-  any	
-  particular direction.	
-  Similarly,whentheinterviewfocusesentirelyontheengaging	
-  or	
-  focusing	
-  processes,	
-  the	
-  MITI	
-  will	
-  reflect	
-  lower	
-  scoresbecausetheevokingelementofMIisabsent.	
-  TheMITIismost appropriate	
-  when	
-  the	
-  full	
-  range	
-  of	
-  MI	
-  skillsis	
-  intended	
-  in	
-  an	
-  interview. 
-TheMITIisoflimitedvalueinthefollowingsituations: 
--Change	
-  goalcannotbespecifiedasabehavior(forexample,makingadecision) 
--Cliniciandoes	
-  notwish	
-  to	
-  influence	
-  the	
-  clienttoward	
-  any	
-  particular	
-  goal(equipoise) 
--Clinicianintentionally	
-  uses	
-  only	
-  engaging	
-  or	
-  focusing	
-  skills 
-J.1What if there is more than one change goal? 
-Itissometimesthecasethatinterventionshavemorethanonetargetchange	
-  (e.g.,(1)	
-  medicationcomplianceand(2)	
-  findingappropriate	
-  housing).	
-  Aslongasbothtargetchanges resultinbehaviorsfrom	
-  theclient	
-  (rather	
-  than	
-  internal	
-  events)	
-  the	
-  MITI	
-  can	
-  be	
-  used.	
-  
 
 
-J.2. Examples of Inappropriate Target Goals for MITI coding 
-J.2.a. “Making a Decision”:	
-  Target change without obvious change talk 
-Ifthetargetgoalis“makingadecision,”	
-  the	
-  content	
-  of	
-  thechange	
-  talk	
-  willnot	
-  be	
-  asideofthe	
-  dilemma(aswhenadesirablechangeisspecified),butinstead	
-  language	
-  about	
-  the	
-  decision	
-  itself.	
-  Forexample,whenthechangegoalissmokingcessation,thefollowingstatementswouldbechange	
-  talk: 
-“I	
-  needto	
-  quitsmoking” 
-“IfIdon’tquit,I’mgoingtogetcancer” 
-“I’dhavesomuchmoremoney”
-“Iwanttobeagoodexampleformychildren” 
-If	
-  the	
-  targetgoalis	
-  “making a decision aboutsmoking,”	
-  none	
-  ofthosestatementswouldbe change	
-  talk.	
-  Instead,	
-  thefollowingstatementswouldbe: “Ineedtomakeadecision” 
-“IfIdon’tmakeadecision,I’lljustkeepgoingasIam” 
-“Settling	
-  this	
-  would	
-  be	
-  such	
-  a	
-  relief” 
-“I	
-  hate	
-  being	
-  so	
-  wishy-..washy” 
-Althoughitistheoreticallypossibletocodechangetalkformakingadecision,itisacomplextaskthathasnotbeenevaluatedpsychometricallyandwehaveelectednottoincludeitintheMITI4.0. 
+J.2. Ejemplos de objetivos inapropiados para la codificación MITI 
+J.2.a. «Tomar una decisión»:  
+  Cambio objetivo sin lenguaje de cambio evidente
+Si el objetivo es «tomar una decisión»,  
+  el  
+  contenido  
+  del  
+  lenguaje de cambio
+  no  
+  se  
+  centrará  
+  en el	
+  dilema (como cuando se especifica un cambio deseable), sino en la decisión en sí misma.  
+  Por ejemplo, cuando el objetivo de cambio es dejar de fumar, las siguientes afirmaciones constituirían lenguaje de cambio:
+««Tengo  
+  que  
+  dejar de fumar» 
+«Si no lo dejo, voy a contraer cáncer» 
+«Tendría mucho más dinero»
+«Quiero ser un buen ejemplo para mis hijos» 
+Si  
+  el  
+  objetivo es  
+  «tomar una decisión sobre el tabaquismo»,  
+  ninguna  
+  de esas afirmaciones sería lenguaje de cambio.
+  En su lugar,  
+  las afirmaciones serían las siguientes: «Necesito tomar una decisión» 
+«Si no tomo una decisión, seguiré igual que hasta ahora» 
+«Resolver  
+  esto	
+  sería  
+  un  
+  gran  
+  alivio» 
+«Odio  
+  ser  
+  tan  
+  indeciso» 
+Aunque, en teoría, es posible codificar el lenguaje de cambio para la toma de decisiones, se trata de una tarea compleja que no ha sido evaluada psicométricamente, por lo que hemos optado por no incluirla en el MITI 4.0.
 
-J.2.b. “Becoming a Better Person”:	
-  Target Change That Is Not a Behavior 
-If	
-  the	
-  target	
-  change	
-  is	
-  a	
-  non-..behavioral	
-  goal,	
-  defining	
-  change	
-  talk	
-  will	
-  be	
-  difficult.	
-  Forexample, wouldthefollowingstatementsqualifyaschangetalkiftheperson’sgoalis“tobecomeabetter person”? 
-“Ineedtoexpressmyangermorefreely”
-“IfIwantmorefriendsIneedthinkaboutthewishesofothersinsteadofmyself”
-“Iwanttoexercisemoreoftenandeatless” 
-“I	
-  can	
-  do	
-  that	
-  now	
-  without	
-  feeling	
-  any	
-  guilt	
-  at	
-  all!” 
-“Iam	
-  goingtogetmychakrasintobetteralignment” 
-Eachoftheseexamplesdependsentirelyontheclinicalcontext(andthemindoftheinterviewer)todeterminewhethertheyarechangetalkorsomethingelse.	
-  Forexample,a	
-  goal	
-  to	
-  exercise moreoftenandeatlessmightbeagoodfitforapersonwho	
-  has	
-  just	
-  been	
-  told	
-  that	
-  their	
-  BMI	
-  is over25inaprimarycaresetting,butnot	
-  for	
-  a	
-  client	
-  with	
-  anorexia.	
-  Oritmightbethatnoneof thesestatementsfitintobeingabetterperson.	
-  The	
-  point	
-  is	
-  that	
-  coders	
-  cannot	
-  reliably	
-  discern	
-  the	
-  change	
-  talk	
-  in	
-  such	
-  situations,and	
-  interrater	
-  reliability	
-  cannot	
-  be	
-  achieved.	
-  Forthis	
-  reason,	
-  the	
-  MITI	
-  4.0	
-  (as	
-  with	
-  previous	
-  versions)	
-  specifies	
-  a	
-  target	
-  behavior	
-  that	
-  is	
-  known	
-  in	
-  advance. 
+J.2.b. «Convertirse en una mejor persona»:  
+  Cambio objetivo que no es un comportamiento 
+Si  
+  el  
+  cambio  
+  objetivo  
+  es  
+  un	
+  objetivo  
+  no conductual,  
+  definir  
+  el  
+  lenguaje de cambio
+  resultará  
+  difícil.  
+  Por ejemplo, ¿se considerarían las siguientes afirmaciones como «lenguaje de cambio» si el objetivo de la persona fuera «convertirse en una mejor persona»?
+«Necesito expresar mi enfado con mayor libertad»
+«Si quiero tener más amigos, tengo que pensar en los deseos de los demás en lugar de en los míos»
+«Quiero hacer ejercicio con más frecuencia y comer menos» 
+«Puedo  
+  hacer  
+  eso  
+  ahora  
+  sin  
+  sentir  
+  ningún  
+  tipo  
+  de  
+  culpa  
+  en  
+  absoluto!» 
+«Voy  
+  a conseguir una mejor alineación de mis chakras» 
+Cada uno de estos ejemplos depende por completo del contexto clínico (y de la interpretación del entrevistador) para determinar si se trata de «lenguaje de cambio» o de otra cosa.
+  Por ejemplo, un  
+  objetivo  
+  de  
+  hacer ejercicio con más frecuencia y comer menos podría ser adecuado para una persona a la que  
+  le	
+  acaba de  
+  recibir  
+  la noticia  
+  de que  
+  su  
+  IMC  
+  supera los 25 en un centro de atención primaria, pero no  
+  para  
+  una  
+  cliente	
+  que  
+  padezca  
+  anorexia.  
+  O tal vez ninguna de estas afirmaciones encaje con el concepto de «ser una persona mejor».  
+  La  
+  cuestión  
+  es  
+  que  
+  los codificadores  
+  no pueden	
+  discernir de forma fiable  
+  el lenguaje de cambio en dichas situaciones, y  
+  la fiabilidad  
+  entre evaluadores  
+  no puede  
+  alcanzarse.  
+  Por esta  
+  razón,  
+  el  
+  MITI  
+  4.0  
+  (al igual que	
+  con  
+  las  
+  versiones  
+  anteriores)  
+  especifica  
+  un  
+  comportamiento  
+  objetivo  
+  que  
+  se  
+  conoce  
+  de  
+  antemano. 
 
-J.3. What if I only	
-  want to	
-  evaluate the engaging and focusing dimensions within an interview? 
-Evenwheninterviewsarenotintendedtoevokeargumentsforchange,someofthesubscalesoftheMITImightstillbeusefulinevaluatingthebasiccounselingskillsoftheinterviewer.	
-  The	
-  PartnershipandEmpathyglobalratings—as	
-  well	
-  as	
-  the	
-  behavior	
-  counts	
-  for	
-  Questions,	
-  Reflections,MIAdherentandMINon-..Adherent—willallyieldusefulinformationaboutnondirective	
-  approaches	
-  to	
-  interviewing.	
-  Theymaybeusedandadaptedwithappropriate citation. 
-Appendix B: Frequently Asked Questions 
+J.3. ¿Qué ocurre si solo  
+  quiero	
+  evaluar las dimensiones de «compromiso» y «concentración» dentro de una entrevista? 
+Incluso cuando las entrevistas no tienen por objeto suscitar argumentos a favor del cambio, algunas de las subescalas del MITI podrían resultar útiles para evaluar las habilidades básicas de orientación del entrevistador.  
+  Las  
+  puntuaciones globales de «Colaboración» y «Empatía» —así  
+  como	
+  las  
+  puntuaciones de  
+  comportamiento  
+  relativas a  
+  las  
+  preguntas,  
+  las reflexiones, la adherencia al MIA y la no adherencia al MIA— proporcionarán información útil sobre los enfoques no directivos  
+  de  
+  la  
+  entrevista.	
+  Pueden utilizarse y adaptarse con la cita bibliográfica correspondiente. 
+Apéndice B: Preguntas frecuentes 
 
-1. What if my session is	
-  less	
-  than 20 minutes 	
-  long?	
-  
-Global	
-  ratingsmaybemoredifficulttomeasureinsessionslessthan10minuteslong. For extremelyshortsessions(2-..5minutes),itmaybebestto	
-  code	
-  only	
-  the	
-  behavior	
-  counts.	
+1. ¿Qué ocurre si mi sesión dura  
+  menos  
+  de 20 minutos 
+? 
+ 
+Las  
+  calificaciones globales pueden resultar más difíciles de medir en sesiones de menos de 10 minutos de duración. En el caso de sesiones extremadamente breves (2-..5 minutos), tal vez seasea mejor  
+  codificar  
+  solo  
+  los  
+  comportamientos  
+  contabilizados.	
   	
   
 
-2) How is	
-  MI Spirit captured in the MITI 4.0?
-MISpiritisnolongermeasuredintheMITI4.0. ImportantdimensionsofMISpirit,suchas	
-  partnership	
-  and	
-  evoking	
-  a	
-  client’s	
-  reasons	
-  to	
-  change,arestillmeasuredintheMITI4.0 
+2) ¿Cómo se  
+  refleja el «espíritu de la terapia motivacional» (MI Spirit) en el MITI 4.0?
+El «espíritu de la terapia motivacional» ya no se mide en el MITI 4.0. Dimensiones importantes de dicho espíritu, como  
+  la colaboración  
+  y  
+  el hecho de  
+  evocar  
+  las  
+  razones  
+  del cliente  
+  para	
+  cambiar, siguen midiéndose en el MITI 4.0 
 
-3)	
-  What happened to the percentage of MIA and MINA summary scores?
-ThepercentageofMIA	
-  andMINA	
-  behaviorswere	
-  calculated	
-  inprevious	
-  versions	
-  of	
-  the	
-  MITI: (PercentageofMIA	
-  =MIA/(MIA	
-  +MINA)andPercentageofMINA	
-  =MINA/(MIA	
-  +MINA).Thesepercentageswerenotparticularlyinformative,especiallyforsessionsthathadnoMIA	
-  orMINA	
-  behaviors.	
+3)  
+  ¿Qué ha ocurrido con el porcentaje de las puntuaciones resumidas de MIA y MINA?
+El porcentaje de los comportamientos MIA  
+  y MINA  
+  se  
+  calculaba  
+  en versiones anteriores	
+  versiones  
+  del  
+  MITI: (Porcentaje de MIA  
+  = MIA/(MIA  
+  + MINA) y Porcentaje de MINA  
+  = MINA/(MIA  
+  + MINA). Estos porcentajes no resultaban especialmente informativos, sobre todo en el caso de sesiones en las que no se observaban comportamientos MIA  
+  ni MINA  
+  .	
   	
-  .	
-  	
-  ThepercentageofMIA	
-  andMINA	
-  behaviorswasmisleadinganduninformativeand was	
-  therefore	
-  droppedfrom	
-  theMITI	
-  4.0.	
-  
+  . 
+ 
+ El porcentaje de comportamientos MIA  
+  y MINA  
+  resultaba engañoso y poco informativo, por lo que  
+  se  
+  eliminó del  
+  MITI  
+  4.0. 
+ 
 
-4) What are the threshold scores	
-  for the MITI 4.0? 
-DeterminingthresholdsfortheMITI4.0isnotasstraightforwardasinpreviousversions. In somewaysthisisbecauseourunderstandingofthepracticeofMIismorecomplexthaninyearspast,sodecidingwhatis“acceptable”canbeachallenge. Further,almostalltheratingshavebeenalteredinthenewversionmeaningtheycannotbecomparedwithpreviousversions.Finally,welackempiricaldatatomakesomerecommendationsonmanyratings,thoughwehopethatwillbecomingbeforelong. 
-A few things to note: 
-FortheMITI4.0,therecommendedratingsfortheRelationalElement	
-  are	
-  higher	
-  than	
-  forthe	
-  TechnicalElementatboththeFairandGoodpracticelevel. Thisreflectsthecurrenttheoretical frameworkinMIemphasizingtheengaging,relationalskillsasafoundationfortheevoking,technicalelements. 
-We	
-  have	
-  concludedthatthereisenoughempiricalevidencetoretainthethresholdscoresforcomplexreflectionsand,inparticular,theratioofquestionsandreflectionssotheyhavebeenretained. 
-MIA	
-  andMINA	
-  recommendationshaveintentionallybeenleftunspecifiedsincewehavenodata yettoinform	
-  them. WeencouragefullreportingofallMITI4.0scoresinclinicaltrialsinwhichitisusedtodocumenttreatmentfidelity. When	
-  tiedto	
-  clinicaloutcomes,this	
-  would	
-  allow	
-  for confidentrecommendationsofMIA	
-  andMINA	
-  inarelativelyshorttime. 
+4) ¿Cuáles son las puntuaciones umbral  
+  para el MITI 4.0? 
+Determinar los umbrales para el MITII 4.0 no es tan sencillo como en versiones anteriores. En cierto modo, esto se debe a que nuestra comprensión de la práctica de la MI es más compleja que en años anteriores, por lo que decidir qué es «aceptable» puede suponer un reto. Además, casi todas las puntuaciones se han modificado en la nueva versión, lo que significa que no pueden compararse con versiones anteriores.Por último, carecemos de datos empíricos para formular recomendaciones sobre muchas calificaciones, aunque esperamos que esto cambie en breve. 
+Algunas cuestiones a tener en cuenta: 
+En el caso del MIT I4.0, las calificaciones recomendadas para el elemento relacional	
+  son  
+  más altas  
+  que  
+  las del  
+  elemento técnico, tanto en el nivel de práctica «aceptable» como en el de «buena práctica». Esto refleja el marco teórico actual de la MI, que hace hincapié en las habilidades relacionales y de interacción como base para los elementos técnicos de evocación. 
+Hemos  
+  llegado a la  
+  conclusión de que existe suficiente evidencia empírica para mantener las puntuaciones umbral correspondientes a las reflexiones complejas y, en particular, la proporción entre preguntas y reflexiones, por lo que se han conservado. 
+Las recomendaciones relativas a MIA  
+  y MINA  
+  se han dejado deliberadamente sin especificar, ya que aún no disponemos de datos que las respalden.  
+  Recomendamosque se comuniquen íntegramente todas las puntuaciones del MITI 4.0 en los ensayos clínicos en los que se utilice para documentar la fidelidad al tratamiento. Cuando  
+  se relacione con  
+  los resultados clínicos, esto  
+  permitiría  
+  formular recomendaciones fiables sobre el MIA  
+  y el MINA	
+  en un plazo relativamente breve. 
 
-5) What if I should technically assign the Persuade with Permission code, but the permission doesn’t seem genuine or the information seems	
-  to be more of a Persuade? 
-Theglobalmeasures,particularlyPartnership,maybeimpactedbyhowthecliniciangivesinformation,obtainspermission,orprovidessuggestionsoropinions. Thefollowingare situationsthatmightwarrantaloweringofthePartnershipglobal,	
-  even	
-  when	
-  the	
-  Persuade	
-  with Permissionbehaviorcountisgiven. 
+5) ¿Qué ocurre si, técnicamente, debo asignar el código de autorización Persuadir con permiso, pero la autorización no parece auténtica o la información parece  
+  corresponder más bien a un Persuadir? 
+Las medidas globales, en particular la de «Colaboración», pueden verse afectadas por la forma en que el profesional clínico facilita la información, obtiene la autorización o ofrece sugerencias u opiniones. A continuación se enumeran situaciones que podrían justificar una reducción del indicador global de «Colaboración»,  
+  incluso  
+  cuando  
+  se	
+  Persuadir  
+  se haya otorgado el recuento de comportamientos de solicitud de permiso. 
 1. 
-Theclinicianasksforpermissionforvirtuallyeverycomment 
+El profesional sanitario solicita permiso prácticamente para cada comentario 
 
 2. 
-Thetoneofthepermissionaskingisperfunctoryorinsincere 
+El tono con el que se solicita el permiso es superficial o poco sincero 
 
 3. 
-Thecliniciandoesnotgivetimefortheclienttorespondtothepermissionaskingbeforeprovidingtheinformation 
+El profesional sanitario no concede tiempo al cliente para responder a la solicitud de permiso antes de facilitar la información 
 
 4. 
-Theclinicianoverstretchestheboundariesofthepermission(i.e.askingtoprovideinformationondrinkingandthengivesthatandadditionalinformationonotherlifestyle or	
-  behavioralissues)
+El profesional sanitario se excede en los límites del permiso (es decir, solicita permiso para proporcionar información sobre el consumo de alcohol y, a continuación, ofrece dicha información además de datos adicionales sobre otros aspectos del estilo de vida o  
+  cuestiones de comportamiento)
 
 5. 
-Theclinicianasksforandreceivespermissionforageneraltopicandthenproceedsto“dump”toomuchinformation(maygoonforseveralminutes) 
+El profesional sanitario solicita y obtiene permiso para tratar un tema general y, a continuación, procede a «volcar» demasiada información (lo que puede prolongarse durante varios minutos) 
 
 
 
-6) When sustain talk does	
-  not occur in a session how should the Softening	
-  Sustain Talk Scale be scored? 
-Wecannottellwhysustaintalkdoesnotoccurinasession. ItmightbeabsentbecausetheclientgenuinelydidnothaveanytoofferORitmightbeabsentbecausetheclinicianwasskilledenough	
-  not	
-  to	
-  elicit	
-  it.	
-  	
-  	
-  Coders	
-  are	
-  not	
-  asked	
-  to	
-  guess	
-  about	
-  this.	
+6) Cuando el lenguaje de mantenimiento
+  no se produce en una sesión, ¿cómo debe puntuarse la escala de atenuación del lenguaje de mantenimiento (SST en el original)?
+No podemos determinar por qué no se produce el lenguaje de mantenimiento en una sesión. Puede faltar porque el cliente no tenía nada que aportar o porque el terapeuta supo evitar suscitarlo.
+
+
+A los codificadores  
+  no  
+  se les  
+  pide  
+  que  
+  hagan conjeturas  
+  al respecto.	
   
-HigherratingsonSSTmaybegiveneveninthecompleteabsenceofsustaintalk. Essentially,the clinician	
-  gets	
-  the	
-  “benefit	
-  of	
-  the	
-  doubt”	
-  when	
-  sustain	
-  talk	
-  does	
-  not	
-  appear,	
-  which	
-  can	
-  resultin	
-  occasional	
-  dubiously	
-  high	
-  ratings	
-  on	
-  SST.	
+Se pueden otorgar puntuaciones más altas en la SST incluso en ausencia total de lenguaje de mantenimiento. En esencia, al terapeuta
+  se le concede  
+  el  
+  «beneficio  
+  de  
+  la  
+  duda»  
+  cuando  
+  el lenguaje de mantenimiento
+  no  
+  aparece,	
+  lo cual  
+  puede  
+  dar lugar a  
+  ocasionales  
+  puntuaciones  
+  dudosamente  
+  altas  
+  en  
+  la SST. 
+ 
+ Esto  
+  constituye  
+  un elemento de incertidumbre en el código de la SST que resulta  
+  aceptable.  
+  Las puntuaciones deberían reducirse cuando el lenguaje de mantenimiento  
+  sea  
+  poco frecuente,  
+  pero  
+  el  
+  profesional clínico  
+  responda  
+  de forma inadecuada	
+  cuando  
+  se produce. 
+7) ¿Qué ocurre  
+  cuando el terapeuta responde  
+  al lenguaje de mantenimiento reflejándolo
+  o prestándole  
+  atención con el fin de transmitir empatía o fomentar la colaboración? Por ejemplo, las primeras 12 respuestas  
+  de la grabación de Rounder parecen reconocer  
+  el lenguaje de mantenimiento, que a continuación aumenta. ¿Cómo puede este
+  terapeuta obtener una puntuación BAJA en el SST? 
+Es  
+  frecuente que exista un equilibrio entre los elementos relacionales y técnicos de la MI. Un terapeuta que intente Atenuar el lenguaje de mantenimiento sin establecer una colaboración suele fracasar. La sesión de Rounder muestra varios ejemplos excelentes de
+  SST  
+  más adelante  
+  en  
+  la	
+  sesión,  
+  una vez  
+  que la  
+  colaboración  
+  se ha  
+  establecido.	
   	
-  This	
-  is	
-  anelementofuncertaintyintheSSTcodethat is	
-  acceptable.	
-  SST	
-  ratings	
-  should 	
-  be	
-  lowered	
-  when	
-  sustain	
-  talk	
-  is	
-  infrequent,	
-  but	
-  the	
-  clinician	
-  responds	
-  inappropriately	
-  whenitdoes	
-  occur. 
-7) What happens	
-  when the clinician responds	
-  to sustain talk by reflecting	
-  it or giving	
-  it attention in order to convey empathy or build partnership? For example, the first 12 responses	
-  on the Rounder tape appear to be acknowledging	
-  sustain talk, which then increases. How can this	
-  clinician get a LOW score on SST? 
-It	
-  isfrequentlythecasethatthereisatradeoffbetweentherelationalandtechnicalelementsofMI. Atherapistwhoattemptstosoftensustaintalkwithoutbuildingcollaborationisoftenunsuccessful.TheRoundersessionshowsseveralexcellentexamplesof	
-  SST	
-  later	
-  in	
-  the	
-  session,	
-  once	
-  partnership	
-  has	
-  been	
-  established.	
-  	
-  It	
-  is	
-  the	
-  session as a whole	
-  that is reflected in the	
-  global ratings,and the	
-  coder should consider the	
-  pattern and momentum of the	
-  client’s language	
-  in assigning rating. 
+  Es  
+  la  
+  sesión en su conjunto  
+  la que se refleja en las  
+  valoraciones globales, y el  
+  codificador debe tener en cuenta el  
+  patrón y el dinamismo del  
+  lenguaje del cliente  
+  a la hora de asignar la valoración. 
 
-8) How should SST be scored in a decisional balance exercise? 
-In	
-  a	
-  true	
-  decisional	
-  balance	
-  both	
-  sides	
-  of	
-  the	
-  change	
-  equation	
-  are	
-  explored	
-  equally.	
-  	
-  There	
-  isnot	
-  an	
-  effort	
-  to	
-  soften	
-  sustain	
-  talk,	
-  but	
-  ratherto	
-  draw	
-  it	
-  out	
-  fully.	
-  	
-  When	
-  this	
-  is	
-  the	
-  case,	
-  low	
-  SST ratings	
-  shouldbeassignedassumingtheyarenot“salvaged”laterintheinterview. 
-9) Can the Seeking	
-  Collaboration code be assigned for simply asking	
-  the client what they think about information that has	
-  been provided, for example in feedback about an assessment 	
-  or	
-  in	
-  the	
-  E-.P-.E	
-  format? 
-TheSeekcodecanbeassignedanytimethecoderfeelstheclinicianismakingagenuineefforttocollaborate	
-  and	
-  share	
-  power	
-  with	
-  client.	
-  	
-  The	
-  Seek	
-  code	
-  should	
-  be	
-  withheld	
-  if	
-  the	
-  coder	
-  does	
-  not perceivesuchaneffort,forexampleifaclinicianappearstobesimplytestingaclient’s understandingwithoutexplicitlyattemptingtosharepower. Rhetorical,roteorsuperficialquestionstoaclient(“whatdoyouthinkofthat?”)maynotnecessarilyreceivetheSeekcode.Raters	
-  areaskedtodefertheSeekcodeiftheycannotdecidewhetheritismerited. 
-Recording #:____________________ Coder:_____________________ Date: ____/____/____ 
-Global Ratings 
-Technical Components  
-Cultivating Change Talk  1  2  3  4  5  
-Softening Sustain Talk  1  2  3  4  5  
-Relational Components  
-Partnership  1  2  3  4  5  
-Empathy  1  2  3  4  5  
+8) ¿Cómo debe puntuarse la SST en un ejercicio de equilibrio decisional? 
+En  
+  un	
+  verdadero  
+  equilibrio  
+  decisorio,  
+  se  
+  exploran  
+  por  
+  igual  
+  ambos  
+  lados  
+  de  
+  la  
+  ecuación  
+  del  
+  cambio. 
+ 
+ No  
+  se  
+  realiza  
+  ningún  
+  esfuerzo  
+  por  
+  Atenuar el lenguaje de mantenimiento,
+  sino	
+  más bien  
+  se trata de explorarlo plenamente. 
+ 
+ Cuando  
+  esto  
+  ocurre,  
+  se  
+  deberían  
+  asignar  
+  puntuaciones bajas en SST,  
+  suponiendo que no se «recuperen» más adelante en la entrevista. 
+9) ¿Se puede asignar el código «Búsqueda de  
+  colaboración» simplemente por preguntar	
+  al cliente qué opina sobre la información que se le ha  
+  proporcionado, por ejemplo, en los comentarios sobre una evaluación 
+ o  
+  en  
+  el  
+  formato E-.P-.E  
+ ? 
+El código «Búsqueda de colaboración» puede asignarse en cualquier momento en que el codificador considere que el profesional sanitario está realizando un esfuerzo genuino por colaborar  
+  y  
+  compartir  
+  el poder	
+  con  
+  el cliente. 
+ 
+ El  
+  Buscar colaboracion	
+    
+  debería  
+  no  
+  asignarse  
+  si  
+  el  
+  codificador  
+  no  
+  percibe dicho esfuerzo; por ejemplo, si un profesional parece estar simplemente poniendo a prueba la comprensión del cliente sin intentar explícitamente compartir el poder. Las preguntas retóricas, memorizadas o superficiales dirigidas a un cliente («¿qué opina usted al respecto?») pueden no recibir necesariamente el código «Buscar colaboracion». Se  
+  pide a los evaluadores que apliquen el código «Buscar colaboracion» si no pueden decidir si está justificado. 
+N.º de registro: ____________________ Codificador:_____________________ Fecha: ____/____/____ 
+Valoraciones globales 
+Componentes técnicos  
+Fomentar el lenguaje de cambio  1  2  3  4  5
+Atenuar el lenguaje de mantenimiento  1  2  3  4  5
+Componentes relacionales  
+Colaboración  1  2  3  4  5  
+Empatía  1  2  3  4  5  
 
-Target Change:_______________________ 
+Cambio deseado:_______________________ 
 
-Behavior Counts 
+Recuento de comportamientos 
 Total 
-Giving Information (GI)  
-Persuade (Persuade)  
-Persuade with Permission (Persuade with)  
-Question (Q)  
-Simple Reflection (SR)  
-Complex Reflection (CR)  
-Affirm (AF)  
-Seeking Collaboration (Seek)  
-Emphasizing Autonomy (Emphasize)  
-Confront (Confront)  
+Proporcionar información (Dar informacion)  
+Persuadir (Persuadir)  
+Persuadir con permiso (Persuadir con permiso)  
+Pregunta (Preguntas)  
+Reflexión sencilla (Reflexion simple)  
+Reflexión compleja (Reflexion compleja)  
+Afirmar (Afirmar)  
+Búsqueda de colaboración (Buscar colaboracion)  
+Énfasis en la autonomía (Enfatizar la autonomia)  
+Confrontar (Confrontar)  
 
-Start time and sentence:__________________________________________________________________________ 
-End time and sentence:________________________________________________________________ 
+Hora de inicio y frase:__________________________________________________________________________ 
+Hora de finalización y frase:________________________________________________________________ 

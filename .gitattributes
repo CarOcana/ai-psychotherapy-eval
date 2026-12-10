@@ -1,0 +1,2 @@
+# Preserve the exact bytes used for the Spanish locale's SHA-256 checks.
+run_simulation/locales/es/*.csv -text
